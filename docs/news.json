@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:30:47+08:00",
+ "generated_at": "2026-12-01T10:40:41+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,64 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "food",
+   "time": "Tue, 01 Dec 2026 10:39:07 +0800",
+   "sort_time": "2026-12-01T10:39:07+08:00",
+   "title": "Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择",
+   "url": "https://www.8world.com/food/paris-baguette-christmas-offerings-3356306",
+   "id": "https://www.8world.com/food/paris-baguette-christmas-offerings-3356306",
+   "paragraphs": [
+    "圣诞节聚餐，除了交换礼物，当然也少不了一个好看又好吃的蛋糕！",
+    "Paris Baguette今年推出一系列圣诞限定蛋糕，从萌萌的姜饼人、可爱驯鹿，到缤纷水果蛋糕，款款造型吸睛，充满节日感！",
+    "喜欢Biscoff焦糖饼干风味的，可以试试Gingerbread Holiday Biscoff Cake（小蛋糕$11.50），以芝士和Biscoff慕斯搭配苹果饼干碎、松软蛋糕，再点缀姜饼人，圣诞气息满满。",
+    "Rudolph's Choco Marshmallow Cake（图：Paris Baguette）",
+    "巧克力控则别错过Rudolph's Choco Marshmallow Cake（小蛋糕 $11.50/整个$72）！浓郁巧克力慕斯搭配棉花糖、巧克力脆珠，加上可爱的驯鹿造型，童趣十足。",
+    "偏爱清爽口味？Berry Happy Holidays Cake（$72）结合优格芝士慕斯、蓝莓慕斯和香草蛋糕，顶部铺满蓝莓与黑莓，宛如雪地里的莓果盛宴。",
+    "Holly Jolly Fruity Yogurt Cake（$72）则以优格鲜奶油搭配草莓、葡萄和香草蛋糕，红绿配色很有圣诞feel！",
+    "Apple Biscoff Ho-Ho-Holiday Cake（图：Paris Baguette）",
+    "喜欢苹果与焦糖饼干组合的，还有Apple Biscoff Ho-Ho-Holiday Cake（$72），层层芝士慕斯、苹果饼干碎和巧克力脆粒，口感丰富。",
+    "Jingle All the Way Yogurt Pancake（图：Paris Baguette）"
+   ]
+  },
+  {
+   "source": "zaobao",
+   "section": "国际",
+   "time": "10:36",
+   "sort_time": "2026-12-01T10:36:00+08:00",
+   "title": "Anthropic称AI发现部分新加密技术漏洞 暂不存在威胁",
+   "url": "https://www.zaobao.com.sg/news/world/story20261201-10084867",
+   "id": "https://www.zaobao.com.sg/news/world/story20261201-10084867",
+   "paragraphs": [
+    "Anthropic PBC披露，Claude AI系统在部分先进加密标准中发现漏洞，但不会对当前计算机系统构成迫在眉睫的威胁。",
+    "彭博社报道，Anthropic星期一（11月30日）指出，这些漏洞涉及“后量子（post-quantum）”密码学（cryptography）的一个分支。这类密码学旨在抵御未来量子计算系统的攻击。",
+    "Anthropic称，相关研究使用尚未发布的Claude模型版本，研究结果已提供给一批外部密码学家和美国政府。",
+    "公司指出，这些研究结果目前不会对安全系统造成直接的现实影响，但强调未来可能给部分先进密码学方法带来问题。Anthropic已公开其中最具影响力的论文和证明，以便其他人检验相关研究。",
+    "Anthropic股价星期一盘后下跌约2%。",
+    "此前，社交媒体上出现有关研究可能破解加密技术的猜测。Anthropic说，公司已测试算法是否会对广泛使用的安全系统“构成实际威胁”，结果显示并不会。",
+    "量子计算机的发展引发外界担忧，这类计算机未来可能破解长期用于保护敏感数据的公钥密码系统（public-key cryptography）。",
+    "美国总统特朗普今年6月签署行政令，要求加快联邦政府及承包商采用后量子加密技术。",
+    "新成立的密码事件审查小组（Cryptography Incident Review Group）发表声明，建议政府继续推进向后量子密码学过渡。该小组说，目前所报告的攻击尚不足以破解现行标准，而且“推迟过渡只会延长对现有系统的依赖，而破解这些现有系统所需的量子资源，远少于这种新攻击所需的资源”。",
+    "美国科技媒体The Information报道，OpenAI首席研究官陈信翰（Mark Chen）要求研究人员避免使用公司的AI来解决可能用于破解密码系统的数学或算法问题。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "娱乐",
+   "time": "Tue, 01 Dec 2026 10:31:17 +0800",
+   "sort_time": "2026-12-01T10:31:17+08:00",
+   "title": "76岁薛家燕开唱挑战Moonwalk！网赞：有跳舞魂",
+   "url": "https://www.8world.com/e-news/nancy-sit-moonwalk-3356301",
+   "id": "https://www.8world.com/e-news/nancy-sit-moonwalk-3356301",
+   "paragraphs": [
+    "（综合讯） 76岁香港资深艺人薛家燕日前在佛山举行演唱会，惊喜挑战已故流行天王Michael Jackson的经典舞步，大秀“Moonwalk”（月球漫步），活力十足的表现让网友赞叹不已！",
+    "薛家燕上月11月28日在佛山举行“皆大欢喜”巡回演唱会佛山站，期间特别换上红色亮片外套，搭配黑色手套、墨镜及绅士帽，造型向Michael Jackson致敬。随着经典歌曲“Beat It”响起，薛家燕随即化身舞台上的舞王，跟着强劲节奏大跳热舞。她不仅动作有板有眼，还将自己的招牌“十字步”融入表演，更惊喜施展经典“Moonwalk”，瞬间炒热现场气氛。",
+    "相关演出片段随后在社媒疯传，吸引大批网友留言讨论。许多人对76岁的薛家燕仍能在舞台上劲歌热舞感到佩服，纷纷大赞她活力惊人，完全看不出实际年龄。有网友幽默表示“你当她练这么多年十字步白练的吗”，也有人称赞她“开全Mic无backing，全choreo无划水”，认为她全程卖力演出，毫不马虎。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -532,38 +590,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Tue, 01 Dec 2026 07:41:53 +0800",
-   "sort_time": "2026-12-01T07:41:53+08:00",
-   "title": "特朗普：以色列组建稳定政府前不应再打击伊朗",
-   "url": "https://www.8world.com/world/trump-says-israel-should-not-attack-iran-before-new-government-forms-3356211",
-   "id": "https://www.8world.com/world/trump-says-israel-should-not-attack-iran-before-new-government-forms-3356211",
-   "paragraphs": [
-    "美国总统特朗普（右）去年12月29日在佛州棕榈滩的海湖庄园（Mar-a-Lago）与以色列总理内坦亚胡会面。（图：路透社）",
-    "美国总统特朗普认为，以色列在组织稳定、获得明确授权的新政府前，不应该对伊朗发动新一轮打击。",
-    "特朗普接受美国政治新闻网站Axios访问时说，在对伊朗发动打击前，必须搞清楚谁才是以色列的执政者。他否认为以色列看守总理内坦亚胡对伊朗发动新打击开绿灯。",
-    "报道指出，特朗普的表态，可能对正在努力保住政权的内坦亚胡来说，是沉重的打击。",
-    "获以色列总统授权组阁的正直党则发表声明，支持特朗普的立场。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "体育",
-   "time": "Tue, 01 Dec 2026 07:39:26 +0800",
-   "sort_time": "2026-12-01T07:39:26+08:00",
-   "title": "意甲：亚特兰大击败莱切 体育米兰小胜卡利亚里",
-   "url": "https://www.8world.com/sports/italy-serie-a-3356206",
-   "id": "https://www.8world.com/sports/italy-serie-a-3356206",
-   "paragraphs": [
-    "意大利甲组足球联赛消息： 莱切以1比2，输给亚特兰大。 卡利亚里以0比1，不敌体育米兰。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "07:27",
@@ -603,27 +629,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "zaobao",
-   "section": "国际",
-   "time": "07:07",
-   "sort_time": "2026-12-01T07:07:15+08:00",
-   "title": "扎波罗热核电站断电 俄罗斯提议周末局部停火抢修",
-   "url": "https://www.zaobao.com.sg/news/world/story20261201-10083872",
-   "id": "https://www.zaobao.com.sg/news/world/story20261201-10083872",
-   "paragraphs": [
-    "俄罗斯国家原子能公司负责人提议，本周末实施局部停火，以便维修位于乌克兰东南部、由俄军控制的扎波罗热核电站的外部供电线路。",
-    "路透社引述俄罗斯新闻媒体星期二（12月1日）报道，俄罗斯国家原子能公司（Rosatom）总经理利哈乔夫（Alexei Likhachev）说，预计停火将从星期六（5日）开始实施，以便维修“铁合金”（Ferrosplavna）输电线路。",
-    "不过，消息称，乌克兰方面尚未对这一提议作出回应。",
-    "2022年2月俄罗斯入侵乌克兰后的最初几周内，俄军占领了扎波罗热核电站。该核电站拥有六座反应堆，是欧洲最大的核电站。",
-    "此后，双方经常指责对方采取可能危及核电站核安全的军事行动。",
-    "国际原子能机构（IAEA）上周指出，正与双方协调，争取实现停火并推进修复工作。",
-    "线路于11月25日因周边军事打击断开，国际原子能机构指出，自俄方接管核电站以来，这是第28次出现两条外部输电线路同时中断的情况。目前，核电站依靠柴油发电机提供应急电力。",
-    "国际原子能机构总干事格罗西（Rafael Grossi）上周说，这次事件“加上核电站位于战火纷飞的前线地带，导致外部电力供应状况变得极不稳定”。",
-    "“铁合金”输电线路是连接扎波罗热核电站与电网的两条外部线路之一。虽然核电站目前不发电，但仍需电力来冷却反应堆内的核燃料。",
-    "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com"
    ]
   },
   {
