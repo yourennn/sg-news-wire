@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:01:11+08:00",
+ "generated_at": "2026-12-02T09:10:42+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,24 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Wed, 02 Dec 2026 09:05:00 +0800",
+   "sort_time": "2026-12-02T09:05:00+08:00",
+   "title": "英伟达发布太空级超算Kyber Galaxy",
+   "url": "https://www.8world.com/world/kyber-galaxy-3357156",
+   "id": "https://www.8world.com/world/kyber-galaxy-3357156",
+   "paragraphs": [
+    "英伟达发布小型超级电脑Kyber Galaxy。（图：英伟达官网）",
+    "就在首席执行官黄仁勋为疑似间谍风波，出席众议院闭门听证会之际，晶片巨头英伟达发布了用于太空数据中心的小型超级电脑。",
+    "这款被命名为Kyber Galaxy的电脑，是在华盛顿举行的英伟达GTC开发者大会上发布，预计明年发射升空。",
+    "活动开幕前，英伟达已透露，计划同美光科技（Micron）、德州仪器（Texas Instruments）等合作伙伴联手，在美国开发价值5000亿美元（约6500亿新元）的先进计算基础设施。美国政府正在积极吸引更多科技投资，以创造就业机会。",
+    "黄仁勋通常是英伟达人工智能大会的最大焦点，但预计这个星期他不会在GTC大会的公开活动中露面。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "travel",
@@ -463,27 +481,6 @@
     "黄仁勋定明天（3日）席参议院银行委员会的公开听证会。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Wed, 02 Dec 2026 06:21:00 +0800",
-   "sort_time": "2026-12-02T06:21:00+08:00",
-   "title": "马国男涉替诈骗集团收赃料面控  警方：今年百名马国人涉同类案件被捕",
-   "url": "https://www.8world.com/singapore/malaysian-man-facing-charges-government-official-impersonation-scam-3357041",
-   "id": "https://www.8world.com/singapore/malaysian-man-facing-charges-government-official-impersonation-scam-3357041",
-   "paragraphs": [
-    "警员从嫌犯身上起获了一条金链、五个手环手链和三枚金戒指。（图：新加坡警察部队）",
-    "一名34岁马来西亚籍男子涉嫌为诈骗团伙收取赃物，在星期一（11月30日）落网。他将在星期三（2日）被控串谋教唆他人保留犯罪所得的罪名。",
-    "若罪成，男子可面对最高十年监禁、最高50万元罚款，或两者兼施。",
-    "警方表示，近年来观察到越来越多马国人入境我国，协助诈骗集团向受害者收取赃物，今年就有至少100名马国人因此被捕，其中22人罪成。",
-    "根据新加坡警察部队星期二（1日）发布的文告，警方在上个星期五（11月27日）接获报案，一名66岁女受害者申诉，在四天前接获自称电子钱包YouTrip客服人员的来电。",
-    "来电人声称，她近期购买了一份YouTrip旅游保险，但尚未支付500元的每月保费。",
-    "当她否认曾购买这份保险时，来电人表示会取消保单，但声称她可能受骗，并指示她联系一名金融管理局官员。",
-    "随后，一名自称金管局官员的人告诉她，必须核实她所持有的贵重物品与钱财，并会安排一名金管局人员亲自向她收取财物。",
-    "受害者在两天后（11月25日）到住家组屋楼下与涉案男子会面。",
-    "双方利用一组密码确认身份后，受害者向男子交出自己的首饰和多种外币。"
    ]
   },
   {
