@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T06:50:35+08:00",
+ "generated_at": "2026-12-03T07:01:00+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,40 @@
   },
   "8world": {
    "ok": true,
-   "count": 18
+   "count": 20
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "体育",
+   "time": "Thu, 03 Dec 2026 06:56:00 +0800",
+   "sort_time": "2026-12-03T06:56:00+08:00",
+   "title": "意大利杯：克雷莫内塞2比0战胜科莫 打进复赛",
+   "url": "https://www.8world.com/sports/coppa-italia-us-cremonese-3357966",
+   "id": "https://www.8world.com/sports/coppa-italia-us-cremonese-3357966",
+   "paragraphs": [
+    "客场作战的克雷莫内塞在16强赛中，以2比0战胜科莫，成功打进复赛。（图：Facebook/U.S. Cremonese）",
+    "意大利杯足球赛消息： 客场作战的克雷莫内塞在16强赛中，以2比0战胜科莫，成功打进复赛。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "体育",
+   "time": "Thu, 03 Dec 2026 06:49:00 +0800",
+   "sort_time": "2026-12-03T06:49:00+08:00",
+   "title": "德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛",
+   "url": "https://www.8world.com/sports/dfb-pokal-leipzig-3357961",
+   "id": "https://www.8world.com/sports/dfb-pokal-leipzig-3357961",
+   "paragraphs": [
+    "莱比锡以5比4险胜莱沃库森，打进复赛。（图：路透社）",
+    "德国杯足球赛消息： 客场作战的莱比锡在16强赛中，同莱沃库森陷入苦战。正赛结束时，两队以3比3打成平手。 加时再战，两队又各进一球，难分胜负，直到加时赛结束前一分钟，法国籍边锋恩昆库为莱比锡攻入致胜一球，助球队以5比4胜出，打进复赛。 完场前，两队各有一名球员接到红卡。 其他赛事方面：凯撒斯劳滕以1比2，输给弗赖堡，止步16强。 法兰克福以5比2，狂胜多特蒙德，晋级八强。 波鸿先盛后衰，最终以1比2不敌奥格斯堡，无缘晋级。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "中港台",
