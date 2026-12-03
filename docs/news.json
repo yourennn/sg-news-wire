@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:50:36+08:00",
+ "generated_at": "2026-12-04T07:01:00+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,39 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "财经",
+   "time": "Fri, 04 Dec 2026 06:54:15 +0800",
+   "sort_time": "2026-12-04T06:54:15+08:00",
+   "title": "美股起落参半",
+   "url": "https://www.8world.com/finance/dow-3359911",
+   "id": "https://www.8world.com/finance/dow-3359911",
+   "paragraphs": [
+    "道琼斯工商指数跌100点，报5万1157点；标准与普尔500指数起5点，报7406点；反映科技股走势的纳斯达克指数上升84点，报2万4773点。",
+    "交易员说，人工智能公司发现可能削弱安全加密技术的方法，引发担忧，影响股市的表现。不过，科技股在晶片制造商超微半导体（AMD）和美光科技（Micron Technology）股价猛涨超过5%的带动下升高。",
+    "晶片巨头英伟达则因为卷入婚外情和疑似间谍风波的首次执行官黄仁勋，第一次出席国会公开听证会，股价下跌。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "jk-zone",
+   "time": "Fri, 04 Dec 2026 06:54:00 +0800",
+   "sort_time": "2026-12-04T06:54:00+08:00",
+   "title": "G-DRAGON一人占公司营收8成　解约传闻烧近1年，公司终于出声了",
+   "url": "https://www.8world.com/jk-zone/g-dragon-3359916",
+   "id": "https://www.8world.com/jk-zone/g-dragon-3359916",
+   "paragraphs": [
+    "（综合讯）G-DRAGON要离开Galaxy Corporation的传闻，烧了近1年，终于等到公司开口。昨天（3日）Galaxy Corporation打破沉默，首度正面回应，强调：“消息并非事实。”",
+    "根据韩媒报道，今年初业界就开始流传GD将离开Galaxy Corporation，后续更传出双方专属合约已于10月底到期，虽然经纪管理合约结束，但仍有专辑发行、举办100场演唱会等细项合约尚未履行完毕。由于公司迟迟没有对外说明，让不少人一度以为解约已成定局。传闻就这样一路烧，烧到连“10月底走人”的时间点都出来了。",
+    "对此，Galaxy Corporation相关人士表示：“GD与本公司的专属合约已经到期的说法并不属实。虽然不方便详细透露合约期间，但未来仍计划继续一起活动。”一句话，把外界传了将近一年的解约说法正式打破。",
+    "值得一提的是，Galaxy Corporation近年营运成绩亮眼，2025年创下约3000亿韩元（约2.94亿新元）营收、125亿韩元（约1226万1379新元）营业利益，其中GD一人就占公司营收约8成。一个人扛起公司八成营收，这样的天王，公司当然不会轻易放手。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "娱乐",
@@ -467,22 +500,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "movies-shows",
-   "time": "Thu, 03 Dec 2026 21:39:19 +0800",
-   "sort_time": "2026-12-03T21:39:19+08:00",
-   "title": "新片上映：Asterix: The Kingdom of Nubia",
-   "url": "https://www.8world.com/movies-shows/asterix-the-kingdom-of-nubia-3359701",
-   "id": "https://www.8world.com/movies-shows/asterix-the-kingdom-of-nubia-3359701",
-   "paragraphs": [
-    "喜剧动画电影“Asterix: The Kingdom of Nubia”由Alexandre Heboyan执导，配音演员阵容包括Christian Clavier、François-Xavier Demaison、Eye Haïdara、Issa Doumbia、Claudia Tagbo、Lucien Jean-Baptiste、Elie Semoun、Bernard Alane及Michaël Gregorio。",
-    "剧情讲述一瓶罕见的返老还童药水意外混入魔法药水，让原本英勇善战、所向披靡的高卢村民全都变成毫无抵抗能力的小孩！",
-    "为了寻找解药，并在罗马大军来袭前拯救村庄，Asterix和Obelix踏上一段疯狂又惊险的冒险旅程，远赴神秘的努比亚王国，展开一场笑料百出的救村大作战！",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "21:38",
@@ -500,27 +517,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "娱乐",
-   "time": "Thu, 03 Dec 2026 21:33:03 +0800",
-   "sort_time": "2026-12-03T21:33:03+08:00",
-   "title": "从新闻主播重返DJ岗位，林佩芬亲揭转战LOVE 972原因",
-   "url": "https://www.8world.com/e-news/lim-pei-fen-3359711",
-   "id": "https://www.8world.com/e-news/lim-pei-fen-3359711",
-   "paragraphs": [
-    "2024年9月，拥有25年广播经验的林佩芬正式挥别电台，加入新传媒中文新闻与时事组，转型成为电视新闻主播。时隔两年，她将重返熟悉的广播界，加盟LOVE 972！",
-    "从新闻主播台回归广播室，林佩芬接受vibes专访时透露，这次转变并非出于单一原因，而是综合考量人生阶段、家庭需求及工作性质后所做出的决定。",
-    "林佩芬透露，明年大儿子即将升上小六，准备迎接小六会考，小儿子也将踏入小学阶段。经过与家人商量，她意识到自己需要一份在时间安排上更具灵活性的工作，以便陪伴孩子成长。",
-    "“我在新闻组真的很开心，也很感激老板们、管理层的谅解，给了我很多机会。但是因为《狮城有约》是一个傍晚的节目，所以我没办法在下午这个关键、可以跟孩子复习的时间，在家里督促。万分不舍，还是必须做出一个决定。”",
-    "回顾新闻主播生涯，林佩芬坦言，自己在短短两年内成长了许多。初加入新闻组时，她必须在有限时间内熟悉主播台的工作，心里也曾怀疑自己能否胜任。",
-    "“那个时候很不确定自己能不能胜任，但是还是做到了，在规定时间内坐上主播台，至少没有太糟糕。”",
-    "这段主播经历也让她的主持风格有所改变。过去担任DJ时，她习惯以高昂、亢奋的情绪带动气氛，将欢乐传递给听众。成为新闻主播后，则学会以更淡定、稳重的方式面对镜头，同时提升现场直播的抗压能力。",
-    "虽然拥有多年广播经验，但林佩芬坦言，加入LOVE 972并非毫无压力。此前参与LOVE 972音乐剧《新十兄弟》演出时，她发现台内DJ个个多才多艺，不仅能演能唱，还能创作音乐，让她一度担心自己难以跟上大家的步伐。",
-    "“我可能就是一个比较才华有限、专属广播主持人的一个人，去到那边的时候，会有点压力。”",
-    "不过，随着与新同事相处，她逐渐发现，大家的出色表现并非单靠天赋，而是来自对工作的投入与热爱。"
    ]
   },
   {
