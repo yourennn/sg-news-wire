@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:40:45+08:00",
+ "generated_at": "2026-12-03T10:50:35+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -13,9 +13,30 @@
  "articles": [
   {
    "source": "8world",
+   "section": "新加坡",
+   "time": "Thu, 03 Dec 2026 10:48:03 +0800",
+   "sort_time": "2026-12-03T10:48:03+08:00",
+   "title": "工人党反对美国拟调高对我国关税",
+   "url": "https://www.8world.com/singapore/wp-statement-on-proposed-us-tariff-on-singapore-3358091",
+   "id": "https://www.8world.com/singapore/wp-statement-on-proposed-us-tariff-on-singapore-3358091",
+   "paragraphs": [
+    "工党人总部一角。（图：Facebook/工人党）",
+    "工人党强烈反对美国拟对新加坡征收最高20%关税的建议，同时呼吁政府加强对出口行业员工和相关中小企业的援助。",
+    "工人党今天（3日）发声明表示，新加坡没有对美国商品征收关税，美国对我国也享有贸易顺差。这些关税违背惠及两国的《美国－新加坡自由贸易协定》，相关成本也将由美国消费者和企业，以及在新加坡向美国出口商品的美国企业承担。",
+    "工人党指出，美国一再改变征收关税的法律依据，同时将关税从原来的10%提高到12.5%，最新一轮关税措施可能进一步推高税率。",
+    "工人党支持我国通过美国贸易代表署明年1月的意见征询和听证程序，对有关调查结果提出异议。",
+    "针对美国贸易代表署在报告中将矛头指向我国的公积金制度、劳工保障和社会援助措施，工人党表示，新加坡人可以对这些政策持有不同看法，而工人党也一直在国会倡议加强对员工和储蓄者的保障。",
+    "“我们如何为退休、住房和医疗保健储蓄，应该由我们自己决定。我国不应在关税威胁下修改政策，也不应该以调整这些政策作为让步。”",
+    "工人党认为，我国应该保留一切解决关税问题的途径，包括同美国国会新加坡核心小组（Congressional Singapore Caucus）、在本地设立业务的美国企业以及美国商业伙伴合作。我国同美国达成的协议，包括拟议中的互惠贸易协定，也应该交由国会仔细审议和充分辩论。",
+    "工人党也建议我国利用明年担任亚细安轮值主席国的机会，倡导自由开放贸易，包括推动东南亚国家以整体形式同美国谈判，以及通过《区域全面经济伙伴关系协定》（RCEP）和《跨太平洋伙伴全面进展协定》（CPTPP）等现有合作协定促进自由贸易。",
+    "工人党表示，我国国内的首要任务应该是援助出口行业员工及相关供应链的中小企业。除了现有的技能创前程求职援助计划，政府也应该考虑扩大裁员保险的保障范围，并强制企业支付裁员福利。"
+   ]
+  },
+  {
+   "source": "8world",
    "section": "东南亚",
-   "time": "Thu, 03 Dec 2026 10:39:18 +0800",
-   "sort_time": "2026-12-03T10:39:18+08:00",
+   "time": "Thu, 03 Dec 2026 10:39:00 +0800",
+   "sort_time": "2026-12-03T10:39:00+08:00",
    "title": "因未付钱与司机起争执 泰国导游持刀刺中司机胸部致死",
    "url": "https://www.8world.com/southeast-asia/driver-stabbed-to-death-after-dispute-over-payment-3358086",
    "id": "https://www.8world.com/southeast-asia/driver-stabbed-to-death-after-dispute-over-payment-3358086",
@@ -240,7 +261,7 @@
    "section": "新加坡",
    "time": "10:00",
    "sort_time": "2026-12-03T10:00:00+08:00",
-   "title": "二次家居改进计划明年公布首批组屋屋主 可选换房门配电箱与电插座等",
+   "title": "二次家居改进计划明年公布首批组屋  屋主可选换房门配电箱与电插座等",
    "url": "https://www.zaobao.com.sg/news/singapore/story20261203-10081379",
    "id": "https://www.zaobao.com.sg/news/singapore/story20261203-10081379",
    "paragraphs": [
@@ -647,24 +668,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Thu, 03 Dec 2026 07:49:00 +0800",
-   "sort_time": "2026-12-03T07:49:00+08:00",
-   "title": "勿洛巴士转换站六条巴士路线 星期六起调整候车处",
-   "url": "https://www.8world.com/singapore/bedok-bus-interchange-relocate-boarding-berths-3357996",
-   "id": "https://www.8world.com/singapore/bedok-bus-interchange-relocate-boarding-berths-3357996",
-   "paragraphs": [
-    "勿洛巴士转换站将调整六条巴士路线的候车处。（图：Facebook/新捷运）",
-    "从这个星期六（5日）起，勿洛巴士转换站将调整六条巴士路线的候车处。",
-    "新捷运昨天（2日）在Facebook发文表示，7号、16/16M号、26号、32号、33号和229号巴士的候车处将调整。",
-    "16/16M号巴士的候车处将从B7改成B8。",
-    "26号和229号巴士的候车处将从B9改成B8。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
