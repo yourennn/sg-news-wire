@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:20:37+08:00",
+ "generated_at": "2026-12-04T00:30:56+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,22 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Thu, 03 Dec 2026 23:59:00 +0800",
+   "sort_time": "2026-12-03T23:59:00+08:00",
+   "title": "称相信有人走私英伟达晶片电脑 黄仁勋指供应链存在漏洞",
+   "url": "https://www.8world.com/world/huang-says-computers-with-nvidia-chips-are-being-smuggle-3359891",
+   "id": "https://www.8world.com/world/huang-says-computers-with-nvidia-chips-are-being-smuggle-3359891",
+   "paragraphs": [
+    "黄仁勋出席参议院银行委员会的公开听证会。（图：Kevin Dietsch/GETTY IMAGES NORTH AMERICA/法新社）",
+    "英伟达（Nvidia）创办人兼首席执行官黄仁勋说，他相信有人走私搭载英伟达晶片的电脑，并指复杂的供应链是导致晶片外流的漏洞。 美国有线电视新闻网CNN报道，黄仁勋在美国当地星期四（3日）在美国参议院银行委员会听证会上，回应共和党籍参议员蒂姆·斯科特（Tim Scott）的提问时说：“遗憾的是，我确实相信，有人走私搭载我们晶片的电脑。” 黄仁勋解释，英伟达将晶片出售给电脑制造商，而这些制造商将我们公司和其他公司的晶片组装成电脑，再出售给数据中心或云端服务商。整个供应链庞大而复杂，各个环节都可能存在导致晶片外流的漏洞。 黄仁勋也呼吁英伟达与美国政府加强合作，在涉及众多企业的整个供应链范围内共同维护国家安全，确保所有相关企业遵守出口管制法律。",
+    "他在开场陈述中强调，他相信，英伟达并没有向“任何其认为正在、或可能会将受限制晶片转运至中国的客户“出售这类晶片。 他说，自己希望彻底查明真相，同时配合政府就超速国际（Megaspeed）展开的任何调查。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "新加坡",
@@ -621,28 +637,11 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Thu, 03 Dec 2026 20:22:00 +0800",
-   "sort_time": "2026-12-03T20:22:00+08:00",
-   "title": "美国安全机构呼吁加速升级加密系统 防范人工智能安全风险",
-   "url": "https://www.8world.com/world/us-security-agencies-call-for-encryption-upgrades-after-ai-findings-3359671",
-   "id": "https://www.8world.com/world/us-security-agencies-call-for-encryption-upgrades-after-ai-findings-3359671",
-   "paragraphs": [
-    "美国安全机构在人工智能公司发现可能削弱安全加密技术的方法后，呼吁各方迅速升级加密系统。",
-    "人工智能公司Anthropic前天（1日）表示，所开发的模型发现了一种新方法，可破解用于安全加密技术的复杂数学难题。",
-    "尽管Anthropic表示，这项发现不会立即构成威胁，但有关消息却引发人们的担忧，因为未来网络信息的安全性可能被削弱。",
-    "美国国家安全局及其他网络安全机构发表联合声明说，有关发现并不构成即时且广泛的威胁，但会影响部分现有密码技术的安全性，人工智能业界和政府应携手合作，加快升级数码基础设施和网络安全能力。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "20:19",
    "sort_time": "2026-12-03T20:19:39+08:00",
-   "title": "越南盼34省市各有越新工业园 黄总理：园区须提升质量吸引更高价值投资",
+   "title": "越南盼34省市都设越新工业园 黄循财总理：须提升质量吸引更高价值投资",
    "url": "https://www.zaobao.com.sg/news/singapore/story20261203-10101082",
    "id": "https://www.zaobao.com.sg/news/singapore/story20261203-10101082",
    "paragraphs": [
