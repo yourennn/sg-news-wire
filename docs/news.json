@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:00:53+08:00",
+ "generated_at": "2026-12-04T14:10:37+08:00",
  "sources": {
   "zaobao": {
    "ok": false,
@@ -12,6 +12,23 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Fri, 04 Dec 2026 14:02:15 +0800",
+   "sort_time": "2026-12-04T14:02:15+08:00",
+   "title": "我国64人登亿万富翁榜 掌逾3540亿 过半白手起家",
+   "url": "https://www.8world.com/singapore/ubs-billionaire-ambitions-report-3360231",
+   "id": "https://www.8world.com/singapore/ubs-billionaire-ambitions-report-3360231",
+   "paragraphs": [
+    "最新报告显示，今年全球亿万富翁人数达3302人，首次突破3000人大关，创下历史新高。我国亿万富翁人数也从去年的55人增加到64人，总财富增长5.8%，当中有59%是白手起家。",
+    "瑞银集团昨天（3日）发布《2026年亿万富翁报告》（Billionaire Ambitions Report）。我国64名亿万富翁的总财富，从去年的2588亿美元增加到2737亿美元（约3540亿新元），增幅达5.8%。",
+    "报告也指出，从全球来看，今年的亿万富翁人数达3302人，首次突破3000人并创下历史新高。人数比去年增加13.1%，是五年来最大的年度增幅。",
+    "另外，全球女性亿万富翁人数也持续增加，从去年的374人增至447人。她们的总财富首次突破2万4000亿美元，同比增加近23%。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "新加坡",
@@ -378,27 +395,6 @@
     "捷星航空此次退出新加坡市场，距离捷星亚洲航空（Jetstar Asia）于去年7月结束营运约两年。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Fri, 04 Dec 2026 11:00:00 +0800",
-   "sort_time": "2026-12-04T11:00:00+08:00",
-   "title": "美国参议院指示英伟达在涉华晶片调查中保留相关文件",
-   "url": "https://www.8world.com/world/sen-tim-scott-orders-nvidia-to-preserve-records-in-china-chip-investigation-3360081",
-   "id": "https://www.8world.com/world/sen-tim-scott-orders-nvidia-to-preserve-records-in-china-chip-investigation-3360081",
-   "paragraphs": [
-    "美国参议院银行委员会主席蒂姆·斯科特。（图：美联社）",
-    "美国参议院银行委员会主席蒂姆·斯科特（Tim Scott）要求英伟达（Nvidia）保存所有涉及晶片涉嫌转运中国的相关文件，并限公司在12月10日前确认已暂停例行删除文件的程序。",
-    "根据美国福克斯商业新闻网（FOX Business）报道，斯科特正式致函英伟达执行长黄仁勋及董事会，要求保存与新加坡公司Megaspeed、超微电脑（Super Micro）及其他相关实体有关的通讯和记录。",
-    "保存范围包括公司内部出口管制审查、出口许可证申请、与政府官员的通讯，以及任何暂停、限制或转交美国司法部调查的相关行动。",
-    "斯科特也要求英伟达提供有关黄仁勋涉及外国情报活动的内部调查结果，以及10月15日以来的董事会会议记录。",
-    "在12月3日的听证会上，斯科特警告，企业若故意违反美国出口管制规定，向中国企业出售晶片，将不会被容忍。",
-    "黄仁勋则否认英伟达曾向任何被认为可能将晶片转运中国的客户出售受限制晶片，也表示不认为Megaspeed有转运晶片的行为。",
-    "他也说，自己不认为与他有联系的黄爱丽（Alice Huang）是中国情报人员或间谍，也未曾接获美国政府有关她的反情报简报。",
-    "黄仁勋透露，英伟达董事会已成立国家安全与出口管制监督委员会，并推出新技术协助侦测和防止晶片走私。",
-    "Download our app and get the latest news updates on-the-go"
    ]
   },
   {
