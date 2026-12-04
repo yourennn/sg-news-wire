@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:20:38+08:00",
+ "generated_at": "2026-12-04T22:30:49+08:00",
  "sources": {
   "zaobao": {
    "ok": false,
@@ -8,10 +8,65 @@
   },
   "8world": {
    "ok": true,
-   "count": 18
+   "count": 19
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "财经",
+   "time": "Fri, 04 Dec 2026 22:28:21 +0800",
+   "sort_time": "2026-12-04T22:28:21+08:00",
+   "title": "【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖",
+   "url": "https://www.8world.com/finance/wall-streets-23-hour-trading-day-3360746",
+   "id": "https://www.8world.com/finance/wall-streets-23-hour-trading-day-3360746",
+   "paragraphs": [
+    "美国股市即将迎来重大改变！纳斯达克（ Nasdaq ）和纽约证券交易所（ NYSE ）旗下的全电子交易平台 NYSE Arca ，计划从纽约时间星期天（ 6 日）晚上，即新加坡时间星期一（ 7 日）早上起，推出隔夜交易时段，朝每日 23 小时交易制迈进。",
+    "这意味着新加坡及其他亚洲地区的投资者，今后无需熬夜，也能在白天买卖美国股票。",
+    "新传媒亚洲新闻台 CNA 报道，另外三家交易所，包括 Cboe EDGX 、 MEMX 和 24X ，也计划采用延长交易时间的模式。",
+    "新交易安排何时实施？亚洲投资者可在什么时间买卖美股？延长交易时间又有哪些风险？以下带你一文看懂。",
+    "目前，纽约证券交易所和纳斯达克的常规交易时间为美国东部时间上午 9 点 30 分至下午 4 点，意味着亚洲和大洋洲的投资者通常必须在深夜交易，才能参与美国股市。",
+    "根据新安排，隔夜交易将从纽约时间晚上 9 点开始，持续至隔天凌晨 4 点左右。",
+    "交易所将逐步迈向每周交易五天、每天交易 23 小时的模式，并在美国东部时间晚上 8 点至 9 点暂停交易一小时，以进行系统维护及其他营运工作。",
+    "根据新时间表，当美国实行冬令时间时，隔夜交易时段相当于新加坡时间上午 10 点至下午 5 点。",
+    "当美国实行夏令时间时，隔夜交易时段则调整为新加坡时间上午 9 点至下午 4 点。",
+    "这意味着新加坡投资者可以在正常办公时间内买卖美国股票，无需等到晚上美股常规交易时段开始。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Fri, 04 Dec 2026 22:27:00 +0800",
+   "sort_time": "2026-12-04T22:27:00+08:00",
+   "title": "新能源服务中断事故 陆路交通管理局介入调查",
+   "url": "https://www.8world.com/singapore/lta-on-sp-outage-3360706",
+   "id": "https://www.8world.com/singapore/lta-on-sp-outage-3360706",
+   "paragraphs": [
+    "新加坡能源集团（SP Group）星期一发生大范围电子服务中断事故，持续逾九个小时。陆路交通管理局已介入调查，不排除采取监管行动。",
+    "陆路交通管理局答复媒体询问时表示，电动汽车充电服务业者必须遵守相关规定，包括确保供公众使用的充电设施，每个月至少90%的时间正常运作。",
+    "当局指出，未能遵守规定的业者可能面对罚款，甚至被暂停执照。当局将在必要时采取监管行动。",
+    "《8视界新闻网》星期一（30日）报道 ，新加坡能源集团的应用程序和网站服务中断，导致水电费缴付，以及电动汽车充电等多项服务受影响，直到当天下午4点30分才全面恢复。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "community-events",
+   "time": "Fri, 04 Dec 2026 22:17:21 +0800",
+   "sort_time": "2026-12-04T22:17:21+08:00",
+   "title": "【活动预告】“感谢好歌 · 感恩有您” 汇报演出 2026",
+   "url": "https://www.8world.com/community-events/thankful-for-great-songs-grateful-for-you-grand-performance-2026-3360701",
+   "id": "https://www.8world.com/community-events/thankful-for-great-songs-grateful-for-you-grand-performance-2026-3360701",
+   "paragraphs": [
+    "活动简介： 诚邀您参与一场充满温情与音乐盛宴的下午！由新加坡帕金森协会（Parkinson Society Singapore）主办，新加坡海南会馆协办，本次特别演出将由 PSS Sing with Me（华语）班的学员为您呈现精彩表演。",
+    "让我们齐聚一堂，支持我们的帕金森勇士与看护者，共同分享音乐带来的爱与力量。",
+    "地点： 新加坡琼州大厦  (47 Beach Road,  #01-01, Singapore 189683)",
+    "网站： https://hainan.org.sg",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "国际",
@@ -327,45 +382,6 @@
     "在全球地缘政治局势持续动荡、经济前景充满不确定性的背景下，两国领导人预计也将就区域和国际局势交换意见，并探讨如何提升经济韧性。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Fri, 04 Dec 2026 18:42:00 +0800",
-   "sort_time": "2026-12-04T18:42:00+08:00",
-   "title": "大士关卡出境交通严重拥堵 驾车人士料排队至少五小时",
-   "url": "https://www.8world.com/singapore/tuas-checkpoint-jam-3360496",
-   "id": "https://www.8world.com/singapore/tuas-checkpoint-jam-3360496",
-   "paragraphs": [
-    "大士关卡出境交通严重拥堵。（图：OneMotoring网站）",
-    "大士关卡出境交通严重拥堵，驾车人士预计须排队至少五个小时，才能通关。",
-    "根据移民与关卡局今天（4日）傍晚5点58分的Facebook贴文，由于马来西亚关卡出现车龙，车龙已经延伸到我国大士关卡，导致出境交通严重拥堵，排队时间长达五个小时。",
-    "根据手机应用Checkpoint.sg在傍晚6点20分的估计，从大士关卡往新山方向，通行时间则是约90到130分钟。",
-    "当局呼吁公众留意移民与关卡局（ICA）的Facebook页面，以获取最新消息。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "健康",
-   "time": "Fri, 04 Dec 2026 18:25:00 +0800",
-   "sort_time": "2026-12-04T18:25:00+08:00",
-   "title": "每天5罐可乐、偏爱高糖高盐快餐　Warren Buffett的长寿秘诀是什么？",
-   "url": "https://www.8world.com/bodysos/what-is-warren-buffetts-secret-to-longevity-3360481",
-   "id": "https://www.8world.com/bodysos/what-is-warren-buffetts-secret-to-longevity-3360481",
-   "paragraphs": [
-    "每天严格控糖、清淡饮食，却看着96岁的 Warren Buffett 天天喝5罐可乐、吃高盐快餐依然精神矍铄——这种强烈反差，难免让人对“健康养生”产生动摇。",
-    "其实，Warren Buffett并未推翻现代营养学，他的长寿是“顶级基因”、“松弛心境”与“规律作息”共同造就的罕见特例。",
-    "从医学与心理学来看，背后的真相主要有5点。",
-    "医学界的“新英格兰百岁老人研究”指出，人过90岁后，遗传基因对寿命的影响呈指数级上升。Warren Buffett的母亲活到92岁，兄弟姐妹也普遍长寿，先天底子赋予了他极高的“容错率”。他体内极可能携带罕见的保护性基因变异（涉及脂质代谢、胰岛素敏感性与DNA修复），让身体如同一台配备超级过滤器的引擎，高效分解多余的糖分与钠离子，大幅降低血管内皮发炎和细胞受损的风险。",
-    "现代“心理神经免疫学”证实，长期焦虑、压抑或强迫自己吃不喜欢的健康餐，会导致压力荷尔蒙（皮质醇）过量分泌，它对心血管与免疫系统的破坏力，有时不亚于垃圾食品。反观Warren Buffett，做着热爱且擅长的事，每天“跳着踢踏舞去上班”，几乎没有精神内耗。吃冰淇淋、喝可乐带来的纯粹多巴胺与愉悦感，让经系统长期处于松弛状态，间接保护了决定细胞寿命的端粒。",
-    "大众只盯着他手上的汉堡和可乐，却忽略了他在其他维度的极致自律：",
-    "烟酒不沾：一生远离烟草与酒精这两大一级致癌物和心血管杀手。",
-    "睡足8小时：从不熬夜透支，每天保证充足深度睡眠，让身体与大脑得以充分修复。",
-    "高频脑力激荡：晚年仍坚持每日阅读、思考与社交，有效延缓了大脑衰老与认知退化。",
-    "财富带来的医疗红利同样不容忽视。2012年，81岁的Warren Buffett曾确诊早期前列腺癌，但凭借全天候的顶尖医疗团队与先进放疗技术，很快便完全康复。普通人可能延误的致命隐患，在他这里往往在萌芽阶段就被精准拦截。"
    ]
   },
   {
