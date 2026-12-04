@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:30:49+08:00",
+ "generated_at": "2026-12-04T22:40:32+08:00",
  "sources": {
   "zaobao": {
    "ok": false,
@@ -8,15 +8,36 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 20
   }
  },
  "articles": [
   {
    "source": "8world",
+   "section": "life",
+   "time": "Fri, 04 Dec 2026 22:34:00 +0800",
+   "sort_time": "2026-12-04T22:34:00+08:00",
+   "title": "一家人气新餐厅开张了，你会……",
+   "url": "https://www.8world.com/life/quiz-will-you-queue-for-a-newly-open-restaurant-3360766",
+   "id": "https://www.8world.com/life/quiz-will-you-queue-for-a-newly-open-restaurant-3360766",
+   "paragraphs": [
+    "面对排队人潮的反应，往往藏着一个人最真实的生活节奏。",
+    "有人喜欢追逐新鲜感，享受身处热闹之中的期待；也有人看重时间与舒适度，不喜欢把精力耗在漫长的等待里。",
+    "换作是你，刚好路过一家大排长龙的新餐厅，你会：",
+    "A. 既然来了就排吧！哪怕要等久一点也无所谓，就是想亲自尝鲜，看看它到底有什么魅力？",
+    "B. 果断转身离开！才不会把宝贵的时间耗在排队上，等热潮过了，再找个时间来慢慢品尝。",
+    "你是热衷体验的“尝鲜行动派”，对新事物抱有天然的好奇心，凡事喜欢亲自验证，而不满足于只听别人的转述。对你而言，排队本身也是参与热闹的一部分，能第一时间解锁新鲜体验，会让你感到充实与兴奋。",
+    "你的好奇心旺盛、行动力强，对流行趋势敏锐，总能掌握第一手的生活资讯。",
+    "不过，你也容易被外在的热闹氛围牵引，有时甚至带有隐隐的“错失恐惧”（FOMO）。下次准备加入长队前，不妨先问问自己：这是我真正喜欢的，还是我只是不想错过大家都在谈论的话题？",
+    "你是讲求自在的“从容理性派”，对时间和精力有着清晰的边界感，不喜欢把时间消耗在漫长的等待上。对你来说，美食与体验固然重要，但过程中的舒适度与掌控感更不可或缺——好东西经得起时间检验，不必急于一时。",
+    "你务实理性、独立有主见，不易被从众心理左右，更看重内在的松弛感与生活品质。"
+   ]
+  },
+  {
+   "source": "8world",
    "section": "财经",
-   "time": "Fri, 04 Dec 2026 22:28:21 +0800",
-   "sort_time": "2026-12-04T22:28:21+08:00",
+   "time": "Fri, 04 Dec 2026 22:28:00 +0800",
+   "sort_time": "2026-12-04T22:28:00+08:00",
    "title": "【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖",
    "url": "https://www.8world.com/finance/wall-streets-23-hour-trading-day-3360746",
    "id": "https://www.8world.com/finance/wall-streets-23-hour-trading-day-3360746",
@@ -91,8 +112,8 @@
   {
    "source": "8world",
    "section": "新加坡",
-   "time": "Fri, 04 Dec 2026 22:00:53 +0800",
-   "sort_time": "2026-12-04T22:00:53+08:00",
+   "time": "Fri, 04 Dec 2026 22:00:00 +0800",
+   "sort_time": "2026-12-04T22:00:00+08:00",
    "title": "新加坡国际马拉松今晚拉开序幕 赛事分三天举行",
    "url": "https://www.8world.com/singapore/byd-sg-intl-marathon-3360671",
    "id": "https://www.8world.com/singapore/byd-sg-intl-marathon-3360671",
