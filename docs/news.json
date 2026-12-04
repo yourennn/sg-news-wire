@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:01:00+08:00",
+ "generated_at": "2026-12-04T21:10:49+08:00",
  "sources": {
   "zaobao": {
    "ok": false,
@@ -8,10 +8,25 @@
   },
   "8world": {
    "ok": true,
-   "count": 18
+   "count": 19
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Fri, 04 Dec 2026 21:04:00 +0800",
+   "sort_time": "2026-12-04T21:04:00+08:00",
+   "title": "欧洲今年极端天气损失料达1120亿欧元 为去年2.5倍",
+   "url": "https://www.8world.com/world/extreme-weather-to-cost-europes-economy-112-bn-euros-3360631",
+   "id": "https://www.8world.com/world/extreme-weather-to-cost-europes-economy-112-bn-euros-3360631",
+   "paragraphs": [
+    "一名游客今年6月24日在卢浮宫玻璃金字塔附近撑伞遮阳并自拍。（图：路透社）",
+    "研究显示，欧洲今年经历的极端天气预计造成1120亿欧元的损失，或约相等于1569亿新元，是去年同期的约2.5倍。 《法新社》报道，根据一份最新的研究报告，热浪今年导致欧洲经济损失580亿欧元，干旱造成500亿欧元的损失，洪灾则造成40亿欧元的损失。 其中，法国受影响最严重，预计损失290亿欧元，其次是德国的240亿欧元，以及意大利的230亿欧元。 研究也发现，欧盟约三分之二的地区今年至少经历一次极端天气事件，远高于去年的四分之一。 研究人员指出，极端天气带来的影响不仅限于农作物和基础设施受损，还可能导致生产力下降、投资减少，以及人口迁移，进而拖累经济增长。 此外，夏季高温预计将在未来一年推高食品通货膨胀率0.3到0.8个百分点。 报告也指出，极端天气造成的经济损失，预计到2030年将累计达到3040亿欧元，或约相等于4256亿新元。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "新加坡",
