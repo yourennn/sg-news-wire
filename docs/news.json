@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:40:33+08:00",
+ "generated_at": "2026-12-04T12:50:50+08:00",
  "sources": {
   "zaobao": {
    "ok": false,
@@ -12,6 +12,21 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Fri, 04 Dec 2026 12:41:23 +0800",
+   "sort_time": "2026-12-04T12:41:23+08:00",
+   "title": "东北季风期间注意海上安全  海事局将加强船只安全检查",
+   "url": "https://www.8world.com/singapore/staying-safe-at-sea-during-monsoon-season-3360186",
+   "id": "https://www.8world.com/singapore/staying-safe-at-sea-during-monsoon-season-3360186",
+   "paragraphs": [
+    "拉扎鲁斯岛海上运动中心（图：CNA/Gaya Chandramohan）",
+    "东北季候风季节来临，预计将持续到明年3月。在这期间，可能出现较强的风势、汹涌的海浪以及中到大雨，导致海上能见度降低。 海事及港务管理局提醒公众及相关业者，在海上活动时提高警惕。当局也将在这段期间加强对渡轮、港口作业船只以及休闲船只的安全检查。 海事局今天（4日）发文告表示，搭船出海的民众应该遵守安全守则，包括在航程期间留在座位上，上下船只时紧握扶手，并在发生紧急情况时保持冷静，遵从指示。 公众参与独木舟、皮划艇、帆船以及风帆等海上休闲活动时，必须全程穿着救生衣。参与者出海前，也应该查看天气预报及潮汐情况，避免在天气恶劣的情况下出海。 海上休闲活动业者则应该在活动开始前，评估天气及海况，并在情况不安全时暂停活动。如果天气或海上情况不安全，或使用者可能对自身或他人的安全构成风险，业者应该拒绝提供服务。 当局也提醒船主、运营者、船长和船员等，妥善固定海上船舶和货物，并确保消防和救生设备处于良好状态，符合《海上人命安全国际公约》（International Convention for the Safety of Life at Sea）规定以及适用的新加坡港口条例。 海事局将通过无人机监控及登船检查，加强海上安全检查工作。重点关注船只的整体状况、船只是否安全操作、乘客上下船的安全程序、安全设备是否处于可正常操作的状态，以及业者应对紧急事故的准备情况。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "中港台",
@@ -409,25 +424,6 @@
     "黄仁勋昨天（3日）出席参议院银行委员会的公开听证会时，被民主党参议员沃伦（Elizabeth Warren）指他的说法多处相互矛盾，并质疑他可能在公司严格监督先进晶片销售的做法上撒谎，以规避美国出口管制，增加数十亿美元的海外销售额。",
     "他也说，对英伟达和公司领导层的调查必须严格、有力，并聚焦重点。如果没有发现重大问题，就应该让黄仁勋继续从事研发工作。",
     "特朗普形容黄仁勋是晶片业无人能及的人才，并强调谁能在人工智能竞赛中胜出，谁就能取得最终胜利。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "中港台",
-   "time": "Fri, 04 Dec 2026 09:08:57 +0800",
-   "sort_time": "2026-12-04T09:08:57+08:00",
-   "title": "深度求索推出措施 限制高风险AI模型开放下载",
-   "url": "https://www.8world.com/greater-china/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-3360021",
-   "id": "https://www.8world.com/greater-china/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-3360021",
-   "paragraphs": [
-    "美国禁止联邦文职机构使用中国人工智能模型DeepSeek。（图：路透社/Dado Ruvic）",
-    "中国人工智能初创企业深度求索（DeepSeek）推出措施，限制高风险人工智能模型开放下载。",
-    "公司在官网宣布，设定三级风险框架，规定模型能力越强，适用的安全标准就越严格。",
-    "在网络攻击、化学和生物威胁、有害操控人类、脱离人类控制四个风险领域中，任何一项达到或超过全球最先进水平的模型，除非内部评估确认相关风险，具备充分安全管控，否则有机会不向公众开放下载。",
-    "公司在国内的竞争对手如阿里巴巴（Alibaba）、腾讯（Tencent）、月之暗面（Moonshot AI）等，近期也陆续推出措施，限制模型被滥用。",
-    "今年10月对一款深度求索模型进行的独立测试发现，用来关闭它的软件，可被它解除功能。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
    ]
