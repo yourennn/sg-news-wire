@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:30:41+08:00",
+ "generated_at": "2026-12-05T17:40:36+08:00",
  "sources": {
   "zaobao": {
    "ok": false,
@@ -12,6 +12,26 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Sat, 05 Dec 2026 17:30:46 +0800",
+   "sort_time": "2026-12-05T17:30:46+08:00",
+   "title": "PIE车祸致19岁女摩托车骑士丧命 轿车司机涉疏忽驾驶被捕",
+   "url": "https://www.8world.com/singapore/pie-fatal-accident-3361121",
+   "id": "https://www.8world.com/singapore/pie-fatal-accident-3361121",
+   "paragraphs": [
+    "泛岛快速公路（PIE）今天（5日）清晨约4点40分发生发生一起致命车祸。（图：Tiktok/Rasel Mohammad)",
+    "泛岛快速公路今早发生一起致命车祸，涉及一辆轿车和一辆摩托车。19岁女摩托车骑士当场死亡，68岁轿车司机涉疏忽驾驶被捕。",
+    "这起车祸今天（5日）凌晨约4点40分发生，地点位于泛岛快速公路（PIE）朝樟宜机场方向，靠近武吉知马快速公路（BKE）出口处的路段。",
+    "网民上传到TikTok的视频显示，警方抵达事故现场后封锁了从右侧数起的第一、第二及第四条车道。现场有至少两辆警车及多名警员。",
+    "从视频中可以看到，在第一和第二车道的警车前方，搭起了蓝色帐篷。帐篷前方则有一辆摩托车倒在路面上。另外，在摩托车不远处，有两辆轿车停在第四条车道上。",
+    "警方答复《8视界新闻网》询问时证实，车祸涉及一辆轿车和一辆摩托车。死者是19岁女摩托车骑士。68岁男轿车司机因涉嫌疏忽驾驶导致他人死亡被捕，调查仍在进行中。",
+    "民防部队则表示，医护人员在车祸现场宣告一人死亡。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "国际",
@@ -31,12 +51,12 @@
   },
   {
    "source": "8world",
-   "section": "国际",
+   "section": "东南亚",
    "time": "Sat, 05 Dec 2026 17:02:00 +0800",
    "sort_time": "2026-12-05T17:02:00+08:00",
    "title": "汽车停新山商场四轮被偷光 30岁嫌犯落网",
-   "url": "https://www.8world.com/world/four-car-wheels-stolen-in-shopping-mall-jb-3361116",
-   "id": "https://www.8world.com/world/four-car-wheels-stolen-in-shopping-mall-jb-3361116",
+   "url": "https://www.8world.com/southeast-asia/four-car-wheels-stolen-in-shopping-mall-jb-3361116",
+   "id": "https://www.8world.com/southeast-asia/four-car-wheels-stolen-in-shopping-mall-jb-3361116",
    "paragraphs": [
     "女网民申诉汽车的四个车轮全被偷光。（示意图：iStock）",
     "一名女网民申诉，她将汽车停在马来西亚柔佛州新山一家著名商场的停车场，没想到四个车轮竟被偷光。马国警方事后逮捕一名30岁的当地男子，发现他有多项犯罪和涉毒前科，尿液检测也对冰毒呈阳性反应。",
@@ -370,26 +390,6 @@
     "“网络安全局将继续密切关注量子计算技术的发展，以及利用人工智能辅助研究密码技术漏洞的最新进展。我们将更新相关建议，包括在必要时提前过渡期限，并继续提供实用指导。”",
     "人工智能公司Anthropic星期一（11月30日）发表四篇研究论文，展示如何利用人工智能研发新的攻击方法，针对支撑两种后量子密码标准算法的格基密码技术。这两种算法已获美国国家标准与技术研究院采纳为标准，分别用于保障通信安全，以及验证数码信息的真实性和完整性。",
     "但我国网络安全局指出，虽然有关研究取得理论上的突破，但目前并未对现有后量子密码标准构成实际威胁。新发现的攻击方法所需的运算资源，远超以往已知的攻击方法，而后者所需的运算能力本身也远超目前实际可达到的水平。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Sat, 05 Dec 2026 12:44:00 +0800",
-   "sort_time": "2026-12-05T12:44:00+08:00",
-   "title": "泰国今年通报逾75万起流感病例 174人死亡",
-   "url": "https://www.8world.com/southeast-asia/thailand-flu-cases-and-deaths-3360976",
-   "id": "https://www.8world.com/southeast-asia/thailand-flu-cases-and-deaths-3360976",
-   "paragraphs": [
-    "泰国今年至今通报超过75万起流感病例，174人死亡。",
-    "泰国《民族报》报道，当地疾病控制局昨天（4日）公布的数据显示，今年初到这个月3日，当地共通报75万零625起流感病例，相当于每10万人中，就有大约1140人染病。",
-    "过去三个星期的病例有所增加，以五到九岁儿童的染病率最高。",
-    "今年初到上个月28日，泰国共发生97起群体感染事件，涉及学校、监狱、医疗设施、军营和警察营地等。",
-    "当局指出，年幼儿童、年长者、孕妇、慢性病患者和免疫力较弱的人，感染流感后出现肺炎等并发症的风险较高。",
-    "流感症状可能突然出现，包括发高烧、咳嗽、喉咙痛、流鼻涕、肌肉酸痛和疲劳。病毒容易在人多拥挤的场所传播。",
-    "当局呼吁民众在人多拥挤的地方或身体不适时戴口罩、勤洗手，并避免同病患密切接触。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
