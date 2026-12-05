@@ -48,7 +48,11 @@ session.headers.update(HEADERS)
 def fetch_html(url):
     r = session.get(url, timeout=TIMEOUT)
     r.raise_for_status()
-    r.encoding = r.apparent_encoding if not r.encoding else r.encoding
+
+    # Detect the actual character encoding instead of blindly
+    # accepting requests' default encoding.
+    r.encoding = r.apparent_encoding or "utf-8"
+
     return r.text
 
 
