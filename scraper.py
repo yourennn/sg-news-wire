@@ -51,7 +51,7 @@ def fetch_html(url):
 
     # Detect the actual character encoding instead of blindly
     # accepting requests' default encoding.
-    r.encoding = r.apparent_encoding or "utf-8"
+    r.encoding = "utf-8"
 
     return r.text
 
