@@ -255,18 +255,68 @@ def infer_dates_from_page_order(rows, now):
 
 
 def fetch_zaobao(cache, limit=10):
-    soup = BeautifulSoup(fetch_html(f"{ZAOBAO_BASE}/realtime"), "html.parser")
+    url = f"{ZAOBAO_BASE}/realtime"
+
+    # Download the actual response received by GitHub Actions.
+    response = session.get(url, timeout=TIMEOUT)
+
+    print("\n========== ZAOBAO DIAGNOSTICS ==========")
+    print(f"HTTP status: {response.status_code}")
+    print(f"Final URL: {response.url}")
+    print(f"Content-Type: {response.headers.get('Content-Type')}")
+    print(f"HTML length: {len(response.text)}")
+
+    response.raise_for_status()
+
+    html = response.text
+    soup = BeautifulSoup(html, "html.parser")
+
+    # 1. Check page title.
+    print(f"Page title: {soup.title.get_text(strip=True) if soup.title else 'NO TITLE'}")
+
+    # 2. Check whether expected section names exist in visible text.
+    page_text = soup.get_text(" ", strip=True)
+
+    for term in ("新加坡", "国际"):
+        print(f"Contains {term}: {term in page_text}")
+
+    # 3. Print all heading elements.
+    headings = soup.find_all(["h1", "h2", "h3", "h4"])
+
+    print(f"Total headings: {len(headings)}")
+    print("First 30 headings:")
+
+    for heading in headings[:30]:
+        print("  -", heading.get_text(" ", strip=True))
+
+    # 4. Check whether news-related words exist in the raw HTML.
+    for term in ("新加坡", "国际"):
+        position = html.find(term)
+
+        if position >= 0:
+            print(f"\nHTML around {term}:")
+            print(html[max(0, position - 150):position + 350])
+        else:
+            print(f"\n{term} not found in raw HTML.")
+
+    print("========== END DIAGNOSTICS ==========\n")
+
     now = datetime.now(SGT)
     articles = []
+
     for section in ZAOBAO_SECTIONS:
         rows = zaobao_section_cards(soup, section, limit=limit)
         print(f"[zaobao] {section}: {len(rows)} headlines")
+
         todo = reuse_cached(rows, cache)
         print(f"[zaobao] {section}: fetching {len(todo)} new articles")
+
         with ThreadPoolExecutor(WORKERS) as pool:
             list(pool.map(zaobao_fill_article, todo))
+
         infer_dates_from_page_order(rows, now)
         articles.extend(rows)
+
     return articles
 
 
