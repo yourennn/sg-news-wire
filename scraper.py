@@ -87,42 +87,113 @@ ZAOBAO_BASE = "https://www.zaobao.com.sg"
 ZAOBAO_SECTIONS = ("新加坡", "国际")
 
 
-def zaobao_section_cards(soup, section_name, limit=10):
-    section_h2 = next(
-        (h2 for h2 in soup.find_all("h2") if h2.get_text(strip=True) == section_name),
-        None,
-    )
-    if section_h2 is None:
-        return []
 
-    container = section_h2.find_parent()
-    while container is not None:
-        if len(container.find_all("div", class_="card-content")) >= limit:
-            break
-        container = container.parent
-    if container is None:
+def zaobao_section_cards(soup, section_name, limit=10):
+    """
+    Extract Zaobao article links following a section heading.
+
+    Avoids depending on specific CSS classes such as card-content
+    and card-header, which may change when Zaobao updates its website.
+    """
+
+    section_names = {
+        "最新", "新加坡", "中国", "国际", "财经",
+        "东南亚", "言论", "娱乐", "生活", "体育",
+        "视频", "播客", "互动新闻", "专题", "保健", "热门"
+    }
+
+    # Find the requested section heading.
+    headings = soup.find_all(["h1", "h2", "h3", "h4"])
+
+    section_heading = next(
+        (
+            h for h in headings
+            if h.get_text(" ", strip=True) == section_name
+        ),
+        None
+    )
+
+    if section_heading is None:
+        print(f"[zaobao] Section heading not found: {section_name}")
         return []
 
     rows = []
-    for card in container.find_all("div", class_="card-content")[:limit]:
-        h2 = card.find("h2", class_="card-header")
-        link = card.find("a", href=True)
-        if not h2 or not link:
+    seen_urls = set()
+
+    # Traverse elements after this heading until the next section.
+    for node in section_heading.next_elements:
+
+        if getattr(node, "name", None) in ("h1", "h2", "h3", "h4"):
+            heading_text = node.get_text(" ", strip=True)
+
+            if heading_text in section_names:
+                break
+
+        if getattr(node, "name", None) != "a":
             continue
-        time_div = card.find("div", class_="text-brand-primary")
-        url = urljoin(ZAOBAO_BASE, link["href"])
+
+        href = node.get("href")
+
+        if not href:
+            continue
+
+        title = node.get_text(" ", strip=True)
+
+        # Ignore empty links and navigation labels.
+        if len(title) < 8:
+            continue
+
+        url = urljoin(ZAOBAO_BASE, href)
+
+        # Keep links belonging to Zaobao.
+        if not url.startswith((
+            "https://www.zaobao.com.sg/",
+            "https://www.zaobao.com/"
+        )):
+            continue
+
+        # Avoid duplicate article links.
+        if url in seen_urls:
+            continue
+
+        seen_urls.add(url)
+
+        # Try to extract the article's displayed time.
+        display_time = ""
+        parent = node
+
+        for _ in range(5):
+            parent = parent.parent
+
+            if parent is None:
+                break
+
+            text = parent.get_text(" ", strip=True)
+
+            match = re.search(
+                r"(?<!\d)(?:[01]?\d|2[0-3]):[0-5]\d(?!\d)",
+                text
+            )
+
+            if match:
+                display_time = match.group(0)
+                break
+
         rows.append({
             "source": "zaobao",
             "section": section_name,
-            "time": time_div.get_text(strip=True) if time_div else "",
+            "time": display_time,
             "sort_time": None,
-            "title": h2.get_text(strip=True),
+            "title": title,
             "url": url,
             "id": url,
-            "paragraphs": [],
+            "paragraphs": []
         })
-    return rows
 
+        if len(rows) >= limit:
+            break
+
+    return rows
 
 def zaobao_published_time(soup):
     for script in soup.find_all("script", attrs={"type": "application/ld+json"}):
