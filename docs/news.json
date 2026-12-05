@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:10:33+08:00",
+ "generated_at": "2026-12-05T10:20:36+08:00",
  "sources": {
   "zaobao": {
    "ok": false,
@@ -14,9 +14,30 @@
  "articles": [
   {
    "source": "8world",
+   "section": "国际",
+   "time": "Sat, 05 Dec 2026 10:16:03 +0800",
+   "sort_time": "2026-12-05T10:16:03+08:00",
+   "title": "美军战机在霍尔木兹海峡附近坠毁 飞行员获救",
+   "url": "https://www.8world.com/world/pilot-rescued-after-us-fighter-jet-went-down-near-strait-of-hormuz-3360916",
+   "id": "https://www.8world.com/world/pilot-rescued-after-us-fighter-jet-went-down-near-strait-of-hormuz-3360916",
+   "paragraphs": [
+    "美军一架F-16战斗机昨天（4日）在霍尔木兹海峡附近坠毁，飞行员随后获救。（图：CNN)",
+    "一架美军F-16战斗机昨天（4日）在霍尔木兹海峡附近坠毁，飞行员获救。",
+    "美国有线电视新闻网（CNN）引述两名知情人士报道，初步迹象显示，战机可能是被击落的，但坠毁原因仍有待查明。",
+    "其中一名消息人士透露，飞行员落入海峡后，先由一艘无人艇救起，再由美国空军搜救特遣队接走。",
+    "美国总统特朗普接受福克斯新闻访问时称，飞行员目前状况良好。",
+    "他随后在加利福尼亚州出席里根国防论坛时指出，也可能是飞机本身出现故障，目前尚无法确定坠毁原因。",
+    "英国海上贸易行动办公室通报，霍尔木兹海峡在本星期一、星期三和星期五均有油轮遇袭。",
+    "美国中央司令部也发布视频，显示美军星期四攻击一艘据称试图布设水雷的伊朗无人艇。",
+    "今年4月，一架美军F-15战机在伊朗上空被击落，美军随后展开大规模搜救行动。战争初期，也有三架美军F-15战机遭科威特防空部队误击坠毁。",
+    "Download our app and get the latest news updates on-the-go"
+   ]
+  },
+  {
+   "source": "8world",
    "section": "娱乐",
-   "time": "Sat, 05 Dec 2026 09:57:58 +0800",
-   "sort_time": "2026-12-05T09:57:58+08:00",
+   "time": "Sat, 05 Dec 2026 09:57:00 +0800",
+   "sort_time": "2026-12-05T09:57:00+08:00",
    "title": "言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉",
    "url": "https://www.8world.com/e-news/jerry-yan-ning-chang-3360881",
    "id": "https://www.8world.com/e-news/jerry-yan-ning-chang-3360881",
@@ -380,27 +401,6 @@
     "市场普遍预期，美国联邦储备局将在下星期的政策会议上加息25个基点。不过，最新就业数据出炉后，交易员调低了对联储局明年进一步加息的预期。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Fri, 04 Dec 2026 23:51:40 +0800",
-   "sort_time": "2026-12-04T23:51:40+08:00",
-   "title": "The Assembly Place网站遭未经授权访问",
-   "url": "https://www.8world.com/singapore/assembly-place-data-breach-3360791",
-   "id": "https://www.8world.com/singapore/assembly-place-data-breach-3360791",
-   "paragraphs": [
-    "The Assembly Place旗下网站的数据库遭未经授权访问。(图：Facebook/The Assembly Place)",
-    "本地上市共享居住空间运营商The Assembly Place旗下网站的数据库遭未经授权访问。集团表示，事件不涉及高度敏感的个人资料，目前也未发现任何资料遭滥用的迹象。",
-    "The Assembly Place Holdings今天（4日）在公司官网发布公告说，集团近日发现旗下学生宿舍Campus的网站数据库遭未经授权访问。",
-    "集团表示事件不涉及身份证或护照号码、出生日期及财务资料等高度敏感的个人资料。集团将继续密切关注事态发展。",
-    "集团已立即采取措施控制和处理事件，并加强网站的安全防护，也已向个人资料保护委员会通报此事。",
-    "集团目前正全面检讨旗下系统的安全性，并增设监测工具，进一步加强网络安全。",
-    "公司的初步调查显示，这起网络安全事件仅涉及集团旗下的Campus网站，目前没有迹象显示公司本身或集团旗下共享居住空间、酒店及服务式公寓业务的资讯科技系统受到影响。",
-    "集团表示，事件并未对集团的营运造成重大影响。根据目前掌握的资料，预计也不会对集团截至今年12月31日的财政年度造成重大财务影响。",
-    "公司将在事件出现重大进展时发布进一步公告。",
-    "《8视界新闻网》已向The Assembly Place、个人资料保护委员会及新加坡网络安全局询问更多详情。"
    ]
   },
   {
