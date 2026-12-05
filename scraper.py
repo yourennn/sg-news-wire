@@ -263,6 +263,7 @@ def fetch_zaobao(cache, limit=10):
 
     # Download the actual response received by GitHub Actions.
     response = session.get(url, timeout=TIMEOUT)
+    response.encoding = "utf-8"
 
     print("\n========== ZAOBAO DIAGNOSTICS ==========")
     print(f"HTTP status: {response.status_code}")
