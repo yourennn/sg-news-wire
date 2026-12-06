@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:00:51+08:00",
+ "generated_at": "2026-12-06T20:10:31+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,28 @@
   },
   "8world": {
    "ok": true,
-   "count": 20
+   "count": 19
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sun, 06 Dec 2026 20:06:09 +0800",
+   "sort_time": "2026-12-06T20:06:09+08:00",
+   "title": "英情报官员警告AI或酿灾难性风险 伦敦爆发大规模反AI示威",
+   "url": "https://www.8world.com/world/uk-ai-protest-3362071",
+   "id": "https://www.8world.com/world/uk-ai-protest-3362071",
+   "paragraphs": [
+    "英国首席情报官员警告，人工智能可能带来灾难性风险，全球应做好准备，应对未来一段时期大范围且复杂的网络动荡。在这同时,伦敦街头爆发大规模的反人工智能示威活动。",
+    "数百名示威者从英国广播公司总部外一路朝唐宁街游行，抗议人工智能带来的潜在危害，并呼吁加强监管。这场示威活动由30多个倡议团体和非营利组织联合发起。",
+    "倡议组织副主任文森特说：“早就应该提高人工智能的透明度和问责，是时候从硅谷手中收回权力交还给民众。”",
+    "英国军情六处处长梅特雷韦利在多哈论坛上警告，人工智能可能被用来研发武器，甚至攻击国家关键基础设施。",
+    "梅特雷韦利强调，各国必须携手合作，防止人工智能的发展超出人类的控制。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "国际",
@@ -560,25 +578,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Sun, 06 Dec 2026 16:34:00 +0800",
-   "sort_time": "2026-12-06T16:34:00+08:00",
-   "title": "韩国总统李在明夫妇正式入住青瓦台 总统府时隔四年多全面恢复功能",
-   "url": "https://www.8world.com/world/south-korean-president-lee-and-wife-complete-cheong-wa-dae-return-after-1-3361876",
-   "id": "https://www.8world.com/world/south-korean-president-lee-and-wife-complete-cheong-wa-dae-return-after-1-3361876",
-   "paragraphs": [
-    "韩国总统李在明夫妇正式入住位于总统府青瓦台的总统官邸，青瓦台时隔四年多全面恢复原有功能。",
-    "《韩联社》报道，随着青瓦台总统官邸的翻修工程竣工，李在明已经迁入官邸。",
-    "李在明自去年6月上任以来，一直同夫人金惠景住在首尔龙山区的总统官邸。",
-    "韩国前总统尹锡悦在2022年上任后，将总统办公室和官邸从青瓦台迁移到龙山区。",
-    "李在明上任后决定将两者迁回青瓦台，但由于官邸仍在翻修，总统办公室在去年12月率先迁回。",
-    "青瓦台发表声明说，随着总统官邸迁回原址，青瓦台时隔1672天，全面恢复原有功能。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "16:31",
@@ -612,22 +611,6 @@
     "Selina也大方让媒体拍摄母子互动，举手投足间流露出对儿子的疼爱，画面十分温馨。",
     "妹妹任容萱受访时也开心透露，这次全家人都到场为她加油。她笑说，自己当初透过芳姐接触匹克球，没想到一打就爱上，如今更成为匹克球教练。",
     "有趣的是，姐姐Selina私下也爱上这项运动。谈及姐姐的近况，任容萱笑说：“她现在也很会打匹克球，把身体顾好最重要！”",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Sun, 06 Dec 2026 16:26:00 +0800",
-   "sort_time": "2026-12-06T16:26:00+08:00",
-   "title": "男子将行动电源投入瓶罐回收机致损坏 警方介入调查",
-   "url": "https://www.8world.com/singapore/man-allegedly-placed-power-bank-into-bcrs-return-vending-machine-3361846",
-   "id": "https://www.8world.com/singapore/man-allegedly-placed-power-bank-into-bcrs-return-vending-machine-3361846",
-   "paragraphs": [
-    "男子疑似将行动电源投入饮料瓶罐回收机，卡坏瓶罐压缩机。（图：SGrecycle）",
-    "一名男子将一个行动电源投入饮料瓶罐回收机，导致机器内的压缩机卡住并损坏。回收机业者已报警，警方也已确认男子身份，调查仍在进行。 国家环境局（NEA）和饮料瓶罐退费制有限公司（BCRS Ltd）今天（6日）发布联合文告指出，事件发生在本月1日，地点是武吉巴督中第228座组屋底层的一台饮料瓶罐回收机。 闭路电视画面显示，一名男子在投入一个符合回收条件的饮料瓶罐后，再将一个行动电源投入回收机，导致机器内的压缩机卡住并损坏。 回收机营运商SGRecycle已在事发隔天（2日）向警方报案。 根据刑事法典，蓄意破坏罪一旦成立，可被判监最长两年、罚款，或两者兼施。",
-    "国家环境局与BCRS Ltd 强调，严正看待任何蓄意滥用回收机的行为。 这类行为除了会损坏机器，影响机器运作及给其他使用者带来不便，也可能构成公共安全隐患。 两家机构提醒公众，饮料瓶罐回收机只供回收印有押金标志的合格饮料瓶罐，不得投入其他物品。 公众若要丢弃行动电源等电子废弃物，应将物品投入指定的电子废弃物回收点，并可通过网站 go.gov.sg/ewastebinlocations 查询回收点的位置。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
    ]
