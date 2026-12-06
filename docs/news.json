@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:10:46+08:00",
+ "generated_at": "2026-12-06T18:20:31+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,15 +7,36 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 20
   }
  },
  "articles": [
   {
    "source": "8world",
    "section": "新加坡",
-   "time": "Sun, 06 Dec 2026 18:09:32 +0800",
-   "sort_time": "2026-12-06T18:09:32+08:00",
+   "time": "Sun, 06 Dec 2026 18:16:49 +0800",
+   "sort_time": "2026-12-06T18:16:49+08:00",
+   "title": "新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军",
+   "url": "https://www.8world.com/singapore/singapore-international-marathon-soh-rui-yong-rachel-see-national-champions-3361931",
+   "id": "https://www.8world.com/singapore/singapore-international-marathon-soh-rui-yong-rachel-see-national-champions-3361931",
+   "paragraphs": [
+    "我国长跑名将苏睿勇拿下新加坡国际马拉松男子组冠军，勇夺七连冠。（图：比亚迪新加坡国际马拉松）",
+    "新加坡国际马拉松赛（Singapore International Marathon）今天（6日）落下帷幕。",
+    "我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠。",
+    "苏睿勇的夺冠成绩是2小时3分33秒。他赢得了3万元的冠军奖金。这个金额也是上一届赛事冠军奖金的三倍。",
+    "女子组的桂冠，则被卫冕冠军施文丽收入囊中。她以3小时1分58秒的成绩第一个冲过重点线。",
+    "这不但是她连续第四次赢得这个项目的冠军，也是她职业生涯第六次赢得这个项目的冠军。",
+    "专业组方面，埃塞俄比亚选手阿莱穆（Dechasa Alemu）和白罗斯选手马祖罗纳克（Volha Mazuronak）则分别获得男女组的冠军。",
+    "女子组的桂冠被卫冕冠军施文丽收入囊中，连续第四次赢得这个项目的冠军，也是职业生涯第六次赢得这个项目的冠军。（图：比亚迪新加坡国际马拉松）",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Sun, 06 Dec 2026 18:09:00 +0800",
+   "sort_time": "2026-12-06T18:09:00+08:00",
    "title": "我国计划首次委任常驻阿曼大使 加强两国外交关系",
    "url": "https://www.8world.com/singapore/tharman-in-oman-3361926",
    "id": "https://www.8world.com/singapore/tharman-in-oman-3361926",
