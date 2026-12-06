@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:40:31+08:00",
+ "generated_at": "2026-12-06T17:50:33+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,30 @@
   },
   "8world": {
    "ok": true,
-   "count": 20
+   "count": 19
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sun, 06 Dec 2026 17:40:00 +0800",
+   "sort_time": "2026-12-06T17:40:00+08:00",
+   "title": "澳洲青少年社媒禁令近一年 Meta封锁逾150万个违规账户",
+   "url": "https://www.8world.com/world/meta-says-australia-social-media-ban-3361916",
+   "id": "https://www.8world.com/world/meta-says-australia-social-media-ban-3361916",
+   "paragraphs": [
+    "澳大利亚实施16岁以下青少年社交媒体禁令近一年，社交媒体平台Facebook和Instagram的母公司Meta表示，至今已经封锁超过150万个违规账户。",
+    "《路透社》报道，Meta发布的报告显示，自禁令生效以来，公司已封锁153万6000个16岁以下用户的Facebook和Instagram账户。",
+    "公司也加大力度打击违规行为，包括利用人工智能技术主动识别违规账户、简化家长举报违规账户的程序，以及加强防止青少年重新注册账户的措施。",
+    "澳洲政府出于对社交媒体影响青少年身心健康的担忧，在去年12月实施禁令，成为全球首个禁止16岁以下青少年使用社交媒体的国家。",
+    "不过，澳洲互联网监管机构发现，大多数青少年仍在使用社交媒体，当局因此批评科技巨头没有采取足够措施落实禁令。",
+    "这项禁令受到其他国家和地区政府的密切关注，也引起多家社交媒体公司的不满。",
+    "网络论坛平台Reddit已针对禁令提出法律挑战。澳洲政府代表律师上个月在最高法院表示，禁令对政治言论的限制程度有限，不涉及党派立场，而且具有正当理由。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "娱乐",
@@ -607,25 +627,6 @@
   },
   {
    "source": "8world",
-   "section": "国际",
-   "time": "Sun, 06 Dec 2026 15:31:00 +0800",
-   "sort_time": "2026-12-06T15:31:00+08:00",
-   "title": "斯里兰卡捣毁网络诈骗中心 逮捕120名外籍人士",
-   "url": "https://www.8world.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3361821",
-   "id": "https://www.8world.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3361821",
-   "paragraphs": [
-    "斯里兰卡警方捣毁一个网络诈骗中心，并逮捕120名外籍人士。",
-    "《法新社》报道，斯里兰卡警方根据中国当局提供的情报，突击搜查一个涉嫌从事网络诈骗的中心，并逮捕了39名中国人、79名越南人和两名柬埔寨人。所有嫌疑人将被还押到这个月16日。",
-    "斯里兰卡警方上个月和中国达成协议，加强网络诈骗案件的调查工作，同时也向美国联邦调查局寻求协助，以提升技术能力。",
-    "当局指出，由于斯里兰卡的签证规定相对宽松，加上拥有稳定的高速互联网基础设施，越来越多国际诈骗集团将犯罪活动转移到当地。",
-    "这些犯罪集团和东南亚各地大量涌现的诈骗园区有关，通过虚假恋爱关系、虚假加密货币投资项目和欺诈性博彩平台等手段，诱骗受害者。",
-    "今年以来，斯里兰卡警方已逮捕超过1200名涉嫌参与网络犯罪的外籍人士，其中大多数来自中国、越南和印度。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
    "section": "娱乐",
    "time": "Sun, 06 Dec 2026 15:21:00 +0800",
    "sort_time": "2026-12-06T15:21:00+08:00",
@@ -664,26 +665,6 @@
     "他强调，情报机构的职责正是识别国家安全风险，确保决策者知情，并协助美国在AI竞赛中保持领先优势。",
     "对于持有安全许可的黄仁勋未申报婚外情一事，拉特克利夫直言，黄仁勋毫无疑问应该披露这段关系。不过，他回避其他有关黄仁勋安全许可的问题，称涉及美国公民的事务应由其他情报机构处理，而非中情局。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Sun, 06 Dec 2026 15:11:21 +0800",
-   "sort_time": "2026-12-06T15:11:21+08:00",
-   "title": "泰国机场员工粗鲁搬下旅客行李 地勤公司道歉展开调查",
-   "url": "https://www.8world.com/southeast-asia/video-shows-luggage-handler-removing-bags-from-airport-carousel-3361801",
-   "id": "https://www.8world.com/southeast-asia/video-shows-luggage-handler-removing-bags-from-airport-carousel-3361801",
-   "paragraphs": [
-    "网上流传泰国机场员工粗鲁搬下旅客行李视频。（图：曼谷邮报）",
-    "泰国曼谷素万那普机场员工把尚未被领取的旅客行李从传送带上粗鲁移下，相关视频在网上广泛流传，涉事地勤公司随后公开道歉并展开调查。",
-    "《曼谷邮报》报道，机场管理方证实，视频中的员工来自曼谷全球航班地勤服务公司（Bangkok Flight Services，BFS），负责印度航空快运（Air India Express）IX896航班的行李处理工作。",
-    "机场表示，事发时，部分乘客仍在办理入境手续。员工为腾出传送带空间，以便接收下一趟航班的行李，便将尚未被领取的行李移下。",
-    "机场已联系航空公司及BFS，要求调查员工的行为，并由BFS进一步说明。",
-    "BFS于12月6日发表声明，向受影响旅客及相关人士道歉，承认员工的行为不可接受，违反公司的服务标准及操作规范。",
-    "公司已启动正式调查，并采取整改措施，要求员工遵守行李搬运和保管流程，加强现场监督，避免类似事件再次发生。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
