@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:40:31+08:00",
+ "generated_at": "2026-12-08T09:50:38+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,65 @@
   },
   "8world": {
    "ok": true,
-   "count": 20
+   "count": 19
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "娱乐",
+   "time": "Tue, 08 Dec 2026 09:50:21 +0800",
+   "sort_time": "2026-12-08T09:50:21+08:00",
+   "title": "NONO入狱后，朱海君被目击现身旗山天后宫",
+   "url": "https://www.8world.com/e-news/angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment-3363241",
+   "id": "https://www.8world.com/e-news/angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment-3363241",
+   "paragraphs": [
+    "（综合讯）老公NONO性侵案罪成入狱，金曲台语歌后朱海君近期也逐渐重返演艺圈，近日现身高雄旗山天后宫，担任金虎爷会亲善大使。",
+    "有民众在现场巧遇朱海君，发现她比过去明显消瘦许多，但气色不错，面对镜头仍亲切微笑、比赞。",
+    "照片曝光后，网友纷纷留言表示心疼，也赞赏她亲民、坚强。",
+    "朱海君过去曾减少演艺活动，并结束与豪记唱片长达14年的合作关系。今年开始逐渐恢复幕前工作，重新参与各类节目。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 08 Dec 2026 09:49:13 +0800",
+   "sort_time": "2026-12-08T09:49:13+08:00",
+   "title": "中国厨师伤重逝世同天 纽约地铁再有男子被刺身亡",
+   "url": "https://www.8world.com/world/spat-over-subway-seat-sparked-fatal-nyc-stabbing-3363236",
+   "id": "https://www.8world.com/world/spat-over-subway-seat-sparked-fatal-nyc-stabbing-3363236",
+   "paragraphs": [
+    "纽约公共交通系统今年以来发生的10起凶杀案。（图：纽约邮报）",
+    "42岁中国籍厨师梁杰财在美国纽约地铁遭围殴不治身亡 。就在他逝世当天，一名37岁美国男子在地铁上与另一名乘客因座位发生争执，在与妻子准备下车时遭对方连刺两刀，送院后不治。",
+    "这是纽约公共交通系统今年以来发生的第十起凶杀案。",
+    "美国媒体《纽约邮报》引述执法消息人士报道，这起袭击发生于上星期五（4日）下午4点左右，地点在曼哈顿第59街-哥伦布圆环站（Columbus Circle station）北向列车。",
+    "报道称，死者迈克尔·布朗（Michael Brown）当时和妻子在列车上，布朗随后与另一名乘客因座位发生口角。",
+    "而当两人准备从地铁站下车时，对方突然拔刀对布朗连刺两刀，随后逃离现场。",
+    "监控画面显示，布朗受伤后抓着扶手，踉跄地走上楼梯来到街面，妻子陪在他身边。他被紧急送院，过后宣告不治。",
+    "警方说，嫌疑人约19岁，留着辫发、身穿黑衣。当时与他同行的还有一名身穿米色外套、年龄约20多岁的女子。",
+    "在布朗遇刺当天， 早前在布鲁克林一座地铁站遭三个青少年围殴的42岁中国籍厨师梁杰财也伤重不治 。",
+    "梁杰财于11月25日下班回家途中在地铁遇袭，导致颅骨骨折及脑出血，送院后于上星期五（4日）伤重不治。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 08 Dec 2026 09:38:00 +0800",
+   "sort_time": "2026-12-08T09:38:00+08:00",
+   "title": "黑客盗文件勒索逾1亿元 雀巢展开调查",
+   "url": "https://www.8world.com/world/nestle-3363231",
+   "id": "https://www.8world.com/world/nestle-3363231",
+   "paragraphs": [
+    "全球最大的包装食品公司雀巢（Nestle）疑似发生网络安全事件，公司已展开调查，并表示业务照常运作。",
+    "公司说，在发现网安事件迹象后，立即委托外部专家评估情况。调查工作还在进行中，公司会根据调查进展，采取适当措施。",
+    "根据网安监测网站FrenchBreaches和Cyberattaque.org，黑客组织Emperador前天（6日）声称，窃取了雀巢约36万个文件、共51吉字节（Gigabyte）的数据。",
+    "组织威胁，如果雀巢不以加密货币比特币（Bitcoin）或门罗币（Monero）支付8000万美元 （约1亿340万新元） 的赎金，就会在这个月26日左右，公开这些数据。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -52,8 +107,8 @@
   {
    "source": "8world",
    "section": "国际",
-   "time": "Tue, 08 Dec 2026 09:29:39 +0800",
-   "sort_time": "2026-12-08T09:29:39+08:00",
+   "time": "Tue, 08 Dec 2026 09:29:00 +0800",
+   "sort_time": "2026-12-08T09:29:00+08:00",
    "title": "特朗普警告若政府停摆 将撤军削减援乌资金",
    "url": "https://www.8world.com/world/donald-trump-3363221",
    "id": "https://www.8world.com/world/donald-trump-3363221",
@@ -286,7 +341,7 @@
    "section": "国际",
    "time": "Tue, 08 Dec 2026 07:21:00 +0800",
    "sort_time": "2026-12-08T07:21:00+08:00",
-   "title": "涉打死华裔厨师 纽约两少年改控谋杀",
+   "title": "涉打死华裔厨师 纽约两青少年改控谋杀",
    "url": "https://www.8world.com/world/new-york-murder-3363176",
    "id": "https://www.8world.com/world/new-york-murder-3363176",
    "paragraphs": [
@@ -339,24 +394,6 @@
     "美国国会正在加强审查英伟达如何遵守出口管制规定。黄仁勋上周先后接受了众议院的闭门问询和参议院的公开质询，预计星期四还将出席众议院情报委员会的机密听证会。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Tue, 08 Dec 2026 06:59:00 +0800",
-   "sort_time": "2026-12-08T06:59:00+08:00",
-   "title": "特斯拉与SpaceX无法达成共识 终止合并谈判",
-   "url": "https://www.8world.com/world/tesla-3363161",
-   "id": "https://www.8world.com/world/tesla-3363161",
-   "paragraphs": [
-    "美国太空探索科技公司SpaceX创办人、首席执行官马斯克（Elon Musk）。（图：路透社）",
-    "美国电动车制造商特斯拉（Tesla）和太空探索科技公司（SpaceX）因为无法就估值等条件达成共识，终止合并谈判。",
-    "特斯拉向美国证券交易委员会（SEC）提交文件，宣布这个消息。",
-    "特斯拉股价应声下跌，跌幅一度达12%；太空探索科技公司股价则持平。",
-    "拥有这两家公司的美国富商马斯克（Elon Musk）原本希望通过合并，整合他的商业王国，加速推进人工智能的发展。如果成功，这将是史上规模最大的企业合并之一，并把特斯拉的能源、机械人和制造业务，同太空探索科技公司的火箭、星链（Starlink）卫星网络和xAI业务整合。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
@@ -455,27 +492,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Mon, 07 Dec 2026 23:44:00 +0800",
-   "sort_time": "2026-12-07T23:44:00+08:00",
-   "title": "新加坡和文莱近百人参与联合演习 提升爆炸后调查能力",
-   "url": "https://www.8world.com/singapore/exercise-solar-wind-post-blast-investigations-brunei-3363136",
-   "id": "https://www.8world.com/singapore/exercise-solar-wind-post-blast-investigations-brunei-3363136",
-   "paragraphs": [
-    "今年的演习共进行了五次实地引爆测试。（图：新加坡警察部队）",
-    "新加坡警察部队与文莱皇家警察部队举行联合演习，加强爆炸后调查能力。演习共有近100人参与，除了进行实地训练，也测试能以三维模型呈现爆炸现场的法证软件。",
-    "新加坡警察部队今天（7日）发文告表示，第七届太阳风演习（Exercise Solar Wind）于11月16日至19日在文莱举行，并获得内政科技局和卫生科学局的支持。",
-    "这项演习是警方持续加强爆炸后调查能力，以及深化与本地和海外机构合作的举措之一。",
-    "今年的演习共进行了五次实地引爆测试，为参与人员提供测试科技工具及研究爆炸效应的机会。",
-    "新加坡与文莱两国警察部队进行实地爆炸测试。（图：新加坡警察部队）",
-    "其中，内政科技局法证专业研究中心测试了一款自主研发的软件，能够生成爆炸现场的三维模型，并标记潜在证据的位置。",
-    "团队希望通过实地测试进一步完善软件，以便日后应用于实际调查工作。",
-    "此外，防御安全中心人员也参与演习，观察爆炸对周围环境造成的影响及破坏。",
-    "警方指出，贴近真实情况的演习场景，让参与人员有机会运用并提升调查及法证分析技能。"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "23:38",
@@ -493,44 +509,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Mon, 07 Dec 2026 23:35:04 +0800",
-   "sort_time": "2026-12-07T23:35:04+08:00",
-   "title": "Azalea发电邮通知Astrea债券持有人 持债金额等资料受影响",
-   "url": "https://www.8world.com/singapore/azalea-data-breach-astrea-bondholders-singapore-3363126",
-   "id": "https://www.8world.com/singapore/azalea-data-breach-astrea-bondholders-singapore-3363126",
-   "paragraphs": [
-    "淡马锡控股旗下Azalea投资管理公司（Azalea Investment Management）就早前的数据泄露事件，向Astrea私募股权债券持有人发出电邮通知。（图：iStock）",
-    "淡马锡控股旗下Azalea投资管理公司（Azalea Investment Management）就早前的数据泄露事件，向Astrea私募股权债券持有人发出电邮通知，证实外泄的个人资料包括身份证号码及所持债券金额。",
-    "据电邮内容，受影响的资料涵盖持有人的姓名、联络资料（住址、电邮地址或电话号码）、新加坡身份证号码、外国人身份证号码（FIN）或护照号码、国籍、原籍国，以及所持有Astrea债券金额。",
-    "公司强调，事件不涉及银行账户资料、密码或登录凭证。客户持有的Astrea债券也未受影响，相关管理系统照常运作。",
-    "Azalea表示，目前正持续监测相关平台和渠道，截至发送电邮时，尚未发现有关资料被公开或滥用的证据。",
-    "公司也指出，此次通知仅针对已确认受影响的Astrea债券相关资料。如果客户还持有Azalea旗下其他基金，或后续调查发现有更多资料受影响，公司将另行通知。",
-    "《8视界新闻网》早前报道 ，Azalea于本月1日公布，公司在上个月26日发现网络安全事件，导致系统及部分客户个人资料遭未经授权访问，约8万7000名投资者和债券持有人受影响。",
-    "公司已采取措施控制事态，聘请外部网络安全专家展开调查，并向新加坡金融管理局、个人资料保护委员会和警方通报。",
-    "金管局当时表示正密切跟进事件，并与公司合作查明根本原因及加强网络安全措施。",
-    "《8视界新闻网》已就最新进展联系Azalea，以了解更多详情。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "体育",
-   "time": "Mon, 07 Dec 2026 23:32:00 +0800",
-   "sort_time": "2026-12-07T23:32:00+08:00",
-   "title": "世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打",
-   "url": "https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131",
-   "id": "https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131",
-   "paragraphs": [
-    "法国的克里斯托·波波夫和韩国的安洗莹分别获颁年度最佳男、女单打选手奖项。",
-    "克里斯托·波波夫成为首位获选年度最佳男单的法国选手，安洗莹则是连续四年获奖。",
-    "韩国组合金元浩与徐承宰连续2年摘下年度最佳男子双打，中国组合刘圣书与谭宁连续3年拿下最佳女双，最佳混双是中国组合冯彦哲与黄东萍。",
-    "马来西亚男子双打选手戴伟钦获颁年度新秀奖。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
