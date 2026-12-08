@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:20:49+08:00",
+ "generated_at": "2026-12-08T09:30:47+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -13,13 +13,60 @@
  "articles": [
   {
    "source": "8world",
+   "section": "movies-shows",
+   "time": "Tue, 08 Dec 2026 09:30:12 +0800",
+   "sort_time": "2026-12-08T09:30:12+08:00",
+   "title": "金球奖入围名单揭晓！影后全道嬿创韩国演员纪录",
+   "url": "https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226",
+   "id": "https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226",
+   "paragraphs": [
+    "（综合讯）第84届金球奖（Golden Globe Awards）入围名单昨天（7日）公布。韩国影后全道嬿凭导演李沧东执导的《假如爱有如果》入围“最佳剧情片女主角”，成为首位获得金球奖该奖项提名的韩国演员，创下历史纪录。《假》共获4项提名。",
+    "Anne Hathaway凭“The Odyssey”角逐“最佳电影女配角”。由Christopher Nolan执导的“The Odyssey”，以9项提名成为本届最大赢家，也创下其个人金球奖生涯单片最高提名纪录。",
+    "Zendaya凭“The Drama”入围“电影音乐及喜剧类最佳女主角”，并凭电视剧“Euphoria”入围“电视剧情类最佳女主角”。",
+    "Taylor Swift则凭“Toy Story 5”片尾曲入围“最佳原创歌曲”。",
+    "“Black Ball”和“Open Invitation”则各获得7项提名。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 08 Dec 2026 09:29:39 +0800",
+   "sort_time": "2026-12-08T09:29:39+08:00",
+   "title": "特朗普警告若政府停摆 将撤军削减援乌资金",
+   "url": "https://www.8world.com/world/donald-trump-3363221",
+   "id": "https://www.8world.com/world/donald-trump-3363221",
+   "paragraphs": [
+    "美国总统特朗普警告，如果联邦政府停摆，美国将从亚洲和欧洲撤走驻军，并进一步削减对乌克兰的资助。",
+    "特朗普在自家社交平台发文说，如果民主党迫使政府停摆，美国将被迫从亚洲、欧洲包括乌克兰和北大西洋公约组织盟国、以及非洲和其他地区撤走美军。",
+    "此外，美国也将无法继续对外提供任何援助，包括对乌克兰的援助，也无法向入境美国的非法移民发放救助金。",
+    "他说，在来自索马里的非法移民群体中，多达98%依靠纳税人资助的社会福利维生。",
+    "特朗普在另一则帖文中批评，国会愿意向乌克兰提供无限量的资金、弹药和全球最先进的武器，却拒绝通过他要求的庞大军费预算，做法实在讽刺。",
+    "美国联邦政府的临时拨款星期五（11日）到期。共和、民主两党正设法在期限前达成协议，避免联邦政府停摆。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
    "section": "国际",
    "time": "Tue, 08 Dec 2026 09:15:00 +0800",
    "sort_time": "2026-12-08T09:15:00+08:00",
    "title": "英伟达总法律顾问：审核超速国际时没发现异常",
    "url": "https://www.8world.com/world/nvidia-jensen-huang-3363216",
    "id": "https://www.8world.com/world/nvidia-jensen-huang-3363216",
-   "paragraphs": []
+   "paragraphs": [
+    "英伟达（NVIDIA）总法律顾问蒂姆·泰特。（图：路透社）",
+    "晶片巨头英伟达的总法律顾问泰特（Tim Teter）表示，公司在审核总部设在新加坡的云计算服务公司超速国际（Megaspeed）是否适合成为客户时，对方缺乏营收和股权结构的情况，并未引起公司高管的担忧。",
+    "泰特上星期接受众议院中国问题特设委员会和外交事务委员会的闭门质询。两个委员会昨天（7日）公布长达183页的问询记录。",
+    "泰特向委员会解释，对超速国际的尽职调查没有发现任何危险信号，因此公司在2023年将超速国际纳入客户名单。",
+    "泰特也对公司没有追踪售出晶片的做法辩护，并将公司销售晶片的情况，同丰田汽车生产的车辆最终落入活跃于中东和非洲的恐怖组织伊斯兰国手中，相提并论。",
+    "根据问询记录，泰特在超速国际拒绝让英伟达进入位于马来西亚的设施进行合规检查后，指示将超速国际列入英伟达的禁售名单，并随即通知首席执行官黄仁勋。不过，英伟达没有将这项决定告知美国政府。",
+    "当被问及是否知道超速国际把英伟达晶片转运到中国时，泰特回应说，他至今都不清楚此事，没有人对晶片被转运一事提出质疑。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
   },
   {
    "source": "8world",
@@ -464,48 +511,6 @@
     "马来西亚男子双打选手戴伟钦获颁年度新秀奖。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Mon, 07 Dec 2026 23:31:56 +0800",
-   "sort_time": "2026-12-07T23:31:56+08:00",
-   "title": "涉经营泰国非法代孕团伙 中国女子赴狮城前在机场被捕",
-   "url": "https://www.8world.com/southeast-asia/thai-police-arrest-chinese-woman-illegal-surrogacy-3363121",
-   "id": "https://www.8world.com/southeast-asia/thai-police-arrest-chinese-woman-illegal-surrogacy-3363121",
-   "paragraphs": [
-    "女子被待返警局接受盘问。（图：Kanchanaburi News）",
-    "一名涉嫌在泰国经营非法代孕团伙的中国籍女子，在准备飞往新加坡前落网。警方相信，她是早前遭破获的跨国代孕网络成员，也是团伙重启业务后的关键人物。",
-    "泰国媒体《The Thaiger》报道，警方于上星期六（5日）晚上约8点，在北榄府（Samut Prakan）的素万那普机场逮捕这名化名为Joyce的40岁女子。",
-    "她涉嫌招揽有意安排代孕的中国客户，并出资聘请泰国女性担任代孕母亲，同时负责协调整个代孕过程。",
-    "警方指出，Joyce也涉嫌管理团伙财务，以及联络泰国和海外的医生与医疗机构。",
-    "泰国第七警区上星期五（4日） 宣布 ，捣毁一个涉嫌招募泰国女性为中国客户代孕的跨国网络，并逮捕多名涉案人士。 警方进一步调查发现，这个网络与一名中国籍男子Zhao Ran过去经营的代孕团伙有关。",
-    "Zhao Ran于2020年因涉及跨境走私精子和胚胎，以及非法跨国代孕活动被捕，之后与同伙各被判监禁150年。",
-    "警方指出，当年部分团伙成员未被查获，得以逃脱并暂时停止活动。冠病疫情过后，随着案件受到的关注逐渐减少，部分旧成员重新集结，恢复非法代孕业务。",
-    "警方随后锁定40岁的Joyce，确认她是Zhao Ran旧网络的成员之一，也是这次重启业务的关键人物。",
-    "警方调查显示，Joyce涉嫌负责协调代孕的整个过程，包括挑选代孕母亲、安排体检、胚胎植入、孕期护理及分娩。 她也涉嫌安排婴儿出生证明、以父母名义办理户籍登记、申请护照，以及安排航班将婴儿带离泰国。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Mon, 07 Dec 2026 23:24:00 +0800",
-   "sort_time": "2026-12-07T23:24:00+08:00",
-   "title": "马国民行党中委会议决 陆兆福复任交通部长",
-   "url": "https://www.8world.com/southeast-asia/anthony-loke-resume-transport-minister-duties-3363116",
-   "id": "https://www.8world.com/southeast-asia/anthony-loke-resume-transport-minister-duties-3363116",
-   "paragraphs": [
-    "马来西亚交通部长陆兆福。（图：Facebook/Anthony Loke Siew Fook）",
-    "马来西亚民主行动党中央执行委员会今晚（7日）召开会议，议决党秘书长陆兆福恢复交通部长职务。",
-    "马国《中国报》报道，民行党中央执行委员会今晚发表文告，宣布上述决定。",
-    "文告指出，陆兆福也将捐出从现在起至本届国会届满的部长薪金和津贴，作为教育用途，相关详情将在日后公布。",
-    "根据早前报道，马国国家元首于今年9月18日批准前首相纳吉的有条件特赦，允许他以居家服刑的方式，服完SRC国际公司案的剩余刑期。",
-    "民行党隔天召开中委会会议。党秘书长陆兆福在会后宣布辞去交通部长职务，以表明民行党反对纳吉居家服刑的立场，不过，该党其他内阁成员继续留任。",
-    "吉隆坡高庭于11月10日裁定纳吉可居家服刑后，陆兆福当天宣布辞职决定即时生效。",
-    "不过，马国首相安华本月2日发表文告说，国家元首在召见陆兆福后，谕令他恢复交通部长职务，以确保国家交通领域的发展议程得以延续。",
-    "陆兆福接获御令后一直未公开表态，直到今晚才正式宣布接受御令，恢复交通部长职务。",
-    "Download our app and get the latest news updates on-the-go"
    ]
   },
   {
