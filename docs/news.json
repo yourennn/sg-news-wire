@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:10:32+08:00",
+ "generated_at": "2026-12-08T12:20:37+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,39 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "东南亚",
+   "time": "Tue, 08 Dec 2026 12:18:00 +0800",
+   "sort_time": "2026-12-08T12:18:00+08:00",
+   "title": "马国内政部：纳吉居家服刑 不增加政府营运开支",
+   "url": "https://www.8world.com/southeast-asia/najib-3363341",
+   "id": "https://www.8world.com/southeast-asia/najib-3363341",
+   "paragraphs": [
+    "马来西亚内政部表示，前首相纳吉居家服刑，不会给政府带来额外的营运开支。",
+    "马国《星报》报道，内政部以书面回应议员询问时说，监狱局通过优化现有人力资源，策略性地重新调配监狱官员的部署。",
+    "这让当局在现阶段无需承担额外的营运成本，或要求政府增加财政拨款的情况下，负责纳吉居家服刑期间的监督和保安工作。",
+    "在这同时，监狱局将继续评估加影监狱是否需要补充人手及调整人员，并综合考虑运作需求、囚犯人数和当前的安保风险水平，以确保监狱管理保持高效有序。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 08 Dec 2026 12:12:00 +0800",
+   "sort_time": "2026-12-08T12:12:00+08:00",
+   "title": "东京今年降雨量破纪录",
+   "url": "https://www.8world.com/world/japan-rain-3363336",
+   "id": "https://www.8world.com/world/japan-rain-3363336",
+   "paragraphs": [
+    "日本气象厅表示，东京市中心今年的降雨量达到2230毫米，创下1875年有记录以来的新高，并刷新1938年的旧纪录。",
+    "东京的雨季一般在6月，但今年整个夏季，当地频频出现强降雨。单是9月份，降雨量就达到70厘米，比平均水平高出三倍。",
+    "此外，东京今年也连续37天出现雨天，创下历史纪录。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -473,23 +506,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Tue, 08 Dec 2026 09:38:00 +0800",
-   "sort_time": "2026-12-08T09:38:00+08:00",
-   "title": "黑客盗文件勒索逾1亿元 雀巢展开调查",
-   "url": "https://www.8world.com/world/nestle-3363231",
-   "id": "https://www.8world.com/world/nestle-3363231",
-   "paragraphs": [
-    "全球最大的包装食品公司雀巢（Nestle）疑似发生网络安全事件，公司已展开调查，并表示业务照常运作。",
-    "公司说，在发现网安事件迹象后，立即委托外部专家评估情况。调查工作还在进行中，公司会根据调查进展，采取适当措施。",
-    "根据网安监测网站FrenchBreaches和Cyberattaque.org，黑客组织Emperador前天（6日）声称，窃取了雀巢约36万个文件、共51吉字节（Gigabyte）的数据。",
-    "组织威胁，如果雀巢不以加密货币比特币（Bitcoin）或门罗币（Monero）支付8000万美元 （约1亿340万新元） 的赎金，就会在这个月26日左右，公开这些数据。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "09:35",
@@ -507,24 +523,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "movies-shows",
-   "time": "Tue, 08 Dec 2026 09:30:00 +0800",
-   "sort_time": "2026-12-08T09:30:00+08:00",
-   "title": "金球奖入围名单揭晓！影后全道嬿创韩国演员纪录",
-   "url": "https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226",
-   "id": "https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226",
-   "paragraphs": [
-    "（综合讯）第84届金球奖（Golden Globe Awards）入围名单昨天（7日）公布。韩国影后全道嬿凭导演李沧东执导的《假如爱有如果》入围“最佳剧情片女主角”，成为首位获得金球奖该奖项提名的韩国演员，创下历史纪录。《假》共获4项提名。",
-    "Anne Hathaway凭“The Odyssey”角逐“最佳电影女配角”。由Christopher Nolan执导的“The Odyssey”，以9项提名成为本届最大赢家，也创下其个人金球奖生涯单片最高提名纪录。",
-    "Zendaya凭“The Drama”入围“电影音乐及喜剧类最佳女主角”，并凭电视剧“Euphoria”入围“电视剧情类最佳女主角”。",
-    "Taylor Swift则凭“Toy Story 5”片尾曲入围“最佳原创歌曲”。",
-    "“Black Ball”和“Open Invitation”则各获得7项提名。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
