@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:20:36+08:00",
+ "generated_at": "2026-12-08T10:30:56+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,30 @@
   },
   "8world": {
    "ok": true,
-   "count": 18
+   "count": 19
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "东南亚",
+   "time": "Tue, 08 Dec 2026 10:24:00 +0800",
+   "sort_time": "2026-12-08T10:24:00+08:00",
+   "title": "新山士姑来大道三车相撞 31人受伤",
+   "url": "https://www.8world.com/southeast-asia/three-vehicle-crash-on-skudai-highway-3363281",
+   "id": "https://www.8world.com/southeast-asia/three-vehicle-crash-on-skudai-highway-3363281",
+   "paragraphs": [
+    "马来西亚柔佛州新山士姑来大道清晨发生三车相撞事故。（图：星洲日报）",
+    "马来西亚柔佛州新山士姑来大道清晨发生三车相撞事故，涉及一辆工厂巴士、一辆拖格罗厘和一辆客货车，共有31人受伤。",
+    "拖格罗厘司机受困驾驶室，一度失去意识，获救后送院治疗。",
+    "马国媒体《星洲日报》报道，柔佛州消拯局文告指出，这起意外发生于今天（8日）凌晨4点42分，地点靠近士姑来柔佛花园的Kip Mart。",
+    "报道称，拉庆消拯局出动11名消拯员、一辆FRT型消防车和一辆紧急救援消防车到场支援。",
+    "消拯员使用救援器材将受困司机救出，在30名伤者中，21人是乘坐工厂巴士，另外九人乘坐客货车；伤者的伤势皆为皮外伤或骨折。",
+    "受事故影响，涉事路段一度只剩一条车道可通行，造成早高峰交通严重拥堵。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "体育",
