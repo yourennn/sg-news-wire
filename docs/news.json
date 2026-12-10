@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T07:40:37+08:00",
+ "generated_at": "2026-12-11T07:50:45+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,21 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "东南亚",
+   "time": "Fri, 11 Dec 2026 07:45:00 +0800",
+   "sort_time": "2026-12-11T07:45:00+08:00",
+   "title": "马国砂拉越州选明天举行 139万合格选民将投票",
+   "url": "https://www.8world.com/southeast-asia/sarawak-state-polls-3366711",
+   "id": "https://www.8world.com/southeast-asia/sarawak-state-polls-3366711",
+   "paragraphs": [
+    "马来西亚砂拉越州议会选举定即将举行。（图：婆罗洲邮报）",
+    "马来西亚砂拉越州议会选举定明天（12日）举行。当地139万名合格选民将前往1300多个投票站，投下手中神圣的一票。 《马新社》报道，马国选举委员会秘书凯鲁沙里尔（Khairul Shahril Idrus）说，选委会安排了2万8000多人到各投票站，检查投票箱、选票等物品，确保选举过程顺利。 选委会也提醒，所有竞选活动必须在今晚（11日）午夜前结束。 投票站一般将从早上7点半开放到傍晚5点半。选委会呼吁选民履行义务，踊跃投票。 目前，有29个选区因没有对手，无需投票。其余53个选区的选举结果会在所有计票工作完成后，正式公布。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "新加坡",
@@ -535,20 +550,6 @@
     "弹劾动议最终在国会以169的高票赞成获得通过。",
     "弹劾内容包括最高法院没有在前总统尹锡悦宣布戒严期间采取行动捍卫司法权。",
     "这是韩国现代史上首次有最高法院院长遭弹劾。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Thu, 10 Dec 2026 22:50:37 +0800",
-   "sort_time": "2026-12-10T22:50:37+08:00",
-   "title": "餐饮管理平台Atlas Kitchen遭入侵  约34万食客个资外泄",
-   "url": "https://www.8world.com/singapore/atlas-kitchen-data-breach-3366476",
-   "id": "https://www.8world.com/singapore/atlas-kitchen-data-breach-3366476",
-   "paragraphs": [
-    "餐饮营运平台Atlas Kitchen遭入侵，导致74家餐饮业者的34万名顾客个人资料及订单详情外泄。 《8视界新闻网》早前报道 ，Atlas Kitchen的系统是在11月27日至28日遭骇客入侵。 Atlas Kitchen今天（10日）答复亚洲新闻台CNA询问表示，有未经授权的人士取得平台的访问凭证，并在上个月27日和28日获取食客的订单记录。 外泄的资料包括食客的姓名、电邮地址、手机号码、付款方式以及订餐日期、餐点、消费金额和订单备注等，但不包括银行卡号码、银行账户资料或密码。 公司表示，受影响的订单记录包括过去以及未来的新订单。不过公司至今都没有接获任何食客因为这起事件而蒙受金钱损失的通报，也未发现外泄资料被公开或兜售。 公司也说，有数百家餐饮业者使用公司的平台，不过并非所有使用公司平台的餐饮业者都受到影响。受影响的都是在新加坡营运的商家。 一些受影响的商家包括Khao, Jett Barbecue, Epikebabs以及Dame Museum Cafe. Atlas Kitchen是在11月27日发现平台出现可疑活动，随即阻断相关的访问权限，同时在隔天撤销所有的访问令牌(Access Token)。 直到12月1日深夜，公司接获商家通报，指有食客收到含有真实订单资料的诈骗信息，公司才确认个资外泄。 公司在隔天凌晨，向约1700名食客发出诈骗警告，并联络受影响的商家。同时也通报个人资料保护委员会（PDPC）。 公司也在本月4日向委员会提交详细报告，并在昨天（9日）代表提出要求的商家通知受影响的食客。 目前，公司已经委任独立网络安全公司展开调查，同时加强平台的访问管控。 公司也提醒食客，即使收到的信息含有真实的订单详情，也应保持警惕，尤其是当对方要求付款或缴付订金时，应直接向商家核实。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
    ]
