@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:30:52+08:00",
+ "generated_at": "2026-12-10T22:40:43+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -13,9 +13,51 @@
  "articles": [
   {
    "source": "8world",
+   "section": "movies-shows",
+   "time": "Thu, 10 Dec 2026 22:35:00 +0800",
+   "sort_time": "2026-12-10T22:35:00+08:00",
+   "title": "新传媒发起“Local Heroes”活动，全城征集“英雄”故事",
+   "url": "https://www.8world.com/movies-shows/mediacorp-local-heroes-3366561",
+   "id": "https://www.8world.com/movies-shows/mediacorp-local-heroes-3366561",
+   "paragraphs": [
+    "生活中总有这样一群普通人：他们默默关怀弱势、在逆境中坚韧前行，或主动跨越隔阂凝聚邻里。这些看似微小的日常善举，恰恰凝聚着最动人的“新加坡精神”。",
+    "为了让这份善意与勇气被更多人看见，新传媒即日起发起全新“Local Heroes”活动，邀请公众分享身边的真实故事。",
+    "这次的活动旨在发掘不求回报、以实际行动为社区带来积极改变的普通人。征集内容主要围绕以下3大主题：",
+    "多元与共融（Diversity and Inclusion）： 跨越种族、年龄与背景限制，主动搭建沟通桥梁，促进不同群体理解与团结的推动者。",
+    "关怀与团结（Care and Togetherness）： 在他人需要时及时伸出援手，用无私付出温暖社区的守护者。",
+    "坚韧与毅力（Resilience and Perseverance）： 直面人生逆境毫不退缩，以自身经历鼓舞他人的榜样。",
+    "新传媒将从投稿中筛选部分动人经历制作成短篇视频，并于2027年3月起陆续在属下社交媒体平台及 meWATCH 上线。此外，本次活动也响应社会及家庭发展部（Ministry of Social and Family Development，MSF）的“Better Starts with Us”倡议，鼓励大众从自身做起，以点滴行动共建更有温度的社会。",
+    "无论是多年照料邻里的热心居民，还是默默奉献的社区义工，别让他们的故事被埋没。即日起至12月31日，欢迎踊跃提名你心中的平凡英雄，让正能量持续传播。欢迎点击 此 投稿及阅读故事。",
+    "新传媒属下电台LOVE 972、Class 95、Gold 905、Warna 942及Oli 968的听众，也可通过各电台热线或WhatsApp分享故事。",
+    "Download our app and get the latest news updates on-the-go"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Thu, 10 Dec 2026 22:31:01 +0800",
+   "sort_time": "2026-12-10T22:31:01+08:00",
+   "title": "涉嫌11次驾驶已注销车辆上路 36岁男子面对33项控状",
+   "url": "https://www.8world.com/singapore/man-charged-using-deregistered-vehicle-11-times-3366511",
+   "id": "https://www.8world.com/singapore/man-charged-using-deregistered-vehicle-11-times-3366511",
+   "paragraphs": [
+    "36岁本地男子涉嫌今年11次驾驶已注销的车辆上路，今天被控上庭，面对33项控状。（图：CNA/Calvin Oh）",
+    "一名36岁本地男子涉嫌今年先后11次驾驶已注销且没有有效路税和保险的车辆上路，今天（10日）被控上法庭，面对33项控状。",
+    "陆路交通管理局今天（10日）在Facebook发文说，被告Lionel Heng Jia Hao面对的33项控状中，有11项涉及使用已注销的车辆，其余涉及使用没有有效路税的车辆，以及使用没有有效保险的车辆。",
+    "陆交局执法人员早前在一条通往多层停车场的支路截停涉案车辆，经查发现车辆已注销。",
+    "陆交局提醒公众，持有或使用未经注册或已注销的车辆，一旦罪成，可被判罚款最高2万元、监禁最长两年，或两者兼施。重犯者面对的最高刑罚加倍。",
+    "使用没有有效路税的车辆，可被判罚款最高2000元。",
+    "使用没有保险保障的机动车辆，则可被判罚款最高1000元、监禁最长三个月，或两者兼施。",
+    "陆交局表示，将继续保障所有道路使用者的安全。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
    "section": "国际",
-   "time": "Thu, 10 Dec 2026 22:30:21 +0800",
-   "sort_time": "2026-12-10T22:30:21+08:00",
+   "time": "Thu, 10 Dec 2026 22:30:00 +0800",
+   "sort_time": "2026-12-10T22:30:00+08:00",
    "title": "不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州",
    "url": "https://www.8world.com/world/putin-holds-his-annual-end-of-year-press-conference-in-moscow-3366546",
    "id": "https://www.8world.com/world/putin-holds-his-annual-end-of-year-press-conference-in-moscow-3366546",
@@ -180,8 +222,8 @@
   {
    "source": "8world",
    "section": "新加坡",
-   "time": "Thu, 10 Dec 2026 22:04:19 +0800",
-   "sort_time": "2026-12-10T22:04:19+08:00",
+   "time": "Thu, 10 Dec 2026 22:04:00 +0800",
+   "sort_time": "2026-12-10T22:04:00+08:00",
    "title": "近12米高活圣诞树亮灯 福康宁公园洋溢佳节气息",
    "url": "https://www.8world.com/singapore/fort-canning-christmas-market-3366461",
    "id": "https://www.8world.com/singapore/fort-canning-christmas-market-3366461",
@@ -725,46 +767,6 @@
    "id": "https://www.8world.com/singapore/tye-singapores-big-bets-3366351",
    "paragraphs": [
     "尽管有预测显示，明年下半年的市场需求可能放缓，本地人工智能企业仍然对增长前景保持乐观。受访专家指出，要维持人工智能行业蓬勃发展的势头，关键在于企业如何善用这项科技，同时协助员工掌握所需技能以适应变化。 利用人工智能科技，监督工作场所安全。本地企业Ailytics凭借这项技术，不仅实现营收翻倍，还让公司业务版图从原本的八个国家扩大到15个国家。 Ailytics创办人兼总裁陈威妆说：“我认为人们现在更了解人工智能能发挥什么作用了。它不一定局限于视觉识别技术。大家因此更积极地探索如何利用人工智能改善日常运营，尤其是在工作安全和生产力方面。随着这方面的需求增加，我们也开始接到来自各类项目的咨询。” 经济发展局的数据显示，今年首十个月，已有至少15家跨国企业承诺扩大在我国的业务规模。受访专家认为，企业如何运用人工智能科技，将成为未来几年的关键。 新加坡国立大学商学院教授艾格华说：“人工智能不一定带来营收增长，当然你可以说,在短期内，引入任何新技术都能带来一定收益，但如果要取得长期效益，企业就必须审视自身的商业模式，并思考如何进一步拓展业务。” 专家也说，企业必须帮助员工，在现有专业知识和技能的基础上，进一步掌握人工智能技能。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Thu, 10 Dec 2026 18:30:00 +0800",
-   "sort_time": "2026-12-10T18:30:00+08:00",
-   "title": "新加坡向全世界征集创意灯光方案 在市中心打造世界级夜间体检",
-   "url": "https://www.8world.com/singapore/innovative-lighting-solutions-to-deliver-a-world-class-night-time-3363961",
-   "id": "https://www.8world.com/singapore/innovative-lighting-solutions-to-deliver-a-world-class-night-time-3363961",
-   "paragraphs": [
-    "市区重建局提供为市中心打造创意灯光的构想图。",
-    "为进一步提升我国的城市活力和吸引力，政府将向全球征集创意灯光设计方案，在市中心打造世界级的夜间体验。当局也将在中央区设立沙盒试验区，鼓励业者推出更具创意的招牌和展示设计。",
-    "国家发展部长徐芳达宣布，市区重建局将在明年举办国际公开设计比赛，征集创新的灯光设计方案，为我国标志性的滨海湾和新加坡河一带增添夜间魅力。",
-    "徐芳达指出，市中心往往是新加坡向世界展示的门面，体现了新加坡作为一个充满活力、独具特色的国际城市的形象。有鉴于新加坡炎热潮湿的气候，傍晚和夜间是人们能够更舒适地享受城市生活的时段。",
-    "他进一步阐述，设计竞赛针对的是公共设施和公共基础设施，市区重建局也会与滨海湾一带的建筑物业主及其他伙伴合作，探讨他们的建筑物如何为这项工作作出贡献。",
-    "他说：“作为近期的下一步行动，市区重建局将与业界伙伴合作，为滨海湾打造协调一致、独具特色的城市天际线灯光体验。 ”",
-    "多家建筑物业主，包括滨海湾金沙、邦典置地集团（Pontiac Land Group）、华业集团／新加坡置地集团（UOL Group/SingLand），以及持有新加坡摩天观景轮的思达集团（Straco Corporation），都已表示支持这项计划，并有意为实现这一共同愿景作出贡献。",
-    "当局将在本月展开咨询服务招标，聘请灯光设计专业人士，协助评估滨海湾一带现有建筑物的潜力，并发掘相关机会。",
-    "另外，当局将会在中央区设立创意招牌区（Creative Signage Zones），沙盒试验区会暂时放宽部分条例，让相关业者和能够提出、测试和完善新的创意构想，当局也会在招牌指导原则方面给予更大的灵活性。",
-    "这项计划的可能性包括允许更大面积的招牌和更高的装置，同事也可采用新的展示形式，例如动态多媒体显示屏和建筑外墙投影。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Thu, 10 Dec 2026 18:05:00 +0800",
-   "sort_time": "2026-12-10T18:05:00+08:00",
-   "title": "黄仁勋今天第三度接受美国国会议员质询",
-   "url": "https://www.8world.com/world/embattled-nvidia-ceo-jensen-huang-faces-new-congress-grilling-3366321",
-   "id": "https://www.8world.com/world/embattled-nvidia-ceo-jensen-huang-faces-new-congress-grilling-3366321",
-   "paragraphs": [
-    "美国人工智能晶片巨头英伟达首席执行官黄仁勋。（图：法新社）",
-    "美国人工智能晶片巨头英伟达（Nvidia）首席执行官黄仁勋（Jensen Huang）今天（10日）将第三度接受美国国会议员质询。",
-    "《法新社》报道，这次质询内容将是涉及他与一名疑似中国间谍的婚外情，以及受到严格出口管制的先进晶片流入中国的问题。",
-    "这次质询将在美国众议院情报委员会闭门进行，同上一次全国电视直播的听证会不同。",
-    "委员会共和党籍主席克劳福德（Rick Crawford）表示，由于背景不同，因此提出的问题也会不同。",
-    "委员会主要关注国家安全事务，黄仁勋预计将继续面对有关敏感技术外流和国家安全风险的质询。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
    ]
