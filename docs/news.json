@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:10:38+08:00",
+ "generated_at": "2026-12-11T09:20:36+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,20 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Fri, 11 Dec 2026 09:10:00 +0800",
+   "sort_time": "2026-12-11T09:10:00+08:00",
+   "title": "微软紧急发布安全更新 修补视窗伺服器软件严重漏洞",
+   "url": "https://www.8world.com/world/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-3366736",
+   "id": "https://www.8world.com/world/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-3366736",
+   "paragraphs": [
+    "科技巨头微软公司提前发布紧急安全更新，以修补旗下视窗伺服器运行网站和网络应用程序软件中一个严重漏洞。 《路透社》引述微软方面的消息说，有关漏洞已被公开，并被一些黑客利用发动攻击。 公司促请用户尽快安装，尤其是优先处理那些对互联网开放，以及处理敏感或关键业务应用程序的伺服器。 报道指出，根据美国网络安全与基础设施安全局（US Cybersecurity and Infrastructure Security Agency, CISA）的数据，截至前天（9日），今年共有337个已知遭到利用的漏洞清单，年比激增104个。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "movies-shows",
@@ -445,27 +459,6 @@
     "王裕婷还专门设计柔软的3D打印保护套，将标签固定在猫咪项圈上。",
     "除了定位设备，CATSAFE也设有社区通报机制。每只参与计划的猫咪都有专属的通报表格，可通过扫描二维码海报或登录网站 catsafesg.org 打开；任何目击者无须事先知道投喂者的联系方式、加入聊天群组，或先找到海报，就能分享目击记录，这些信息会直接传送至相关投喂者的Telegram私人群组，让他们及时掌握猫咪的最新动向。",
     "这套定位与社区互助机制，已在实际寻猫过程中发挥作用。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Thu, 10 Dec 2026 23:58:45 +0800",
-   "sort_time": "2026-12-10T23:58:45+08:00",
-   "title": "将30公分长鳗鱼插入尿道 男子羞于启齿两天后才求医",
-   "url": "https://www.8world.com/southeast-asia/doctors-remove-eel-from-mans-bladder-in-vietnam-3366656",
-   "id": "https://www.8world.com/southeast-asia/doctors-remove-eel-from-mans-bladder-in-vietnam-3366656",
-   "paragraphs": [
-    "越南胡志明市一名男子将一条30公分长的鳗鱼插入尿道，医生通过内窥镜手术，将已死亡的鳗鱼完整取出。（图：Tuoi Tre News）",
-    "越南胡志明市一名男子将一条 30 公分长的鳗鱼插入尿道，导致鳗鱼进入膀胱后死亡。男子因羞于启齿，拖延两天才求医，所幸医生成功将鳗鱼完整取出。",
-    "越南媒体 Tuoi Tre News 报道，胡志明市嘉定人民医院（ Gia Dinh People’s Hospital ）星期一（ 7 日）收治这名 69 岁男子。",
-    "男子透露，他于上星期六（ 5 日）将鳗鱼插入尿道，随后感觉鳗鱼在体内移动，并出现血尿症状。",
-    "由于羞于启齿，加上以为鳗鱼能够自行排出，男子拖延了两天才求医。",
-    "电脑断层扫描结果显示，男子的膀胱内有一个卷曲的长条状异物，与他所描述的情况吻合。",
-    "医生通过内窥镜手术，将已死亡的鳗鱼完整取出。男子的尿道黏膜出现肿胀和充血，但泌尿道并无严重损伤。他术后恢复良好。",
-    "主刀医生表示，这类病例极为罕见，并警告将异物插入尿道或自行尝试取出异物，可能造成严重损伤，甚至导致尿道穿孔。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
