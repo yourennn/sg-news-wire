@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:00:51+08:00",
+ "generated_at": "2026-12-11T10:10:40+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,20 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "财经",
+   "time": "Fri, 11 Dec 2026 09:59:00 +0800",
+   "sort_time": "2026-12-11T09:59:00+08:00",
+   "title": "美股暴跌3%拖累亚洲股市 多地股市早盘纷纷下挫",
+   "url": "https://www.8world.com/finance/asia-stocks-3366761",
+   "id": "https://www.8world.com/finance/asia-stocks-3366761",
+   "paragraphs": [
+    "美国华尔街股市猛跌3%，拖累多个亚洲股市在早盘开市后纷纷下挫。 日本东京日经指数开盘后，滑落超过3%，新闻前报5万7920点，跌1894点。 韩国综合指数也重挫超过4%，报5157点。其中，三星电子、SK海力士等科技类股猛跌5%到7%之间。 台湾加权指数早盘一度下探到3万7066点；新闻前报3万7092点，跌1788点或超过4%。 我国海峡时报指数也下滑近2%，新闻前报4832点，跌77点。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -508,21 +522,6 @@
    "id": "https://www.8world.com/finance/us-consumer-prices-fell-in-november-3366681",
    "paragraphs": [
     "虽然汽油价格下跌，略微缓解了通货膨胀压力，但美国的通胀率持续偏高，劳动市场则保持稳定。 美国劳工部公布，上个月的消费物价指数按月微跌0.1%、年比升高3.7%，符合市场预期。 不包括食品和能源在内的核心指数则按月上升0.2%、年比升高2.9%。 与此同时，劳工部公布，上星期有19万3000人首次领取失业救济金，比前个星期多1万2000人。持续申领人数则减少5万1000个，到166万1000人，处于与低失业率相符的水平。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Fri, 11 Dec 2026 06:45:00 +0800",
-   "sort_time": "2026-12-11T06:45:00+08:00",
-   "title": "美国将延长同中国贸易休战协议",
-   "url": "https://www.8world.com/world/trump-says-us-will-extend-trade-truce-with-china-3366676",
-   "id": "https://www.8world.com/world/trump-says-us-will-extend-trade-truce-with-china-3366676",
-   "paragraphs": [
-    "中国国家主席习近平和美国总统特朗普。（图：法新社）",
-    "美国将延长同中国的贸易休战协议。 美国总统特朗普是在答复媒体询问时，证实这点。 二十国集团峰会定下个星期一（14日）到星期二（15日），在佛罗里达州举行。预料，到时特朗普和中国国家主席习近平将在场边，举行两人今年来的第四次会晤，预计将讨论延长下个月10日到期的贸易休战协议。 有关协议把美国对华新增关税上限设在20%。如果协议失效，新增税率可能上升到40%。 此外，双方也同意探讨互相削减各自价值约300亿美元的非战略性商品关税。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
    ]
