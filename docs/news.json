@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:50:34+08:00",
+ "generated_at": "2026-12-12T07:01:06+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,30 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 20
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sat, 12 Dec 2026 06:56:00 +0800",
+   "sort_time": "2026-12-12T06:56:00+08:00",
+   "title": "美国伊斯兰中心外发生枪击案 造成1死1伤枪手被击毙",
+   "url": "https://www.8world.com/world/us-milwaukee-islamic-center-shooting-3367711",
+   "id": "https://www.8world.com/world/us-milwaukee-islamic-center-shooting-3367711",
+   "paragraphs": [
+    "美国威斯康星州密尔沃基市一座伊斯兰中心外发生枪击案。（图：CNN）",
+    "美国威斯康星州密尔沃基市一座伊斯兰中心外发生枪击案，造成一人死亡、一人受伤，枪手也遭击毙。",
+    "《美国有线电视新闻网》报道，密尔沃基警察总长诺曼说，事件发生在当地时间星期五下午。枪手开车抵达伊斯兰中心后，下车开枪扫射，造成一名受害者当场死亡，另一人受伤送院。",
+    "警方表示，19岁的枪手遭一名目击枪击案的持枪人士开枪击中，送院后伤重不治。",
+    "警方在现场搜获属于枪手的多件武器，也发现纳粹标志。",
+    "初步调查显示，这起枪击案是针对穆斯林群体的袭击。",
+    "事发的伊斯兰中心成立于上世纪90年代，除了为有需要的人提供食物，也推出计划，协助曾经服刑的穆斯林重新融入社会。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "财经",
