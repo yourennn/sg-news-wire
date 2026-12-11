@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:20:36+08:00",
+ "generated_at": "2026-12-12T07:30:57+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,86 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sat, 12 Dec 2026 07:27:00 +0800",
+   "sort_time": "2026-12-12T07:27:00+08:00",
+   "title": "OpenAI推出新一代模型 提高执行多种任务的能力",
+   "url": "https://www.8world.com/world/openai-unveils-new-model-gpt-63-astra-3367731",
+   "id": "https://www.8world.com/world/openai-unveils-new-model-gpt-63-astra-3367731",
+   "paragraphs": [
+    "人工智能聊天机器人ChatGPT的开发商OpenAI推出新一代人工智能模型，提高执行多种任务的能力，同时把安全列为优先考量。",
+    "《法新社》报道，OpenAI推出的新模型Astra 6.3，在编写电脑程序、视觉设计、机械工程、游戏、娱乐和银行业务等领域，表现都比上一代模型出色。",
+    "新模型也能直接理解音频和视频内容，无需先将音频转换成文字，或从视频中提取静态画面。",
+    "OpenAI推出新模型之际，业界内外要求放慢先进人工智能技术研发步伐的呼声日益高涨。外界尤其担心，人工智能最终能在没有人类监督的情况下，自行开发更先进的模型。这项技术称为“递归式自我改进”（RSI）。",
+    "OpenAI首席执行官奥尔特曼强调，新模型并不具备这类自我改进的能力。",
+    "OpenAI也强调，安全仍是新模型的优先考量。与上一代模型相比，新模型在网络安全、生物和化学研究，以及递归式自我改进方面的能力，都没有增强或减弱。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Sat, 12 Dec 2026 07:26:38 +0800",
+   "sort_time": "2026-12-12T07:26:38+08:00",
+   "title": "维文：新加坡与芬兰可发挥互补优势 深化双边合作",
+   "url": "https://www.8world.com/singapore/vivian-balakrishnan-alexander-stubb-3367726",
+   "id": "https://www.8world.com/singapore/vivian-balakrishnan-alexander-stubb-3367726",
+   "paragraphs": [
+    "我国外交部长维文访问芬兰期间，会见芬兰总统斯图布（Alexander Stubb）。（图：Facebook/Vivian Balakrishnan）",
+    "我国外交部长维文昨天（11日）在赫尔辛基会见芬兰总统斯图布，双方就地缘政治局势、能源安全和多边体系的未来交换意见，并探讨如何加强双边合作。",
+    "维文指出，新加坡和芬兰虽然相隔遥远，但同样是小型开放经济体，面对瞬息万变的国际局势时拥有许多共同利益。两国也都重视维护国际法和以规则为基础的国际秩序。",
+    "双方还讨论如何在现有良好关系的基础上，进一步深化贸易和投资联系，并发挥两国在人工智能和新兴科技领域的互补优势。",
+    "Singapore Foreign Minister Vivian Balakrishnan called on Finnish President Alexander Stubb in Helsinki on December 11. They discussed geopolitical developments, energy security and the future of the multilateral system, as well as ways to strengthen bilateral cooperation.",
+    "Dr Balakrishnan noted that Singapore and Finland, though geographically distant, share many common interests as small, open economies navigating a rapidly changing world. Both countries also share a strong interest in upholding international law and a rules-based international order.",
+    "The two sides also discussed how Singapore and Finland can build on their excellent bilateral ties, deepen trade and investment links, and leverage their complementary strengths in AI and emerging technologies.",
+    "我国外交部长维文访问芬兰期间，会见芬兰总统斯图布（Alexander Stubb），双方就地缘政治局势、能源安全和多边体系的未来交换意见，并探讨如何进一步加强两国合作。",
+    "维文在社交媒体发文说，他昨天（11日）在芬兰首都赫尔辛基会见斯图布总统。他指出，新加坡和芬兰虽然相隔遥远，但同样是小型开放经济体，面对瞬息万变的国际局势时，拥有许多共同利益。",
+    "维文表示，两国都重视维护国际法和以规则为基础的国际秩序。"
+   ]
+  },
+  {
+   "source": "zaobao",
+   "section": "国际",
+   "time": "07:21",
+   "sort_time": "2026-12-12T07:21:13+08:00",
+   "title": "美政府宣布对量子计算技术实施出口管制",
+   "url": "https://www.zaobao.com.sg/news/world/story20261212-10143021",
+   "id": "https://www.zaobao.com.sg/news/world/story20261212-10143021",
+   "paragraphs": [
+    "美国特朗普政府继续收紧对关键技术的管控，针对与量子计算相关的软件及特定设备，提出新的出口限制措施。",
+    "法新社报道，美国商务部星期五（12月11日）宣布上述措施，主要针对特定低温计算机设计软件、大型冷却系统，以及量子计算所需的其他关键基础设施。",
+    "商务部说：“对量子技术和先进半导体技术实施适当管控至关重要，这是为了防止这些技术被用于破坏稳定的军事现代化活动，或者其他涉及国家安全问题的领域。”",
+    "根据拟议的限制措施，任何人将此类技术出口至美国境外，无论目的地为何处，均须申请出口许可证。",
+    "近几个月，美国一直在收紧对关键技术的出口管制。此前有情报评估显示，一些高端人工智能（AI）晶片绕过现有管控措施， 最终被中国客户获取。",
+    "中国是美国在人工智能发展竞赛中的主要竞争对手。有消息披露称，中国在违反美国出口管制的情况下，获取英伟达的高端晶片。",
+    "此事引发美国国会民主和共和两党议员的强烈不满，也是英伟达首席执行官黄仁勋婚外情风波中的核心问题。",
+    "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
+    "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
+    "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sat, 12 Dec 2026 07:18:00 +0800",
+   "sort_time": "2026-12-12T07:18:00+08:00",
+   "title": "普京同意在东正教圣诞节期间同乌克兰停火",
+   "url": "https://www.8world.com/world/putin-agreed-to-ukraine-holiday-ceasefires-3367721",
+   "id": "https://www.8world.com/world/putin-agreed-to-ukraine-holiday-ceasefires-3367721",
+   "paragraphs": [
+    "俄罗斯总统普京同意在元旦和明年1月初的东正教圣诞节期间，同乌克兰停火。乌克兰也表示支持停火建议。",
+    "《路透社》报道，美国总统特朗普在社交媒体发文说，他同普京进行了富有成效的电话会谈。普京同意从这个月31日到明年1月2日，以及明年1月6日到8日停火。俄乌双方也在考虑在这个月24日到26日的圣诞节期间停火。",
+    "乌克兰总统泽连斯基同特朗普通电话后表示，乌方支持在节日期间停火，各方将尽快敲定停火细节。他希望一切顺利，并希望这次停火结束后，双方不必再重返战场。",
+    "俄罗斯总统外交政策顾问乌沙科夫透露，停火建议是由普京提出的，并获得特朗普支持。",
+    "另一方面，特朗普表示，他同普京也敲定了早前达成的战俘交换协议。俄乌双方将展开新一轮战俘交换行动，让总共3404名战俘返回家园。",
+    "美国特使威特科夫表示，下个星期的战俘交换行动将是俄乌战争爆发以来规模最大的一次。美国特使将在新的一年继续推进和平谈判。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "国际",
@@ -590,47 +670,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Fri, 11 Dec 2026 21:59:00 +0800",
-   "sort_time": "2026-12-11T21:59:00+08:00",
-   "title": "捡到17万新元当“神的礼物”花掉 日本癌末男吃牢饭",
-   "url": "https://www.8world.com/world/japan-man-pocket-money-found-on-street-3367591",
-   "id": "https://www.8world.com/world/japan-man-pocket-money-found-on-street-3367591",
-   "paragraphs": [
-    "日本仙台一名癌末男子在离开医院回家途中，意外捡到一个装有 2200 万日元（约 17 万新元）的袋子。他将这笔巨款视为 “ 神的礼物 “ ，用来旅游和治疗，被捕后被判监禁六个月。",
-    "日本《朝日新闻》报道， 43 岁的末永拓也因于今年 3 月，取走保安公司运输中掉落的袋子后，被控遗失物侵占罪。",
-    "男子也被指用了袋子里的 1800 万日元（约 14 万新元）到越南以及日本伊势旅行，并进行癌症治疗。他之后在今年 7 月，也就是超出医生预估的存活期后被逮捕。",
-    "在案件初审中，辩护方称，男子事发时被告知生命仅剩两至三个月、处于自暴自弃状态，因此请求判处缓刑。",
-    "但检方称这是 “ 极其自私的犯行 “ ，要求判处监禁一年。",
-    "审理该案件的法官表示，即使男子事发时因诊断结果而自暴自弃，酌情也有限度。他指出，即使男子也无犯罪前科，也仍不适合判处缓刑。",
-    "根据报道，由于 2200 万日元（约 17 万新元）的款项已由保安公司的保险填补，末永拓需向保险公司每月支付 3 万日元（约 241 新元），但预计还清需要 50 年以上。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "zaobao",
-   "section": "国际",
-   "time": "21:57",
-   "sort_time": "2026-12-11T21:57:20+08:00",
-   "title": "特朗普私人俱乐部举行G20峰会 学者料形式大于实质",
-   "url": "https://www.zaobao.com.sg/news/world/story20261211-10142437",
-   "id": "https://www.zaobao.com.sg/news/world/story20261211-10142437",
-   "paragraphs": [
-    "（华盛顿综合电）美国总统 特朗普 下周将在佛罗里达州迈阿密的私人高尔夫俱乐部主持二十国集团（G20）峰会。",
-    "尽管共和党在中期选举惨败令他沦为 “跛脚鸭”总统 ，特朗普仍力图在世界舞台上展现排场与影响力，但分析员普遍认为，受限于国内政治实力削弱，这场峰会很可能形式大于实质，难有重大外交突破。",
-    "上个月刚与特朗普会晤的中国国家主席习近平确定将出席迈阿密峰会，这将是中美元首今年第四次会晤。俄罗斯总统普京将缺席，改由外长拉夫罗夫代表出席。乌克兰总统泽连斯基则未获邀请。",
-    "特朗普将峰会设在迈阿密特朗普国家多拉尔高尔夫俱乐部（Trump National Doral Miami），场内将有一座4.5米高的个人镀金雕像，纪念他2024年躲过暗杀的瞬间。",
-    "白宫星期四向法新社强调，特朗普集团同意以“成本价”承办峰会活动，不会从外国政府或美国国务院身上赚取任何利润。尽管如此，据报已有部分领导人婉拒下榻该度假村。",
-    "特朗普计划星期一（12月14日）晚邀请与会领导人前往112公里外的海湖庄园出席传统晚宴。美国战略与国际研究中心（CSIS）研究员马佐科说：“我们都知道他非常看重海湖庄园，所以他很可能是想向这些全球领导人炫耀一番。”",
-    "特朗普也邀请15个非G20成员国领导人列席，包括卡塔尔和阿拉伯联合酋长国在内，显示持续延烧的美伊战争几乎肯定将成为议程焦点。不过，各国领导人都清楚，特朗普任期只剩两年多，随着民主党下月重掌国会，他的权力将受到大幅掣肘。",
-    "在经贸议题上，特朗普星期四（10日）率先宣布将延长与中国的贸易休战协议，并声称中国将采购更多美国大豆及其他承诺购买的商品。不过，他没有说明休战期具体延长多久。",
-    "美国智库亚洲协会政策研究所高级副所长卡特勒向彭博社指出，特朗普此举“带来的疑问多于答案”，外界尚不清楚他是否已从北京获得稀土出口与农产品采购的切实保证，抑或操之过急、过早发布消息。",
-    "若是后者，反而可能削弱美国财长贝森特和贸易代表格里尔向中国争取更多让步的谈判筹码。"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "21:40",
@@ -652,25 +691,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Fri, 11 Dec 2026 21:33:00 +0800",
-   "sort_time": "2026-12-11T21:33:00+08:00",
-   "title": "印尼副总统阿姆兰宣誓就职 承诺为国家和人民服务",
-   "url": "https://www.8world.com/southeast-asia/amran-takes-office-as-indonesians-seek-food-security-gains-3367581",
-   "id": "https://www.8world.com/southeast-asia/amran-takes-office-as-indonesians-seek-food-security-gains-3367581",
-   "paragraphs": [
-    "印度尼西亚副总统阿姆兰宣誓就职。（图：安塔拉通讯社）",
-    "印度尼西亚副总统阿姆兰（Amran Sulaiman）宣誓就职。他承诺将尽最大努力，公平履行副总统职责，维护宪法和法律，为国家和人民服务。",
-    "《安塔拉通讯社》报道，印尼总统普拉博沃和前副总统吉布兰都出席了宣誓仪式。",
-    "吉布兰表示，他相信阿姆兰能够胜任副总统的工作，而且会做得比他更好。",
-    "他说，阿姆兰担任农业部长期间，工作勤奋，经常亲自走访基层，直接聆听农民面对的问题和困难。",
-    "阿姆兰原本同另一名部长苏吉奥诺竞逐副总统职位。不过，苏吉约诺宣布退出，让阿姆兰成为副总统。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "21:31",
@@ -689,20 +709,6 @@
     "其中，TBX在2014年底就两个有关软件开发的项目邀请报价，被告指示下属向承包商索取更高的报价单，让IKH的报价更低，作为得标的理由。",
     "2015年至2016年间，被告也以公司难以直接向自由业者付款为由，找来承包商Voidworks的董事，在未实际进行工程的下就三个项目开出虚假发票，骗取共4万3000元。其中8000元被用来支付被告其他相关公司拖欠承包商的款项，余款则转入另一人徐蒙名下的户头。",
     "另外，被告通过IKH与徐蒙签署有关网络安全的顾问合约，借此名义把IKH的款项汇入徐蒙的户头，而徐蒙本人对一切安排并不知情。接着，被告再分批把赃款转入自己的银行户头或直接提现。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Fri, 11 Dec 2026 21:23:10 +0800",
-   "sort_time": "2026-12-11T21:23:10+08:00",
-   "title": "淡马锡携手环球音乐集团  拟投资8亿美元收购及开发音乐版权",
-   "url": "https://www.8world.com/singapore/temasek-umg-launch-venture-3367571",
-   "id": "https://www.8world.com/singapore/temasek-umg-launch-venture-3367571",
-   "paragraphs": [
-    "淡马锡控股携手环球音乐集团（Universal Music Group），计划通过成立合资公司投资8亿美元，专注收购和开发来自大中华地区及海外华人市场的音乐版权资产。 根据亚洲新闻台CNA的报道，淡马锡和全球市值最大的上市唱片公司环球音乐集团今天（11日）发表联合声明说，合资公司名为Strait Music，将通过收购和开发音乐版权资产，提升这些资产的价值。 相关音乐作品将由环球音乐集团负责管理和发行，音乐出版版权则由旗下的环球音乐出版集团（Universal Music Publishing Group）负责管理。 淡马锡全球投资中国区主席吴亦兵表示，音乐版权税收益具有投资吸引力，是淡马锡整体另类投资策略的一部分，可与现有以股权投资为主的投资组合相辅相成。” 成立合资公司的计划仍须获得相关监管机构批准。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
