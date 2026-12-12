@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:20:33+08:00",
+ "generated_at": "2026-12-12T17:30:43+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,27 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sat, 12 Dec 2026 17:24:00 +0800",
+   "sort_time": "2026-12-12T17:24:00+08:00",
+   "title": "疑忧高层与黄乐有关 软银收购数据中心公司后火速出售",
+   "url": "https://www.8world.com/world/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-3367996",
+   "id": "https://www.8world.com/world/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-3367996",
+   "paragraphs": [
+    "Megaspeed前高管黄乐。（图：路透社）",
+    "据报道，日本软银集团因担忧一家数据中心公司的高管可能同Megaspeed前高管黄乐有关联，在完成收购后不久，就将公司出售。",
+    "《华尔街日报》引述知情人士的话报道，软银集团（SoftBank）首席执行官孙正义早前听取好友、英伟达首席执行官黄仁勋对数据中心公司SkyVault发展潜力的高度评价后，决定投资这家公司，并在今年9月底完成收购。不过，软银随后将公司卖回给原有股东。",
+    "目前还不清楚软银是否掌握有关关联的证据，还是出于防范风险的考虑而撤资。",
+    "软银原本计划通过SkyVault等公司，为美国人工智能公司OpenAI建设数据中心。",
+    "软银发言人证实，集团已悉数出售所持SkyVault股份，并指这家公司的业务活动已不再符合集团的目标，双方也不会再合作开展数据中心项目。",
+    "SkyVault发言人则表示，无法就软银撤资的原因置评，但强调软银在收购前，已经对公司和高管的背景展开尽职调查。",
+    "据报，SkyVault联合创办人兼首席技术官Dustin Cho过去曾同Megaspeed密切合作，也曾在黄乐和丈夫康伟创办的数据中心运营公司担任高管。",
+    "Megaspeed和英伟达都没有对报道做出回应。",
+    "Download our app and get the latest news updates on-the-go"
+   ]
+  },
   {
    "source": "8world",
    "section": "国际",
@@ -538,27 +559,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "中港台",
-   "time": "Sat, 12 Dec 2026 14:59:29 +0800",
-   "sort_time": "2026-12-12T14:59:29+08:00",
-   "title": "香港中药商位元堂疑遭黑客入侵 逾42万人个资恐外泄",
-   "url": "https://www.8world.com/greater-china/wai-yuen-tong-data-breach-may-affect-more-than-427000-people-source-url-3367881",
-   "id": "https://www.8world.com/greater-china/wai-yuen-tong-data-breach-may-affect-more-than-427000-people-source-url-3367881",
-   "paragraphs": [
-    "香港位元堂疑遭黑客入侵资料外泄。（图：香港虎报）",
-    "香港老字号中药零售商位元堂（Wai Yuen Tong）疑遭黑客入侵资料外泄，超过42万7000名会员的个人资料可能遭未经授权人士获取，但病历、信用卡及付款资料不受影响。香港个人资料私隐专员公署已展开调查。",
-    "《香港虎报》（The Standard）报道，位元堂星期五（11日）向香港交易所提交公告，指出旗下子公司在12月9日进行内部资讯保安检查时发现资料库遭入侵。香港个人资料私隐专员公署已接获通报并展开调查。",
-    "初步调查显示，受影响资料包括会员姓名、性别、年龄、电话号码、电邮地址及住址，涉及约42万7019人。",
-    "公司表示，已启动内部应变程序，加强防火墙及保安监控，并聘请外部网络安全专家调查系统漏洞。",
-    "事件已通报香港警方及私隐专员公署，公司强调，目前业务运作没有受到重大影响。",
-    "香港资讯科技商会荣誉会长方保侨（Francis Fong Po-kiu）指出，黑客可能早已潜伏在系统内，甚至留下后门，伺机再次入侵。",
-    "他提醒企业发现攻击后，应尽快修补漏洞、追查入侵途径、保存证据，并加强系统监控，以免发生更严重的二次入侵。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
