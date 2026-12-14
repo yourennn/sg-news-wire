@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:40:34+08:00",
+ "generated_at": "2026-12-14T13:50:46+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -12,10 +12,41 @@
  },
  "articles": [
   {
+   "source": "zaobao",
+   "section": "国际",
+   "time": "13:47",
+   "sort_time": "2026-12-14T13:47:27+08:00",
+   "title": "怕手机被没收 印度少女吞下手机送院手术取出",
+   "url": "https://www.zaobao.com.sg/news/world/story20261214-10151178",
+   "id": "https://www.zaobao.com.sg/news/world/story20261214-10151178",
+   "paragraphs": [
+    "印度北方邦戈勒克布尔一名少女在母亲发现她用手机与男友通话后，慌忙把手机吞下。她随后腹痛送院，医生通过手术取出手机，目前情况稳定。",
+    "《海峡时报》报道，事件发生于12月6日。少女当时担心手机被母亲没收，将约六英寸长的按键手机放入口中，并喝水吞下。当地媒体对她的年龄说法不一，有报道指她15岁，也有报道指她17岁。",
+    "《今日印度》报道，家人隔天将少女送院，X光检查发现手机卡在胃里。医生先尝试用药让手机排出，但未能成功，之后为她动手术。手术顺利，粉红色手机已取出。",
+    "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
+    "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
+    "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Mon, 14 Dec 2026 13:43:00 +0800",
+   "sort_time": "2026-12-14T13:43:00+08:00",
+   "title": "Meta旗下多个社媒平台疑服务中断 部分本地WhatsApp用户无法发送照片和视频",
+   "url": "https://www.8world.com/singapore/meta-services-down-3369331",
+   "id": "https://www.8world.com/singapore/meta-services-down-3369331",
+   "paragraphs": [
+    "科技巨头Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。 根据网络故障追踪网站Downdetector的数据，今天（13日）中午12点31分左右，一度有超过4000名用户通报WhatsApp服务出现问题。 截至新加坡时间今天（14日）中午12点59分，已有超过683名用户通报Instagram服务出现问题。同一时段，Muse和Facebook也分别有100多到200名用户通报服务有问题。 《8视界新闻网》记者发现，约12点半，WhatsApp无法发出照片和视频，简讯发送则不受影响。截至下午1点半，照片和视频发送功能仍未恢复。 Downdetector通过多个渠道收集服务状态报告，包括用户自行提交的故障报告，以追踪网络服务中断的情况。 Meta尚未对此置评。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
    "source": "8world",
    "section": "中港台",
-   "time": "Mon, 14 Dec 2026 13:35:34 +0800",
-   "sort_time": "2026-12-14T13:35:34+08:00",
+   "time": "Mon, 14 Dec 2026 13:35:00 +0800",
+   "sort_time": "2026-12-14T13:35:00+08:00",
    "title": "吃蘑菇火锅后出现幻觉 广东女子上吐下泻住院逾两周",
    "url": "https://www.8world.com/greater-china/chinese-woman-suffers-vomiting-and-diarrhoea-3369296",
    "id": "https://www.8world.com/greater-china/chinese-woman-suffers-vomiting-and-diarrhoea-3369296",
@@ -206,8 +237,8 @@
   {
    "source": "8world",
    "section": "新加坡",
-   "time": "Mon, 14 Dec 2026 12:35:56 +0800",
-   "sort_time": "2026-12-14T12:35:56+08:00",
+   "time": "Mon, 14 Dec 2026 12:35:00 +0800",
+   "sort_time": "2026-12-14T12:35:00+08:00",
    "title": "漏税香烟藏蔬菜走私 七男子涉逃税逾49万元被捕",
    "url": "https://www.8world.com/singapore/seven-men-arrested-and-over-3100-cartons-of-duty-unpaid-cigarettes-seized-3369216",
    "id": "https://www.8world.com/singapore/seven-men-arrested-and-over-3100-cartons-of-duty-unpaid-cigarettes-seized-3369216",
@@ -524,20 +555,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Mon, 14 Dec 2026 11:33:00 +0800",
-   "sort_time": "2026-12-14T11:33:00+08:00",
-   "title": "特朗普：国防授权法案若限制对伊朗战争拨款或遭否决",
-   "url": "https://www.8world.com/world/trump-says-may-veto-defense-spending-bill-if-restrict-military-action-in-3369146",
-   "id": "https://www.8world.com/world/trump-says-may-veto-defense-spending-bill-if-restrict-military-action-in-3369146",
-   "paragraphs": [
-    "美国总统特朗普表示，如果《国防授权法案》包含限制拨款用于对伊朗战争的条款，他可能会否决法案。 特朗普已抵达迈阿密，准备主持二十国集团峰会。他在旗下的多拉尔高尔夫俱乐部会见沙特阿拉伯国防部长时，向记者表示这点。 美国国会早前公布了拨款规模达1万1500亿美元的年度《国防授权法案》最终版本，金额大致相当于瑞士一年的国内生产总值。特朗普此前呼吁大幅增加五角大楼的预算。 众议院民主党人上星期对法案提出修正案，规定如果没有获得国会授权或未正式宣战的情况下，就不得动用有关资金用于在伊朗境内或针对伊朗采取的军事行动。 预计，伊朗问题将是本届二十国集团峰会的讨论议题之一。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "11:20",
@@ -680,27 +697,6 @@
     "车主也可使用电单车罩覆盖车身并固定两端，或加装碟刹锁、悬挂系统防盗装置。",
     "警方也提醒，离开电单车时应拔下钥匙并上锁，切勿把备用钥匙留在储物箱内。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com"
-   ]
-  },
-  {
-   "source": "zaobao",
-   "section": "国际",
-   "time": "09:36",
-   "sort_time": "2026-12-14T09:36:53+08:00",
-   "title": "英防参谋长：俄明年或加大对北约混合攻击",
-   "url": "https://www.zaobao.com.sg/news/world/story20261214-10149667",
-   "id": "https://www.zaobao.com.sg/news/world/story20261214-10149667",
-   "paragraphs": [
-    "俄罗斯 明年可能加大对欧洲的混合攻击，但几乎肯定不希望与 北约 开战。",
-    "英国 国防部星期一（12月14日）在国防参谋长奈顿发表年度演讲前，公布了演讲引述。奈顿将说，俄罗斯总统 普京 可能对北约成员国采取更强硬的“门槛以下”行动，试图削弱并分化北约。",
-    "奈顿将说，英国情报人员评估，俄罗斯几乎肯定不想与北约开战。",
-    "英国国防情报局局长琼斯上个月也说，他有相当把握认为俄罗斯并不主动寻求与北约开战，但他最担心莫斯科发生重大误判，并以 莱比锡机场疑似遭无人机袭击为例 。",
-    "奈顿也将引述英国联合情报委员会的评估说，普京2027年“极有可能”加大对乌克兰施压。",
-    "俄军 今年发射的短程弹道导弹几乎增加一倍 ，攻击型无人机增加数千架，并发射120枚锆石高超音速导弹。2025年发射量则“勉强达到两位数”。",
-    "奈顿预计还会说，英国将以冷战以来 最大规模的持续增幅增加国防开支 ，以威慑北约的对手。北约盟友也期待英国发挥领导作用。",
-    "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
-    "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
-    "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
    ]
   },
   {
