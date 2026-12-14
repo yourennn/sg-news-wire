@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:50:38+08:00",
+ "generated_at": "2026-12-15T07:00:55+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,25 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 15 Dec 2026 06:58:10 +0800",
+   "sort_time": "2026-12-15T06:58:10+08:00",
+   "title": "17岁嫌犯将在成人法庭受审 恐面临终身监禁",
+   "url": "https://www.8world.com/world/suspect-of-murder-liang-jiecai-facing-life-sentence-3369961",
+   "id": "https://www.8world.com/world/suspect-of-murder-liang-jiecai-facing-life-sentence-3369961",
+   "paragraphs": [
+    "涉嫌在美国纽约布鲁克林地铁站殴打华裔厨师的17岁嫌犯（右）可能面临终身监禁。（图：路透社）",
+    "在美国纽约华裔厨师遇害案中，涉嫌谋杀的17岁青年将在成人法庭受审，一旦罪成，可能面对终身监禁。",
+    "42岁的华裔厨师梁杰财上个月25日，在纽约地铁站遭两名青少年殴打，头部严重受伤后，这个月4日在医院不治身亡。",
+    "法官在审查证据后，决定让17岁的被告在成人法庭的少年组，而不是家事法庭受审。控方指被告是这起命案的主谋，但辩方对控方的说法提出异议。被告否认有罪，将继续被还押。",
+    "另一名涉案少年案发时只有12岁，将在家事法庭受审。另外，一名15岁少女也因涉嫌加剧双方冲突，在家事法庭被控，但她没有被指参与致命殴打。",
+    "这起遇袭案在全美多个地区引发示威和悼念活动。死者在中国的部分亲属，包括11岁的儿子，也获颁发紧急签证出席死者的葬礼。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "新加坡",
@@ -426,8 +445,8 @@
   {
    "source": "8world",
    "section": "新加坡",
-   "time": "Mon, 14 Dec 2026 21:53:58 +0800",
-   "sort_time": "2026-12-14T21:53:58+08:00",
+   "time": "Mon, 14 Dec 2026 21:53:00 +0800",
+   "sort_time": "2026-12-14T21:53:00+08:00",
    "title": "芽笼餐馆疑遭窃 男子开保险箱不果转拿8000元摄影器材",
    "url": "https://www.8world.com/singapore/man-stole-camera-from-geylang-vietnamese-restaurant-3369806",
    "id": "https://www.8world.com/singapore/man-stole-camera-from-geylang-vietnamese-restaurant-3369806",
@@ -624,27 +643,6 @@
     "针对为何事隔半年多才公布事件，口福解释说，集团须先完成全面的取证调查和核实工作，并确保有关备份数据库得到妥善保护和永久删除，以防止资料进一步外泄。",
     "口福就事件给用户造成的不安与不便致歉，并提醒用户提防来历不明的电邮、短信或来电，避免点击未经核实的链接。若曾在其他平台使用与口福EAT应用相同的密码，也应更改这些平台的密码。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Mon, 14 Dec 2026 20:59:00 +0800",
-   "sort_time": "2026-12-14T20:59:00+08:00",
-   "title": "金管局简化保险咨询框架 消费者购买基本保险更便捷",
-   "url": "https://www.8world.com/singapore/mas-simplified-advisory-framework-to-facilitate-purchase-basic-insurance-3369786",
-   "id": "https://www.8world.com/singapore/mas-simplified-advisory-framework-to-facilitate-purchase-basic-insurance-3369786",
-   "paragraphs": [
-    "金融管理局推出简化保险咨询框架，让消费者在购买基本保险产品时，更便捷地获取专业建议。",
-    "金管局今天（14日）发布文告说，新框架即日起生效，涵盖简单且具成本效益的保险产品，为消费者在面对死亡、永久残疾或重病等情况时提供经济保障。",
-    "在新框架下，金融机构只需根据全国财务教育计划“理财有方”（MoneySense）的《基本理财规划指南》（Your Financial Basics）的建议，获得消费者的保险保障需求、现有保险保障、年收入及健康状况这四项资料，就可向消费者推荐保险产品。",
-    "此前，金融机构向客户推荐投资产品时，一般向客户收集九项信息，包括：财务目标、风险承受能力、就业状况、资产、负债、收入及现金流等信息。",
-    "文告指出，尽管框架有所简化，但仍会保留消费者保障措施。",
-    "金融机构必须向消费者解释指南的内容，并在推荐保险产品时将消费者现有的保单纳入考量，披露相关风险。",
-    "如果消费者选择不遵循指南的建议，金融机构必须明确说明消费者的选择与指南建议之间的差异，并在继续办理手续前取得消费者的确认",
-    "文告也指出，简化框架不适用于弱势消费者，包括缺乏金融知识、患有身体残疾或认知能力受损的人士。",
-    "金融管理局助理局长（资本市场）林端利说：“基本保险保障是实现财务稳健的重要基础。简化后的框架能帮助新加坡人积极采取行动，确保自己及挚爱亲人在遭遇人生突发不测时获得保障。”",
-    "Download our app and get the latest news updates on-the-go"
    ]
   },
   {
