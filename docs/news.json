@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:20:31+08:00",
+ "generated_at": "2026-12-16T06:30:45+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,31 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 18
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Wed, 16 Dec 2026 06:13:00 +0800",
+   "sort_time": "2026-12-16T06:13:00+08:00",
+   "title": "Parking.sg网安事故 黑客尝试入侵多达254次",
+   "url": "https://www.8world.com/singapore/parkingsg-hacker-254-unauthorised-requests-3371666",
+   "id": "https://www.8world.com/singapore/parkingsg-hacker-254-unauthorised-requests-3371666",
+   "paragraphs": [
+    "Parking.sg应用程序。（图：通讯及新闻部）",
+    "停车应用程序Parking.sg发生网络安全事故，导致与停车有关的资料外泄。政府科技局旗下开源科技部（Open Government Products）今天（15日）为事件致歉，并表示将吸取教训，进一步加强网络安全防护措施。",
+    "新传媒亚洲新闻台CNA报道，黑客利用两个安全漏洞，在未经授权的情况下获取4万7820条停车记录，涉及3万8679个车牌号码。",
+    "外泄的资料也包括车辆停放的地点、时间及停车费。",
+    "不过，政府开源科技部强调，用户的姓名、电话号码、电邮地址、身份证号码及外国人身份证号码等其他个人资料均未外泄，信用卡资料及付款凭证也未受影响。",
+    "政府开源科技部也指出，政府人员的账户并没有遭到未经授权访问，账户密码及登录会话等资料均未受到影响。",
+    "遭入侵的是供政府机构人员使用的Parking.sg后台管理平台，与驾车人士使用的Parking.sg应用程序分开运作。",
+    "使用这个后台管理平台的政府机构包括市区重建局、建屋发展局及裕廊集团（JTC Corporation）。",
+    "政府开源科技部表示，团队上星期六（12日）中午12点41分发现，有人通过同一个互联网协议（IP）地址，向Parking.sg系统发出254次未经授权的请求。",
+    "团队随后拦截有关请求，期间对方仅获取了公开资料。"
+   ]
+  },
   {
    "source": "8world",
    "section": "新加坡",
@@ -556,24 +577,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Tue, 15 Dec 2026 22:02:00 +0800",
-   "sort_time": "2026-12-15T22:02:00+08:00",
-   "title": "Instarem服务暂停十天 用户不满公司资讯不透明",
-   "url": "https://www.8world.com/singapore/information-vacuum-frustrates-instarem-amaze-users-service-suspension-3371511",
-   "id": "https://www.8world.com/singapore/information-vacuum-frustrates-instarem-amaze-users-service-suspension-3371511",
-   "paragraphs": [
-    "总部设在新加坡的跨境支付平台Instarem及旗下的amaze卡从12月5日起暂停服务。公司至今未对外交代究竟发生了什么事，对用户的个人金融资料造成什么影响。（图：亚洲新闻台CNA）",
-    "提供国际转账和多元货币电子钱包服务的Instarem及旗下的amaze卡，宣布服务暂停至今已有至少10天。公司的处理方式被不少用户诟病。除了担心与平台绑定的信用卡资料是否安全，用户也质疑公司至今没有解释所发现的“异常活动”究竟是什么。 Instarem星期二（15日）在官网发布通告说，已开始为受影响的客户办理退款。 有用户向亚洲新闻台CNA表示，退款到账之前没有收到任何通知。 29岁的商业分析师Evan Ang说，由于无法登入应用程序，他无法解除amaze卡与个人信用卡的绑定。他担心信用卡资料可能外泄，因此频频查看信用卡账单，留意是否出现未经授权的交易。 “他们处理得不太透明。我认为这样的公司服务中断那么长的时间，实在是说不过去。” 总部设在新加坡的Instarem是在这个月5日宣布因发现系统有“异常活动”，因此暂停amaze卡等服务。 接受CNA访问的用户说，早在12月2日就已无法登入Instarem平台。 当天平台因预定的系统维护而下线，原定持续一小时。",
-    "Instarem官网的通告具体（15日）显示，公司正在为用户进行退款，并会发出电邮通知相关客户。",
-    "旅游网站The MileLion创办人Aaron Wong说，他的读者从12月2日开始陆续反映出现问题。他亲自开启应用程序后，确认平台已完全瘫痪，而且他也同样无法利用amaze卡进行外币交易。 他说，这次服务中断正值年终旅游旺季，许多持卡人身在海外，受到服务中断影响。 他补充说：“真正雪上加霜的是，Instarem在这件事上的沟通相当欠缺。” 他也指出，应用程序早在12月2日就已无法使用，但公司直到12月5日才透露发现系统出现异常活动。 另一名用户Tony Yeoh原本打算下周带家人到中国旅行时也使用amaze卡付款，不料遇到这样的情况。 为了不让旅途受影响，他正在申请另一张多币种卡，希望在一个星期内就有新卡带出国。",
-    "Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在发现异常活动后，立即启动了事故应变程序。 “鉴于金融服务业面临更广泛的安全挑战，我们采取了预防措施，暂时停止服务，以保障客户资金。” 他补充说，客户的资金没有在事故中受到影响。 一些Instarem客户也向CNA证实，他们上星期开始通过PayNow收到退款，金额似乎是他们的Instarem钱包余额。 金管局12月6日表示，正就服务暂停一事，向Instarem的母公司Nium跟进。 金管局当时说，公司必须进行彻底的“根本原因评估”，并采取必要的补救措施。 亚洲新闻台已向Instarem询问服务中断的原因及预计恢复服务的时间，并向金管局了解最新情况。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "21:50",
@@ -634,27 +637,6 @@
     "法院表示，紧急车辆必须优先通行，但警务人员在管理安保安排时也必须保持警惕。",
     "法院也指出，拉维钱德拉事发时有机会通知控制室却未这么做，也未声称缺乏立即传达信息所需的设备或时间，因此所有事实表明，他在事发时并不勤勉。",
     "卡纳塔克邦行政法庭（ State Administrative Tribunal ）于 9 月 15 日维持对拉维钱德拉的纪律处分命令，并因其涉嫌疏忽而扣发他一年的年度加薪。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Tue, 15 Dec 2026 21:00:48 +0800",
-   "sort_time": "2026-12-15T21:00:48+08:00",
-   "title": "峇淡岛拟扩建国际渡轮码头 应对国际旅客人数增长",
-   "url": "https://www.8world.com/southeast-asia/batam-centre-ferry-terminal-to-expand-capacity-for-more-passengers-3371471",
-   "id": "https://www.8world.com/southeast-asia/batam-centre-ferry-terminal-to-expand-capacity-for-more-passengers-3371471",
-   "paragraphs": [
-    "峇淡中心国际渡轮码头。（图：安塔拉通讯社）",
-    "印度尼西亚峇淡岛计划扩建峇淡中心国际渡轮码头，以应付不断增加的国际旅客，并缩短通关等候时间。",
-    "《安塔拉通讯社》报道，印尼峇淡岛管理局表示，当局正扩大码头的入境检查区，预计可容纳约600名旅客。",
-    "当局也将增设五个自动通关闸门，使入境区的自动通关闸门增加到十个。",
-    "下一阶段的工程将扩大出境检查区和登船等候区，让这些设施也能容纳约600名旅客。工程预计明年1月动工，6月底完成。",
-    "当局也将改善码头设施，包括增设闭路电视、哺乳室、儿童游乐区和无障碍通道。",
-    "码头也将进一步推广网上订票和自助购票机，并在登船时扫描船票，让旅客通行更加顺畅。",
-    "当局表示，希望通过提升码头设施和服务，加强峇淡岛作为国际海上交通枢纽和旅游门户的地位。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
