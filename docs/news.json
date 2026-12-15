@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:10:37+08:00",
+ "generated_at": "2026-12-16T00:20:36+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,31 @@
   },
   "8world": {
    "ok": true,
-   "count": 20
+   "count": 19
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Wed, 16 Dec 2026 00:10:43 +0800",
+   "sort_time": "2026-12-16T00:10:43+08:00",
+   "title": "误认15岁少年发布差评 摊贩悬赏起底判监十天赔偿千元",
+   "url": "https://www.8world.com/singapore/middle-aged-man-jailed-doxxing-teenager-over-negative-food-review-3371626",
+   "id": "https://www.8world.com/singapore/middle-aged-man-jailed-doxxing-teenager-over-negative-food-review-3371626",
+   "paragraphs": [
+    "售卖熟食的被告Abdul Khalil Abdul Mohsen去年11月因为一个负面评价在网上骚扰和起底一名中学生。当中，他也曾发布片段悬赏共1500元要求见到受害者、或是获得受害者家长的电话号码。（图：法庭文件）",
+    "误以为15岁少年在网上发布食物差评，一名熟食摊贩多次在社交媒体直播中羞辱少年，还悬赏1000元要人把少年带到他面前，甚至悬赏500元索取少年父母的联络号码。摊贩被判坐牢十天，并须赔偿少年1000元。",
+    "据亚洲新闻台CNA报道，40岁的被告Abdul Khalil Abdul Mohsen和妻子一起经营熟食Ministry of Spud。他昨天（14日）承认两项抵触《防止骚扰法令》的控状，另有五项控状纳入量刑考量，包括一项刑事恐吓控状。",
+    "被告须在本月18日前支付赔偿金，否则须额外坐牢四天。受害少年现年16岁，身份受法庭保护。",
+    "案情显示，去年11月17日，少年和两名朋友到被告设在乌节路购物中心的快闪摊位购买食物。",
+    "少年用餐后在被告的TikTok直播中留言，指食物不好吃，被告让他到摊位退款。",
+    "三人到场后，表示购买时没有收到收据。被告拒绝退款，双方发生争执，过程也被直播。",
+    "四天后，少年的一名朋友在TikTok发布差评，批评食物和服务态度。被告隔天看到后，误以为是少年所为，要求他删除差评并露脸拍视频道歉，承认父母没有管教好他。",
+    "少年害怕之下要求朋友删除差评并道歉，但被告仍不罢休。",
+    "尽管少年和朋友一再解释差评并非少年所写，被告仍多次开直播公开少年的样貌，悬赏征求他的姓名、学校和住址，还悬赏1000元要人把少年带到他面前，扬言要给他一个教训。"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -651,39 +672,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Tue, 15 Dec 2026 20:30:00 +0800",
-   "sort_time": "2026-12-15T20:30:00+08:00",
-   "title": "颜金勇明以总理特使身份出席泰国王太后火化典礼",
-   "url": "https://www.8world.com/singapore/dpm-gan-to-attend-cremation-thailand-queen-sirikit-3371446",
-   "id": "https://www.8world.com/singapore/dpm-gan-to-attend-cremation-thailand-queen-sirikit-3371446",
-   "paragraphs": [
-    "美联社在今天（15日）下午开始的线上直播中注明，泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化仪式为期五天。（图：YouTube/美联社）",
-    "副总理兼能源、贸易及工业部长（贸易）颜金勇明天（16日）将以总理特使（Special Emissary of the Prime Minister）身份，代表我国出席泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化典礼。 《8视界新闻网》早前报道 ，15国的王室成员和政府官员将出席典礼。 外交部今天（15日）发表文告说，能源、贸易及工业部和外交部的官员也将随同颜金勇前往泰国。 泰国王太后诗丽吉于去年10月24日病逝，享耆寿93岁。泰国随后展开一年的哀悼期。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Tue, 15 Dec 2026 20:29:53 +0800",
-   "sort_time": "2026-12-15T20:29:53+08:00",
-   "title": "在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄",
-   "url": "https://www.8world.com/southeast-asia/my-encourage-epf-for-my-workers-in-sg-3371466",
-   "id": "https://www.8world.com/southeast-asia/my-encourage-epf-for-my-workers-in-sg-3371466",
-   "paragraphs": [
-    "马来西亚雇员公积金局正加大力度，鼓励约 50 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。",
-    "马国《星洲日报》报道，雇员公积金局发文告指出，在就业国家没有退休储蓄安排的马国人，可通过自愿缴纳公积金计划（ i-Saraan ）继续累积退休金。",
-    "雇员公积金局南马区近日也在柔佛新山为在新加坡工作的马国人举办一场交流会，活动吸引 300 人参与。",
-    "这场交流会由大马驻新加坡最高专员拿汀巴杜卡阿妮占开幕，他也在会上向参与者介绍雇员公积金局的产品、福利及服务，并安排现场咨询服务。",
-    "据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
