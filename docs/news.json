@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:10:40+08:00",
+ "generated_at": "2026-12-17T16:20:38+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,39 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "东南亚",
+   "time": "Thu, 17 Dec 2026 16:19:50 +0800",
+   "sort_time": "2026-12-17T16:19:50+08:00",
+   "title": "印尼国会通过法案 数百名死囚有望免于死刑",
+   "url": "https://www.8world.com/southeast-asia/indonesia-parliament-passed-a-bill-regulating-death-penalty-execution-3373006",
+   "id": "https://www.8world.com/southeast-asia/indonesia-parliament-passed-a-bill-regulating-death-penalty-execution-3373006",
+   "paragraphs": [
+    "印度尼西亚国会通过一项法案，让数百名死囚有机会免于被处决，其中包括近百名外国籍死囚。",
+    "新法案为死囚设立十年考察期，并制定新的赦免机制。根据《路透社》取得的草案，现有死囚也适用这些规定。",
+    "参与法案审议的议员表示，如果囚犯在10年考察期内，再次犯下最低刑期为五年监禁的罪行，就可能被执行死刑。",
+    "另外，如果死刑犯表现不佳，或赦免申请遭拒，也可能被处决。",
+    "法案也规定，如果死刑犯怀孕、正在哺乳、患有严重末期疾病或精神障碍，死刑执行可以延后。",
+    "根据国际特赦组织印尼分会的数据，截至去年，印尼有超过500名死囚。去年有68人被判死刑，今年上半年则至少有14人，大部分涉及毒品罪行。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Thu, 17 Dec 2026 16:12:19 +0800",
+   "sort_time": "2026-12-17T16:12:19+08:00",
+   "title": "涉毒驾拒绝调查还撞伤警员  26岁男子明天被控上法庭",
+   "url": "https://www.8world.com/singapore/man-arrested-for-traffic-offences-3372896",
+   "id": "https://www.8world.com/singapore/man-arrested-for-traffic-offences-3372896",
+   "paragraphs": [
+    "一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。 警方今天（17日）发文告表示，12月16日星期三晚上7点15分左右，三名交通警察在跟进一起未经授权使用车辆的案件时，在机场路朝麦波申方向、靠近后港3道的交界处发现涉案汽车。 警员立即展开追截，并示意男司机靠边停车接受检查。但男司机没有遵从指示，反而突然转向，切入其中一名警员所骑摩托车的行驶路线，导致一名警员在罗弄阿苏和后港11街的交界处摔倒。这名25岁的男警员受伤后被送院。 另外两名警员则继续追捕。其中一名警员在一名没有执勤的中央肃毒局执法人员协助下，截住一名在汽车转入后港3道前下车的女乘客。这名38岁的女乘客，随后因涉嫌触犯毒品相关罪行被捕。 涉事男司机最终在后港3道第247座组屋的停车场入口处停下车子。一名交警在涉事汽车后方停下摩托车后，男司机竟然倒车撞向警员的摩托车。 所幸警员及时在碰撞发生前下车，并在两名公众的协助下制伏男司机。这名24岁的男警员随后也被送往医院。 涉案的26岁男司机因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。 警方也在车内发现疑似受管制毒品和吸毒用具。 此外，法院也因为这名男子早前缺席聆讯，发出逮捕令。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -599,25 +632,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Thu, 17 Dec 2026 13:58:22 +0800",
-   "sort_time": "2026-12-17T13:58:22+08:00",
-   "title": "民调：韩国总统李在明施政满意度跌破三成",
-   "url": "https://www.8world.com/world/south-korea-president-poll-3372886",
-   "id": "https://www.8world.com/world/south-korea-president-poll-3372886",
-   "paragraphs": [
-    "韩国总统李在明的施政满意度跌破30%。（图：Korea.net）",
-    "韩国三项最新的民意调查显示，总统李在明的施政满意度跌破30%。",
-    "《路透社》报道，调查机构韩国信息研究（Korea Information Research）对一1000多名成年人进行的调查显示，认可李在明施政表现的民众下跌到29.1%，不认可的受访者多达70.4%。",
-    "在当地另外两家民调机构（JoWon C&I Hangil Research）的调查中，李在明的施政满意度也分别达到29.4%和29.8%，都低于30%。",
-    "其中一家民调机构指出，李在明的支持率下滑，是因为最高法院院长曹喜大遭弹劾，以及 韩俊镐 获委任为行政安全部长。受访者认为，这两起事件有违三权分立、民选代表为人民发声等民主价值。",
-    "韩俊镐 因深陷履历及诚信争议，任命受到批评。他过去曾形容新加坡是全球“最肮脏种族”的聚居地，并为有关言论道歉。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "13:56",
@@ -636,26 +650,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "娱乐",
-   "time": "Thu, 17 Dec 2026 13:52:49 +0800",
-   "sort_time": "2026-12-17T13:52:49+08:00",
-   "title": "“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命",
-   "url": "https://www.8world.com/e-news/chen-shu-cheng-richard-low-zhu-hou-ren-og-gang-reveal-favourite-bts-members-3372861",
-   "id": "https://www.8world.com/e-news/chen-shu-cheng-richard-low-zhu-hou-ren-og-gang-reveal-favourite-bts-members-3372861",
-   "paragraphs": [
-    "韩国天团BTS（防弹少年团）12月17日、19日、20日及22日在新加坡举行4场演唱会，各地粉丝纷纷准备好赴约。原来，本地演艺圈也有3位资深“ARMY”！",
-    "由平均年龄70岁的本地资深艺人陈澍城、朱厚任和刘谦益组成的“三健客”（OG GANG），于社媒分享视频，自曝也是BTS粉丝，并大方公开各自最喜欢的成员。",
-    "刘谦益最喜欢队长RM（金南俊），还幽默地从对方的名字分析：“你听他的名字，有‘金’，又英俊，多好啊！”",
-    "陈澍城则钟情于Jungkook（田柾国），欣赏他能歌善舞、多才多艺，不仅会画画，还擅长运动。",
-    "朱厚任最欣赏Jimin（朴智旻），更以他为榜样，表示孩子以前说想当演员时，就期许他们像Jimin一样文武双全，除了能歌善舞，还会作词作曲。",
-    "事实上，“三健客”早已展现过对BTS的喜爱。今年《红星大奖》，3人就曾以BTS的歌曲“Hooligan”作为社媒花絮视频的背景音乐，一身帅气西装，跟着音乐跳出潮味十足又幽默的舞步，尽显活力。",
-    "视频最后，3人更不忘以BTS的代表色紫色应援，祝福BTS的新加坡演唱会“紫气东来”！",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
