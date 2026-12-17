@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T07:21:09+08:00",
+ "generated_at": "2026-12-18T07:30:01+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -13,9 +13,28 @@
  "articles": [
   {
    "source": "8world",
+   "section": "国际",
+   "time": "Fri, 18 Dec 2026 07:25:59 +0800",
+   "sort_time": "2026-12-18T07:25:59+08:00",
+   "title": "以色列加强打击犹太定居者暴力行为 恢复行政拘留措施",
+   "url": "https://www.8world.com/world/crackdown-on-extremist-jewish-settlers-in-the-occupied-west-bank-3373526",
+   "id": "https://www.8world.com/world/crackdown-on-extremist-jewish-settlers-in-the-occupied-west-bank-3373526",
+   "paragraphs": [
+    "今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）",
+    "以色列新政府加强打击约旦河西岸犹太定居者的暴力行为。新任国防部长利伯曼（Avigdor Liberman）下令拆除部分非法定居点，并恢复前政府取消的行政拘留措施，允许当局在未经提控或审讯的情况下，拘留涉嫌参与暴力活动的人。",
+    "美国有线电视新闻网报道，立场强硬的利伯曼在一场讨论民族主义犯罪问题的安全会议上指出，当局不能只停留在口头谴责，也必须充分认识这类暴力行为造成的危害。",
+    "尽管巴勒斯坦人遇袭的事件大幅增加，以色列前总理内坦亚胡和前国防部长卡茨过去却一再淡化犹太定居者的暴力行为。",
+    "相比之下，以色列新任总理艾森科特明确将这类袭击定性为“犹太恐怖主义”。",
+    "不过，新政府并没有改变扩建犹太定居点的政策。就在前一天，当局才批准在约旦河西岸的犹太定居点兴建超过3000个住宅单位。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
    "section": "娱乐",
-   "time": "Fri, 18 Dec 2026 07:20:38 +0800",
-   "sort_time": "2026-12-18T07:20:38+08:00",
+   "time": "Fri, 18 Dec 2026 07:20:00 +0800",
+   "sort_time": "2026-12-18T07:20:00+08:00",
    "title": "Cindy Crawford爱子Presley Gerber最后画面曝光　外界怒批勒戒中心照护疏失",
    "url": "https://www.8world.com/e-news/devastating-untold-story-of-presley-gerbers-final-days-3373521",
    "id": "https://www.8world.com/e-news/devastating-untold-story-of-presley-gerbers-final-days-3373521",
@@ -717,24 +736,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "中港台",
-   "time": "Thu, 17 Dec 2026 20:57:06 +0800",
-   "sort_time": "2026-12-17T20:57:06+08:00",
-   "title": "鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少10人涉案",
-   "url": "https://www.8world.com/greater-china/hon-hai-nvidia-chip-stolen-by-employee-3373296",
-   "id": "https://www.8world.com/greater-china/hon-hai-nvidia-chip-stolen-by-employee-3373296",
-   "paragraphs": [
-    "台湾科技集团鸿海旗下的鸿佰科技新竹湖口厂有近百片英伟达（ Nvidia ）晶片失窃，疑似至少 10 名主管与员工涉案，晶片疑似被销往香港与中国大陆。",
-    "台湾中央社报道，鸿海答复询问时表示，集团已于第一时间主动向警方报案并全力配合调查，而相关的涉案人员已被解雇，同时强化内部管理及安全管控机制。",
-    "鸿海指出，集团一向秉持合法合规的经营原则，对任何违法行为均采取零容忍态度。",
-    "鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。",
-    "据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币 2000 万元（约 78 万 6200 新元）。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
