@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:10:34+08:00",
+ "generated_at": "2026-12-17T10:20:35+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,40 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Thu, 17 Dec 2026 10:17:28 +0800",
+   "sort_time": "2026-12-17T10:17:28+08:00",
+   "title": "武吉知马路上段部分路段 即日起车速限制下调至每小时60公里",
+   "url": "https://www.8world.com/singapore/upper-bukit-timah-road-speed-limit-reduced-3372616",
+   "id": "https://www.8world.com/singapore/upper-bukit-timah-road-speed-limit-reduced-3372616",
+   "paragraphs": [
+    "武吉知马路上段的部分路段车速限制，从12月17日起下调至每小时60公里。（图：Facebook/沈颖）",
+    "武吉知马路上段的部分路段车速限制，从今天（17日）起下调至每小时60公里，以改善道路安全。",
+    "也是荷兰-武吉知马集选区议员的外交部兼内政部第二部长沈颖昨天（16日）在Facebook贴文说，当局接获居民反映，指武吉知马路上段朝海希德（Hindhede）方向的路段，不时因车辆U转而发生交通事故，或险些发生事故，居民为此对道路安全感到担忧。",
+    "有关部门在研究情况后，决定从今天（17日）起下调这段道路的车速限制，到每小时60公里。从帖文显示的地图可见，减速路段介于谦道（Hume）地铁站至海希德路（Hindhede Road）之间的路段。",
+    "沈颖也呼吁所有公路使用者继续把安全放在首位。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Thu, 17 Dec 2026 10:12:45 +0800",
+   "sort_time": "2026-12-17T10:12:45+08:00",
+   "title": "西班牙央行前行长德科斯获任欧洲央行行长",
+   "url": "https://www.8world.com/world/pablo-hernandez-de-cos-3372641",
+   "id": "https://www.8world.com/world/pablo-hernandez-de-cos-3372641",
+   "paragraphs": [
+    "德科斯获任命为欧洲央行行长。（图：路透社）",
+    "西班牙中央银行前行长德科斯（Pablo Hernandez de Cos）正式获任命为欧洲央行行长。",
+    "他将在明年2月8日上任，接替任期届满的现任行长拉加德（Christine Lagarde），并在明年3月18日主持首次政策会议。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -478,47 +512,6 @@
     "大型摩托车骑士入境新加坡时，可使用第80号通道，出境时则可使用第72号通道。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "财经",
-   "time": "Thu, 17 Dec 2026 08:07:47 +0800",
-   "sort_time": "2026-12-17T08:07:47+08:00",
-   "title": "美国商业活动增长显著放缓",
-   "url": "https://www.8world.com/finance/us-business-activity-slows-sharply-3372536",
-   "id": "https://www.8world.com/finance/us-business-activity-slows-sharply-3372536",
-   "paragraphs": [
-    "美国的商业活动增长显著放缓。（图：路透社）",
-    "标普全球公布，这个月结合制造和服务业的综合采购经理指数初值按月下滑2.4点，报51.3点，创下九个月来的新低，但仍处于50点以上的扩张区间。",
-    "新订单分项指数也跌1.2点，报52.8点。",
-    "通货膨胀压力持续，投入物价指数上升0.9点，报62.1点。",
-    "制造业采购经理指数初值跌1.6点，报52.2点。其中，工厂产出分项指数19个月来首次萎缩，报49.2点，滑落了3.9点。",
-    "服务业采购经理指数初值也跌2.1点，报51.7点。",
-    "分析认为，这可能拖慢美国这一季的经济增长。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Thu, 17 Dec 2026 08:04:22 +0800",
-   "sort_time": "2026-12-17T08:04:22+08:00",
-   "title": "两度擅闯南部实弹射击区捕鱼 游艇船长判罚款3500元",
-   "url": "https://www.8world.com/singapore/yacht-captain-fined-for-entering-southern-islands-live-firing-area-3372531",
-   "id": "https://www.8world.com/singapore/yacht-captain-fined-for-entering-southern-islands-live-firing-area-3372531",
-   "paragraphs": [
-    "被告Quek Wee Teck。（图：CNA）",
-    "A 48-year-old Singaporean yacht captain, Quek Wee Teck, entered a restricted live-firing area off southern Singapore twice without authorisation to fish, despite receiving a conditional warning after his first offence.",
-    "Quek pleaded guilty to two charges under the Military Manoeuvres (Firing Ground) Rules on Wednesday (Dec 16) and was fined a total of S$3,500. During his second offence, he attempted to evade enforcement officers after spotting a Police Coast Guard patrol boat.",
-    "The judge warned that Quek could face jail if he reoffends, adding that his actions had resulted in unnecessary public resources being spent pursuing him. Unauthorised entry into a firing ground carries a maximum penalty of six months' jail, a fine of up to S$2,000, or both.",
-    "一名游艇船长为了捕鱼，两度擅自驶入新加坡南部岛屿附近的实弹射击区。尽管第一次事件后已接获当局警告，他仍再次闯入禁区，并在发现巡逻艇后试图避开执法人员，最终被法庭罚款3500元。",
-    "据新传媒亚洲新闻台CNA报道，48岁的新加坡籍男子Quek Wee Teck昨天（16日）承认两项抵触《军事演习（实弹演习场）条例》的控状。",
-    "案情显示，被告是新加坡注册休闲游艇“Artemis 1”的船长。去年12月19日下午约2点50分，他驾驶游艇驶入安乐岛附近的禁区，深入禁区范围约926公尺，并在当地捕鱼。当时船上还有另外两人，他们同样没有获准进入禁区。",
-    "直到下午约4点，一名巡逻人员上前与船上人员交涉，并指示他们离开，游艇才驶出禁区。被告今年2月因此接获有条件警告，当局也明确告知他不得再次进入有关区域。",
-    "然而，他今年7月10日再次驾驶游艇闯入禁区，深入约1.9海里捕鱼。当时船上共有四人，全部都没有获得进入或逗留禁区的许可。",
-    "约半小时后，警察海岸卫队发现游艇，并派出巡逻艇靠近。被告发现巡逻艇后，随即驾驶游艇驶离禁区，试图避开执法人员。约五分钟后，巡逻艇在距离禁区约0.1海里的海域追上游艇。"
    ]
   },
   {
