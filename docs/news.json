@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:20:51+08:00",
+ "generated_at": "2026-12-19T00:30:53+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -48,21 +48,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Sat, 19 Dec 2026 00:00:39 +0800",
-   "sort_time": "2026-12-19T00:00:39+08:00",
-   "title": "泰国20岁女学生遭勒毙砸头惨死",
-   "url": "https://www.8world.com/southeast-asia/manhunt-for-killer-of-20-year-old-student-found-dead-at-residence-3374306",
-   "id": "https://www.8world.com/southeast-asia/manhunt-for-killer-of-20-year-old-student-found-dead-at-residence-3374306",
-   "paragraphs": [
-    "泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）",
-    "泰国呵叻府一名20岁女学生在住处遭人残忍杀害，其头部有多处伤口，颈部也留下疑似被勒的痕迹。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "23:58",
@@ -102,6 +87,21 @@
     "分析师也认为，随着投资者重新评估银行的盈利前景，抛售压力可能持续到明年初。",
     "不过，摩根士丹利（Morgan Stanley）分析师认为，美国晶片出口限制对东南亚和香港银行构成的风险仍在可控范围内。",
     "数据显示，数据中心贷款占星展银行和大华银行贷款总额的比重不到2%，华侨银行则约为3%。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "东南亚",
+   "time": "Fri, 18 Dec 2026 23:58:00 +0800",
+   "sort_time": "2026-12-18T23:58:00+08:00",
+   "title": "泰国20岁女学生疑遭勒毙砸头惨死",
+   "url": "https://www.8world.com/southeast-asia/manhunt-for-killer-of-20-year-old-student-found-dead-at-residence-3374306",
+   "id": "https://www.8world.com/southeast-asia/manhunt-for-killer-of-20-year-old-student-found-dead-at-residence-3374306",
+   "paragraphs": [
+    "泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）",
+    "泰国呵叻府一名20岁女学生在住处遭人残忍杀害，其头部有多处伤口，颈部也留下疑似被勒的痕迹。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
    ]
   },
   {
