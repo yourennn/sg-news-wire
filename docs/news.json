@@ -1,9 +1,10 @@
 {
- "generated_at": "2026-12-19T06:00:55+08:00",
+ "generated_at": "2026-12-19T06:10:44+08:00",
  "sources": {
   "zaobao": {
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 20,
+   "error": "403 Client Error: Forbidden for url: https://www.zaobao.com.sg/realtime"
   },
   "8world": {
    "ok": true,
@@ -11,6 +12,21 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Sat, 19 Dec 2026 06:05:00 +0800",
+   "sort_time": "2026-12-19T06:05:00+08:00",
+   "title": "快速公路轿车引擎起火 民防人员到场协助灭火",
+   "url": "https://www.8world.com/singapore/burning-car-near-seletar-expressway-3374336",
+   "id": "https://www.8world.com/singapore/burning-car-near-seletar-expressway-3374336",
+   "paragraphs": [
+    "一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）",
+    "一辆轿车在实里达快速公路上起火燃烧，火势涉及轿车的引擎。民防人员到场后把火扑灭，事故没有造成人员伤亡。 一段在网上流传的视频显示，实里达快速公路上因这起事故出现交通缓行的情况，有三名民防人员手持水枪朝一辆汽车喷水。 该辆汽车的火已灭，车子被严重烧毁。现场停放着一辆消防车，还有数名警员在路上维持交通秩序。 民防部队向《8视界新闻网》证实，星期五（18日）早上约9点05分时接获通报，实里达快速公路（SLE）朝中央快速公路（CTE）方向，靠近杨厝港出口前的路段发生汽车起火事故。 火势涉及汽车的引擎部分，民防人员到场后使用一支水枪和一条消防水喉将火扑灭。 事故没有造成人员受伤，起火原因仍在调查中。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "新加坡",
@@ -634,21 +650,6 @@
     "黄仁勋上周在提交美国众议院情报委员会的书面声明中宣布，为防止AI晶片被违规转售或转运，英伟达计划针对区域性云服务商采用新的商业模式。",
     "英伟达的GPU晶片是训练和运行AI模型的主流技术，因此成为立法者和监管机构重点关注的对象。美国以维护国家安全为由，实施出口管制以限制向中国销售先进晶片和半导体制造设备。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "财经",
-   "time": "Fri, 18 Dec 2026 21:41:00 +0800",
-   "sort_time": "2026-12-18T21:41:00+08:00",
-   "title": "外资撤出旅游业放缓 泰铢跌至20个月新低",
-   "url": "https://www.8world.com/finance/usd-thb-thai-baht-falls-to-20-month-low-on-stock-outflows-tourism-risks-3374151",
-   "id": "https://www.8world.com/finance/usd-thb-thai-baht-falls-to-20-month-low-on-stock-outflows-tourism-risks-3374151",
-   "paragraphs": [
-    "外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。",
-    "中国游客因安全题减少赴泰，影响当地旅游收入及外汇流入。此外，外资持续减持泰股，单是本季度就撤走约9亿零940万美元（约11亿8300万新元），加剧泰铢的贬值压力。 新加坡华侨银行外汇策略师黄经隆（Christopher Wong）指出，旅游业复苏步伐不稳定，尤其是近期中国游客人数增速放缓，可能削弱旅游旺季为泰铢带来的支撑。与此同时，外资流出、金价走软及美国和泰铢的利率差距，也不利于泰铢表现。 货币政策方面，美国联邦储备局预计将进一步加息，泰国央行则倾向维持现有利率，令两国利差可能继续扩大。 泰国央行总裁维泰（Vitai Ratanakorn）本月早些时候表示，当局将继续采取宽松货币政策扶持经济，同时希望汇率维持在有利于出口的水平。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
