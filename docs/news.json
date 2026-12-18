@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:30:50+08:00",
+ "generated_at": "2026-12-18T20:40:44+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,23 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Fri, 18 Dec 2026 20:37:00 +0800",
+   "sort_time": "2026-12-18T20:37:00+08:00",
+   "title": "西班牙接连发生网络攻击 支付平台税务局等多个机构受影响",
+   "url": "https://www.8world.com/world/spain-hit-by-series-of-cyberattacks-3374146",
+   "id": "https://www.8world.com/world/spain-hit-by-series-of-cyberattacks-3374146",
+   "paragraphs": [
+    "西班牙近日接连发生多起网络攻击事件，受影响机构包括支付平台Redsys、国家税务局、国家器官移植组织、机场运营商Aena，以及内政部属下负责安全事务信息和通讯系统的部门。",
+    "西班牙媒体报道，其中一起针对政府部门的网络攻击涉及恶意人工智能代理（AI Agent）。目前没有证据显示，这些网络攻击事件彼此有关。",
+    "其中，西班牙支付平台Redsys表示，公司在上个月30日“网络星期一”购物旺季当天遭遇网络攻击，可能导致约50万人的银行卡资料外泄。",
+    "Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击已在当天被化解，至今没有发现与事件有关的诈骗个案。不过，公司至今仍未确认实际遭窃取的银行卡资料数量。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "新加坡",
@@ -30,6 +47,22 @@
     "当局提醒，出示错误证件者须接受进一步检查，在出示正确护照或QR码前不得离境，行程可能因此受耽误。因此，旅客出发前应确认带齐正确护照，并在通关时出示相应QR码。",
     "驾驶外国注册车辆入境者须持车辆入境准证（VEP）、陆路交通管理局的批准电邮，以及自动通行卡（Autopass）。此外，移民局提醒车主缴清罚款，否则会被拒入境。",
     "旅客应确保护照有至少六个月的有效期。永久居民在更换护照后，须将再入境准证（Re-Entry Permit）转附至新护照。持长期探访准证者的个人资料若有变动，须提前通知移民局或人力部。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "东南亚",
+   "time": "Fri, 18 Dec 2026 20:08:00 +0800",
+   "sort_time": "2026-12-18T20:08:00+08:00",
+   "title": "印尼东部海域发生6.3级地震 峇厘岛等多个岛屿有震感",
+   "url": "https://www.8world.com/southeast-asia/indonesia-quake-3374136",
+   "id": "https://www.8world.com/southeast-asia/indonesia-quake-3374136",
+   "paragraphs": [
+    "印度尼西亚东部海域发生6.3级地震，包括热门旅游胜地峇厘岛在内的多个岛屿都有震感。",
+    "地震没有引发海啸，当局也没有接到人命伤亡或建筑物损毁的报告。",
+    "印尼气象、气候和地球物理局表示，地震发生在雅加达时间下午2点06分，也就是新加坡时间下午3点06分，震中位于东努沙登加拉省外海，震源深度为104公里。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
    ]
   },
   {
@@ -599,7 +632,7 @@
    "section": "国际",
    "time": "16:46",
    "sort_time": "2026-12-18T16:46:24+08:00",
-   "title": "美国拟强制晶片商安装定位软件 晶片流入中国须停用",
+   "title": "美国拟强制晶片安装定位软件 一旦流入中国可触发停用",
    "url": "https://www.zaobao.com.sg/news/world/story20261218-10174771",
    "id": "https://www.zaobao.com.sg/news/world/story20261218-10174771",
    "paragraphs": [
@@ -613,47 +646,6 @@
     "英伟达去年12月透露，公司正在研发可识别晶片在哪个国家运行的位置验证技术。 这项功能当时被设计为供客户自行选择安装的软件，利用图形处理器（GPU）内置的机密计算（confidential computing）功能来实现位置验证。",
     "中国外交部星期五（18日）回应有关拟议新规的提问时说，中方在美国对华晶片出口问题上的立场是一贯的，但未进一步说明。",
     "中国此前多次敦促美国停止将经贸和科技问题政治化，以及滥用出口管制措施。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Fri, 18 Dec 2026 16:46:00 +0800",
-   "sort_time": "2026-12-18T16:46:00+08:00",
-   "title": "马国巫统重申支持团结政府直到国会解散 否认曾讨论退出",
-   "url": "https://www.8world.com/southeast-asia/malaysia-umno-unity-government-madani-anwar-brahim-3373986",
-   "id": "https://www.8world.com/southeast-asia/malaysia-umno-unity-government-madani-anwar-brahim-3373986",
-   "paragraphs": [
-    "马来西亚巫统旗帜。（图：CNA/Fadza Ishak）",
-    "马来西亚巫统重申，将继续支持首相安华领导的团结政府，直到国会解散为止，并强调党内从未讨论过退出政府一事。",
-    "《东方日报》报道，巫统宣传主任阿莎丽娜发声明说，巫统的立场没有改变，目前的首要任务是确保政府稳定、政策延续，以及保障人民福祉。",
-    "阿莎丽娜指出，副首相兼巫统主席阿末扎希，以及署理主席莫哈末哈山都已明确表态，巫统将继续留在团结政府。",
-    "不过，她表示，巫统目前同希望联盟合作执政，并不意味着国民阵线在下届大选中，也必须维持相同的政治联盟。",
-    "巫统星期二（15日）召开最高理事会会议后，引发外界揣测巫统可能撤回对安华政府的支持。不过，莫哈末哈山否认会议讨论此事。",
-    "安华早前表示， 近期确实有人企图推翻政府，但因没有获得多数议员支持，最终没有得逞。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Fri, 18 Dec 2026 16:39:00 +0800",
-   "sort_time": "2026-12-18T16:39:00+08:00",
-   "title": "全球百大美食榜单 新加坡名列51比去年大幅跃升39位",
-   "url": "https://www.8world.com/singapore/tasteatlas-best-cuisine-singapore-rank-51-3373981",
-   "id": "https://www.8world.com/singapore/tasteatlas-best-cuisine-singapore-rank-51-3373981",
-   "paragraphs": [
-    "印度煎饼、炒粿条、海南鸡饭。（图：TasteAtlas）",
-    "国际知名美食网站 “美食地图”（TasteAtlas）发布2026年全球百大美食榜单中，新加坡菜肴在榜单中大幅跃升39个位置排名，位列第51名。",
-    "据“美食地图”网站，他们的菜肴排名，是基于数据库中1万8647种食品的70万4804条有效评分。每种菜肴均通过其评分最高且最具代表性的传统菜肴、当地食材及饮品来进行评估。",
-    "基础评分的计算方式，是取这些精选项目所获用户评分的平均值。网站上，他们推荐的新加坡 “必吃” 美食包括印度煎饼、炒粿条以及海南鸡饭，获得了4.06颗星。",
-    "排在“美食榜单”第一名的是获得4.65颗星的意大利菜。他们的 “必吃” 的美食包括拿坡里披萨（Neapolitan pizza）、佛罗伦萨式牛排（Bistecca alla Fiorentina）以及烤制或煎制的牛肉（Tagliata di manzo）。",
-    "有两个亚洲国家的菜肴，排在前十名内，分别是获得第六名的日本料理和第十名的中国菜肴。",
-    "多个东南亚国家的菜肴也在榜单里，包括排在新加坡位置前，获得第15名的印度尼西亚菜、第19名的越南菜、第22名的菲律宾菜、第35名的泰国菜、第46名的马来西亚菜。",
-    "另外有两个东南亚国家的菜肴，也在这百大榜单内，它们分别排在第77位的柬埔寨菜，以及第91位的文莱菜。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
