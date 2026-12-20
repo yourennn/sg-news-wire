@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:20:42+08:00",
+ "generated_at": "2026-12-20T19:30:48+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,27 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Sun, 20 Dec 2026 19:24:44 +0800",
+   "sort_time": "2026-12-20T19:24:44+08:00",
+   "title": "勿洛鸟儿歌唱赛帐篷倒塌 鸟飞笼毁有人损失近3万元",
+   "url": "https://www.8world.com/singapore/eunos-petal-garden-bird-competition-structure-collapsed-3375616",
+   "id": "https://www.8world.com/singapore/eunos-petal-garden-bird-competition-structure-collapsed-3375616",
+   "paragraphs": [
+    "勿洛一带举行的鸟儿歌唱比赛，突然发生帐篷倒塌意外。（图：社交媒体流传）",
+    "今天（20日）早上在勿洛一带举行的鸟儿歌唱比赛，突然发生帐篷倒塌意外，导致上百个鸟笼坠地损毁，不少鸟儿受惊飞走，也让参赛的鸟主们措手不及。有参赛鸟主透露，有朋友因此蒙受近3万元的损失。",
+    "来自全岛各地的不少爱鸟人士，今早齐聚勿洛水池路第606座组屋附近的空地Eunos Petal Garden。他们将鸟笼悬挂起来，让评审根据鸟儿的鸣叫声，以及展现的领地意识等行为进行评分，选出获得优胜的鸟儿。",
+    "比赛从早上9点开始，共设有四个组别，分别为暗绿绣眼鸟（Oriental White-eye）、红耳鹎（Red-whiskered Bulbul）、白腰鹊鸲（White-rumped Shama），以及画眉鸟（Chinese Hwamei）。",
+    "没想到，比赛开始约一个小时后，悬挂着大批鸟笼的帐篷突然倒塌。",
+    "社交媒体上流传的画面显示，帐篷倒塌的瞬间，大批鸟笼应声坠地，不少鸟儿受惊飞出鸟笼。部分鸟笼因撞击而损毁，零件散落一地，现场一片狼藉。",
+    "悬挂着大批鸟笼的帐篷突然倒塌。（图：社交媒体流传）",
+    "参赛鸟主陈伟杰接受《8视界新闻网》访问时表示，这起事故波及红耳鹎A型鸟笼组别的参赛者。他估计，约50名参赛者受到影响，而参加该组别比赛的红耳鹎约有200至250只。",
+    "据了解，至少有20只鸟儿在事故中飞走。事发后，附近组屋一带可见不少红耳鹎四处飞翔。",
+    "对参赛者而言，损失的不只是悉心培养多年的爱鸟，还有珍藏多年的鸟笼及配件。陈伟杰说，很多鸟主使用的是古董鸟笼，历史可追溯至上世纪60年代至80年代，价值可能高达5000元至1万5000元。"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -34,10 +55,27 @@
   },
   {
    "source": "8world",
+   "section": "国际",
+   "time": "Sun, 20 Dec 2026 19:16:00 +0800",
+   "sort_time": "2026-12-20T19:16:00+08:00",
+   "title": "巴黎国际机场征收旅客税 出入境旅客每人付约1.5新元",
+   "url": "https://www.8world.com/world/paris-airport-imposes-passenger-tax-to-help-pay-for-express-train-3375611",
+   "id": "https://www.8world.com/world/paris-airport-imposes-passenger-tax-to-help-pay-for-express-train-3375611",
+   "paragraphs": [
+    "法国政府今天（20日）宣布，自巴黎主要国际机场出入境的每名旅客将被征收1.07欧元（约1.5新元）税款，用于资助连接机场与首都的快铁项目。",
+    "法新社报道，这项旅客税不适用于在机场转机的旅客，所得款项将用来帮助政府偿还戴高乐快铁（CDG Express）项目的22亿欧元（约30亿新元）贷款。这项工程的总耗资达26亿欧元（约36亿新元）。",
+    "全新的戴高乐快铁（CDG Express）连接巴黎东站与戴高乐机场，预计明年3月28日投入运营，往返车票价格为28欧元（约39新元）。",
+    "搭乘这条快铁前往机场仅需20分钟，比从巴黎市中心出发的现有通勤列车所需的约40分钟缩短一半。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
    "section": "娱乐",
    "time": "Sun, 20 Dec 2026 19:12:00 +0800",
    "sort_time": "2026-12-20T19:12:00+08:00",
-   "title": "全网都羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”",
+   "title": "ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”",
    "url": "https://www.8world.com/e-news/bts-v-singapore-concert-usher-viral-moment-3375581",
    "id": "https://www.8world.com/e-news/bts-v-singapore-concert-usher-viral-moment-3375581",
    "paragraphs": [
@@ -606,23 +644,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Sun, 20 Dec 2026 16:29:00 +0800",
-   "sort_time": "2026-12-20T16:29:00+08:00",
-   "title": "伊朗下令禁售《GTA 6》 因涉暴力裸露吸毒酗酒内容",
-   "url": "https://www.8world.com/world/iran-bans-gta-vi-3375446",
-   "id": "https://www.8world.com/world/iran-bans-gta-vi-3375446",
-   "paragraphs": [
-    "伊朗下令禁止出售和发行《侠盗猎车手6》（GTA 6），理由是游戏含有暴力、裸露、色情内容，以及吸毒和酗酒情节。",
-    "法新社报道，伊朗国家电脑游戏基金会负责监管的副总监艾哈迈迪（Reza Ahmadi）星期六（19日）表示，“由于这款作品的内容性质和相关审查结果，犯罪内容认定委员会已宣布，禁止通过网站及零售商发行和出版该游戏。”",
-    "他指出，游戏中“反复出现强烈且逼真的暴力、成人笑话和粗俗语言、裸露描写、性内容、非传统关系、吸毒和饮酒，以及犯罪活动等主题”。",
-    "此前，伊朗也曾因内容问题，对这个游戏系列的前几部作品实施过类似限制。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "16:22",
@@ -641,25 +662,6 @@
     "牛津大学政治经济学家弗兰达斯说：“1960年代和1970年代的年轻人，在政治上的话语权远比今天的年轻人强大。”",
     "由于人口占比处于劣势且投票率偏低，欧洲青年的政治能量正走向分化。在法国，虽然学生迫使政府在教育政策上让步，为明年总统大选的左翼阵营注入活力，但获大批婴儿潮世代支持的极右翼候选人勒庞依然领先。",
     "伦敦大学学院政治学家马利埃尔认为，唯有大批年轻选民在明年4月和5月踊跃投票，才有望提高左翼胜算。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "中港台",
-   "time": "Sun, 20 Dec 2026 16:20:00 +0800",
-   "sort_time": "2026-12-20T16:20:00+08:00",
-   "title": "中国湖南江西湖北遭强降雪多地结冰 当局加强除冰与交通管制",
-   "url": "https://www.8world.com/greater-china/china-snow-3375441",
-   "id": "https://www.8world.com/greater-china/china-snow-3375441",
-   "paragraphs": [
-    "工作人员正在清除桥面上的积雪。（图：新华社）",
-    "中国中部和东部的湖南、江西和湖北三个省份遭遇强降雪，多地道路和桥梁出现结冰情况。有关部门加强除雪除冰和交通管制工作，确保道路畅通，保障居民出行安全和农业生产。",
-    "其中，湖南省凤凰县昨天（19日）出现中到大雪，导致部分高速公路路段结冰，交警实施临时交通管制。",
-    "另外，江西省南昌市也降雪，导致桥梁和山区道路结冰风险增加。当局派出400名应急人员，应对道路结冰情况。",
-    "湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。",
-    "咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
