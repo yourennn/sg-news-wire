@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:30:48+08:00",
+ "generated_at": "2026-12-21T06:40:39+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,20 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Mon, 21 Dec 2026 06:37:57 +0800",
+   "sort_time": "2026-12-21T06:37:57+08:00",
+   "title": "美参议院通过出口管制法案 限制中国获取美国敏感技术",
+   "url": "https://www.8world.com/world/us-senate-passes-export-control-legislation-amid-nvidia-concerns-3375826",
+   "id": "https://www.8world.com/world/us-senate-passes-export-control-legislation-amid-nvidia-concerns-3375826",
+   "paragraphs": [
+    "美国参议院通过出口管制法案，进一步限制中国获取美国敏感技术。 根据法案，国会有权监管先进晶片的出口，并制定新规定，要求企业追踪晶片流向，以打击走私活动。 法案也要求美国盟友进一步限制向中国出售晶片制造设备。 法案整合了国会议员早前提出的三项旨在加强出口管制的法案。由于年度国防法案未能通过，参议员决定将这三项法案纳入一揽子立法方案，一并通过。 众议院定今天（21日）审议法案。参议院民主党领袖舒默表示，法案是针对晶片巨头英伟达制定的。 众议院一旦通过法案，就等于向英伟达和公司首席执行官黄仁勋发出明确警告，要求他们停止将企业盈利凌驾于美国国家安全之上。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -779,27 +793,6 @@
     "雅加达地方灾害管理局昨晚（ 19 日）表示，随着降雨停止，布洛克 M 和格罗拉蓬卡诺体育场一带的积水已逐渐消退。",
     "当局指出，这次积水主要是因为短时间内降雨量过大，雨水无法及时排走。",
     "相关部门已派员到受影响地区监测灾情、抽走积水，并确保排水系统畅通。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Sun, 20 Dec 2026 18:50:00 +0800",
-   "sort_time": "2026-12-20T18:50:00+08:00",
-   "title": "巴西女记者直播手机突被抢 窃贼逃跑意外拍下自己样貌",
-   "url": "https://www.8world.com/world/reporter-mobile-phone-snatched-during-livestreaming-3375546",
-   "id": "https://www.8world.com/world/reporter-mobile-phone-snatched-during-livestreaming-3375546",
-   "paragraphs": [
-    "巴西一名女记者在街头进行新闻直播时，手机突然被一名骑摩托车的男子抢走。（图：Reddit/@Wellthatsucks）",
-    "巴西一名女记者在街头进行新闻直播时，手机突然被一名骑摩托车的男子抢走。没想到手机在男子逃跑期间仍继续拍摄，意外拍下窃贼的样貌，整个过程也通过电视直播曝光。",
-    "综合巴西电视台 SBT 和媒体 Notícias da TV 报道，这起事件于昨天（ 19 日）发生在里约热内卢（ Rio de Janeiro ）。",
-    "事发时，巴西电视台女记者卡瓦略（ Bruna Carvalho ）在进行直播时，一名男子骑着摩托车突然加速驶近，随后从她身旁抢走正在用于直播的手机。卡瓦略发现手机被抢后，当场惊呼 “ 有小偷 “ 。",
-    "不过，男子显然没有立即发现手机仍在拍摄。画面显示，他骑着摩托车逃跑期间，镜头一度对准自己的脸，清楚拍下样貌。",
-    "手机之后继续拍摄部分逃跑过程，直到男子停下摩托车并关闭手机，直播才中断。",
-    "在电视台目睹整个过程的新闻主播杜特拉（ Darlisson Dutra ）对事件感到震惊和愤怒，除了声援女记者，也敦促警方尽快找到涉案男子，并强调警方须给当地民众一个交代。",
-    "里约热内卢州军警部门随后发文告表示，得知事件后已下令加强事发地区的巡逻，并追查涉案男子。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   }
  ]
