@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:50:41+08:00",
+ "generated_at": "2026-12-21T08:01:06+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,34 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Mon, 21 Dec 2026 07:55:00 +0800",
+   "sort_time": "2026-12-21T07:55:00+08:00",
+   "title": "以色列防长限哈马斯三个月内解除武装 否则或动武",
+   "url": "https://www.8world.com/world/israel-gives-hamas-three-month-deadline-to-disarm-warns-of-action-3375876",
+   "id": "https://www.8world.com/world/israel-gives-hamas-three-month-deadline-to-disarm-warns-of-action-3375876",
+   "paragraphs": [
+    "以色列国防部长利伯曼（ Avigdor Lieberman ）要求巴勒斯坦武装组织哈马斯在三个月内解除武装，否则以色列可能采取军事行动。 《彭博社》报道，利伯曼在耶路撒冷，会见美国总统特朗普成立的和平委员会的卡萨事务高级代表姆拉德诺夫，以及委员会成员、英国前首相布莱尔后，作出这项宣布。 利伯曼在声明中说，哈马斯必须在三个月内，全面解除武装。如果和平委员会的努力失败，以色列将采取一切可行手段，解除哈马斯的武装。 较早前，他也表示，已指示国防官员为落实卡萨20点和平计划做好准备，并强调卡萨必须全面实现非军事化。 哈马斯回应说，以色列不能选择性地落实和平计划条款。 哈马斯和以色列去年在美国斡旋下，达成停火协议。根据国际斡旋方提出的方案，获得伊朗支持的哈马斯初步同意交出重型武器，以换取以军分阶段撤离卡萨。不过，以色列一直坚持哈马斯必须先全面解除武装。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Mon, 21 Dec 2026 07:47:00 +0800",
+   "sort_time": "2026-12-21T07:47:00+08:00",
+   "title": "日本唐吉诃德母公司资料外泄 影响逾74万8000人",
+   "url": "https://www.8world.com/world/don-quijote-data-leak-3375871",
+   "id": "https://www.8world.com/world/don-quijote-data-leak-3375871",
+   "paragraphs": [
+    "日本折扣连锁店唐吉诃德（Don Quijote）母公司泛太平洋国际控股（Pan Pacific International Holdings Corp）资料外泄，影响超过74万8000名顾客。 公司在网上发布公告说，旗下的Majica电子货币服务的服务器遭未经授权访问，导致约57万个电话号码、26万个姓名、12万个电邮地址，以及信用卡、护照、银行账号等外泄。不过，信用卡安全码和有效期限、护照照片等不受影响。 公司表示，上星期三（16日）发现服务器出现异常存取后，立即关闭服务器并阻断可疑连线。公司会逐一联系受影响顾客。 近期，日本多家企业先后遭到网络袭击，导致资料外泄，当地政府呼吁企业加强网安防御能力。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -499,23 +527,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Sun, 20 Dec 2026 22:06:00 +0800",
-   "sort_time": "2026-12-20T22:06:00+08:00",
-   "title": "黎巴嫩逾15万名真主党支持者示威 抗议当局推动解除武装",
-   "url": "https://www.8world.com/world/more-than-150000-protesters-at-hezbollah-rally-in-beirut-3375691",
-   "id": "https://www.8world.com/world/more-than-150000-protesters-at-hezbollah-rally-in-beirut-3375691",
-   "paragraphs": [
-    "黎巴嫩首都贝鲁特举行大规模示威集会。（图：路透社）",
-    "黎巴嫩首都贝鲁特举行大规模示威集会，超过15万名真主党（Hezbollah）支持者聚集在市中心政府总部附近，抗议黎巴嫩当局推动解除真主党武装的行动。",
-    "《法新社》报道，一名安全部门消息人士透露，在现场通过大型屏幕播放真主党领导人卡西姆（Naim Qassem）的讲话期间，贝鲁特市中心多个广场聚集了至少15万人，人数可能多达20万，周边街道也挤满了示威者。",
-    "报道指出，真主党安排巴士接载来自黎巴嫩全国各地的支持者前往贝鲁特参加集会。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "21:58",
@@ -595,26 +606,6 @@
     "谭德塞在此次访问前曾表示，在刚果（金）没有暴力冲突的四个省份，医生已成功遏制伊波拉传播；而在暴力持续的四个省份，病毒传播仍在继续。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "travel",
-   "time": "Sun, 20 Dec 2026 21:14:00 +0800",
-   "sort_time": "2026-12-20T21:14:00+08:00",
-   "title": "【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动　出动100架无人机灯光秀",
-   "url": "https://www.8world.com/travel/sutera-mall-christmas-new-year-3375686",
-   "id": "https://www.8world.com/travel/sutera-mall-christmas-new-year-3375686",
-   "paragraphs": [
-    "新山Sutera Mall从圣诞一路热闹到跨年，先有玩雪乐园、圣诞市集和各种表演，到了12月31日还有大型跨年派对、无人机灯光秀和烟火倒数！如果还没安排好年尾倒数要去哪里，不妨把这里列入行程！",
-    "今年商场打造了浓浓的圣诞氛围，还有约40尺高的圣诞树，圣诞打卡点也不少！最吸引小朋友的是Icy Pixies玩雪乐园，在新山也能体验雪地活动！现场有滑雪橇、堆雪人、飘雪体验、冰雪游乐区，还有极光打卡区、气球屋和漂移赛车等。门票从RM29.90（约S$9.30）起，想体验“雪地”乐趣的朋友可以安排起来！",
-    "另外还有室内圣诞市集，超过40个摊位，可以逛圣诞小物、买礼物、寻找特色美食。周末有圣诞颂歌、舞蹈、魔术表演、圣诞老人见面会等节目。购物也有福利，消费满RM188可以参加抽奖，有机会赢取按摩椅和电子产品等礼品，还提供免费礼物包装。",
-    "圣诞过后还有更精彩的！今年Sutera Mall 将举办大型音乐节主题跨年派对，陪大家一起倒数迎接2027年！压轴嘉宾请来马来西亚人气歌手DIOR大颖，还有EMI萧洳晶、KOPI林国伟等歌手轮番登台。主持阵容也很有看头，由新加坡搞笑达人暴牙菇 Jaspers和新山美食博主 Say Say陈晰晰联手主持。现场还有Live Band、DJ、舞蹈团队、街舞及各类精彩表演，节目相当丰富。",
-    "今年最特别的是首次加入100架无人机灯光秀，用灯光和创意图案点亮夜空，最后还有大型跨年烟火秀！想象一下跟大家一起倒数，在烟火中迎接2027年，气氛肯定很热闹！",
-    "这里是新山最大型的倒数市集（图：Sutera Mall提供）",
-    "跨年期间还有长达14天的户外市集（5pm-12am），超过80个餐饮摊位，各种美食和饮料可以慢慢逛、慢慢吃。这里也是新山最大型的倒数市集，期间有Live Band、街头小丑、街舞比赛、火焰表演，以及 DJ Otak-otak 演出。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
