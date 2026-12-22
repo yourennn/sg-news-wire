@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:40:38+08:00",
+ "generated_at": "2026-12-22T15:50:39+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,23 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 22 Dec 2026 15:41:25 +0800",
+   "sort_time": "2026-12-22T15:41:25+08:00",
+   "title": "伊朗称为报复美国侵犯领空 袭击科威特美军基地",
+   "url": "https://www.8world.com/world/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-3377301",
+   "id": "https://www.8world.com/world/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-3377301",
+   "paragraphs": [
+    "伊朗声称对科威特阿里萨利姆空军基地的美国爱国者导弹防御系统发动攻击，科威特方面则指受到导弹和无人机袭击。（图：路透社）",
+    "伊朗声称对科威特阿里萨利姆空军基地的美国爱国者导弹防御系统发动攻击，科威特方面则指受到导弹和无人机袭击。",
+    "科威特军方在X社交平台发文说，防空部队正在应对威胁。",
+    "伊朗革命卫队则发声明说，这次袭击是为回应美国侵犯伊朗领空，以及美军试图攻击伊朗南部贾斯克（Jask）地区多个地点。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "新加坡",
@@ -311,7 +328,7 @@
    "section": "新加坡",
    "time": "14:29",
    "sort_time": "2026-12-22T14:29:20+08:00",
-   "title": "二手车行老板 欺骗失信156万元",
+   "title": "二手车行老板 欺骗失信逾156万元",
    "url": "https://www.zaobao.com.sg/news/singapore/story20261222-10190341",
    "id": "https://www.zaobao.com.sg/news/singapore/story20261222-10190341",
    "paragraphs": [
@@ -681,27 +698,6 @@
     "也门胡塞武装组织9月夺取也门红海沿岸的战略要地，并向重要国际航运通道曼德海峡推进后，沙特和胡塞之间的战事就不断升级。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "中港台",
-   "time": "Tue, 22 Dec 2026 11:59:00 +0800",
-   "sort_time": "2026-12-22T11:59:00+08:00",
-   "title": "“智”字当选中国年度汉字 AI成年度焦点",
-   "url": "https://www.8world.com/greater-china/chinese-language-review-unveils-characters-and-words-of-the-year-3377106",
-   "id": "https://www.8world.com/greater-china/chinese-language-review-unveils-characters-and-words-of-the-year-3377106",
-   "paragraphs": [
-    "中国2026年度汉字和词语评选结果出炉。（图：《北京日报》）",
-    "人工智能（AI）成为中国今年的热门话题！中国2026年度汉字和词语评选结果出炉，“智”和“词元（token）”分别获选年度国内字和国内词，“人”和“人工智能治理”则获选年度国际字和国际词。",
-    "《北京日报》报道，中国国家语言资源监测与研究中心和商务印书馆联合主办“汉语盘点2026”活动，至今已迈入第21个年头，由大数据分析和专家评议，旨在通过一个字、一个词总结当年的中国与世界。",
-    "昨天（21日）公布评选结果，四个年度字词都与人工智能（AI）的发展及其对人类社会的影响息息相关。",
-    "其中，“词元”（token）是ChatGPT等人工智能大语言模型处理信息的基本单位。一段文字可以被拆分成多个词元，而词元数量也是计算人工智能使用费用的常见依据之一。",
-    "年度国际字“人”和国际词“人工智能治理”，则反映随着人工智能技术迅速发展，如何制定相关规则、确保科技造福人类，已成为全球关注的课题。",
-    "活动也公布了今年的十大媒体热词、十大网络流行语和十大新词语。",
-    "这些词语除了反映科技发展趋势，也记录了中国网民的生活方式和情绪。",
-    "人工智能也催生了不少新词语，例如借助AI工具独自经营业务的“一人公司”，以及利用AI技术制作的动漫短剧“AI漫剧”。",
-    "十大媒体热词： 长征胜利九十周年、霍尔木兹海峡、四大全球倡议、平陆运河、六张网、算电协同、词元（token）、智能向善、中餐、健康中国。"
    ]
   },
   {
