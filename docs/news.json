@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:10:43+08:00",
+ "generated_at": "2026-12-22T23:20:45+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,25 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 22 Dec 2026 23:08:00 +0800",
+   "sort_time": "2026-12-22T23:08:00+08:00",
+   "title": "世界气象组织：厄尔尼诺预计下月达峰 未来三个月维持强劲",
+   "url": "https://www.8world.com/world/el-nino-to-peak-in-january-then-stay-strong-un-3377716",
+   "id": "https://www.8world.com/world/el-nino-to-peak-in-january-then-stay-strong-un-3377716",
+   "paragraphs": [
+    "受厄尔尼诺现象引发的长期干旱影响，亚马孙河支流河床干涸。（图：路透社）",
+    "世界气象组织表示，厄尔尼诺现象预计在下个月达到顶峰，并警告未来三个月的厄尔尼诺现象仍将维持在非常强劲的水平。",
+    "《法新社》报道，世界气象组织指出，这一轮厄尔尼诺现象是自1950年有记录以来最强的一次，并正在改变全球降雨模式、推高气温，导致全世界多地出现极端天气。",
+    "组织表示，尽管厄尔尼诺现象预计在下个月达到顶峰后减弱，但对全球气候的影响仍将持续一段时间。已经面对严重干旱、高温、暴雨和洪灾的地区，将继续面对这些风险。",
+    "厄尔尼诺现象对民众生计、公共卫生、粮食和水资源安全、经济活动及全球供应链造成的影响，预计也将持续到明年。",
+    "厄尔尼诺现象通常每两到七年出现一次，持续约九到12个月。这种现象会导致赤道太平洋中部和东部的海水表面温度上升，进而影响全球气温和降雨模式，加剧气候变化带来的影响。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "国际",
@@ -34,25 +53,6 @@
   {
    "source": "8world",
    "section": "新加坡",
-   "time": "Tue, 22 Dec 2026 23:02:39 +0800",
-   "sort_time": "2026-12-22T23:02:39+08:00",
-   "title": "义顺两车相撞 一司机受轻伤正助查",
-   "url": "https://www.8world.com/singapore/yishun-park-hawker-centre-accident-3377596",
-   "id": "https://www.8world.com/singapore/yishun-park-hawker-centre-accident-3377596",
-   "paragraphs": [
-    "义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE）",
-    "义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。",
-    "社交媒体专页PROFESSIONAL PHV DRIVERS SINGAPORE今天（22日）上传到Facebook的照片显示，车祸发生在义顺公园小贩中心（Yishun Park Hawker Centre）附近。蓝色马自达轿车车头严重损毁，保险杠摇摇欲坠。停在旁边的白色起亚轿车右侧车门看似有擦痕，并轻微凹陷。",
-    "警方和民防部队答复《8视界新闻网》询问时表示，今天（22日）下午3点05分接获通报，指在义顺11道和义顺环路的交界处发生了一起车祸。",
-    "事故涉及两辆汽车。一名55岁男司机受轻伤，但拒绝送院。",
-    "警方透露，这名男司机也正在协助警方调查。调查仍在进行中。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
    "time": "Tue, 22 Dec 2026 23:02:12 +0800",
    "sort_time": "2026-12-22T23:02:12+08:00",
    "title": "钻石交易纠纷案被告用AI增强照片证据 法官直言深感不安",
@@ -69,6 +69,25 @@
     "为了弥补举证上的不足，Richz Holdings随后借助生成式人工智能工具，声称在不篡改照片内容的情况下，放大截图。",
     "Richz Holdings以经过人工智能处理的照片为依据，声称标签上的描述与发票所列的钻石资料相符，并主张这足以证明钻石已交付给对方。",
     "法官要求Richz Holdings的代表律师进一步说明照片的生成过程、经过人工智能处理的材料能否作为呈堂证据，以及在结案陈词阶段提交有关材料是否恰当。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Tue, 22 Dec 2026 23:02:00 +0800",
+   "sort_time": "2026-12-22T23:02:00+08:00",
+   "title": "义顺两车相撞 一司机受轻伤正助查",
+   "url": "https://www.8world.com/singapore/yishun-park-hawker-centre-accident-3377596",
+   "id": "https://www.8world.com/singapore/yishun-park-hawker-centre-accident-3377596",
+   "paragraphs": [
+    "义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE）",
+    "义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。",
+    "社交媒体专页PROFESSIONAL PHV DRIVERS SINGAPORE今天（22日）上传到Facebook的照片显示，车祸发生在义顺公园小贩中心（Yishun Park Hawker Centre）附近。蓝色马自达轿车车头严重损毁，保险杠摇摇欲坠。停在旁边的白色起亚轿车右侧车门看似有擦痕，并轻微凹陷。",
+    "警方和民防部队答复《8视界新闻网》询问时表示，今天（22日）下午3点05分接获通报，指在义顺11道和义顺环路的交界处发生了一起车祸。",
+    "事故涉及两辆汽车。一名55岁男司机受轻伤，但拒绝送院。",
+    "警方透露，这名男司机也正在协助警方调查。调查仍在进行中。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
    ]
   },
   {
@@ -579,21 +598,6 @@
    "url": "https://www.8world.com/southeast-asia/fahmi-criticise-ahmad-zahid-3377536",
    "id": "https://www.8world.com/southeast-asia/fahmi-criticise-ahmad-zahid-3377536",
    "paragraphs": [
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Tue, 22 Dec 2026 20:02:00 +0800",
-   "sort_time": "2026-12-22T20:02:00+08:00",
-   "title": "巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员",
-   "url": "https://www.8world.com/southeast-asia/ahmad-zahid-hamidi-allegedly-threaten-party-members-3377431",
-   "id": "https://www.8world.com/southeast-asia/ahmad-zahid-hamidi-allegedly-threaten-party-members-3377431",
-   "paragraphs": [
-    "消息人士表示阿末扎希疑似威胁开除不服从党员。（图：马新社）",
-    "消息人士称，巫统主席阿末扎希在最高理事会议上警告不愿遵从党决定的党员可能被开除，导致原受委副首相的卡立诺丁缺席新内阁宣誓仪式。 根据中国报，网媒《The Scoop》引述消息人士称，巫统主席阿末扎希在昨天（21日）晚上的最高理事会议上，疑似威胁开除不愿退出团结政府或同意接受相关职务委任的党员党籍。 卡立诺丁出席最高理事会议后，曾亲自觐见国家元首苏丹依布拉欣，解释自己无法出席宣誓仪式的原因。 卡立诺丁缺席今天（22日）上午举行的新内阁部长宣誓仪式后，外界一度猜测他是否涉及对国家元首不敬的问题。不过，消息人士称，他已在前一晚出席最高理事会议后，曾亲自觐见国家元首，解释自己无法出席宣誓仪式的原因。 消息人士也指出，卡立诺丁与苏丹依布拉欣相识多年，两人中学时期便是同学，而卡立诺丁过去也曾担任柔佛州务大臣，因此选择亲自向陛下解释。 他也向陛下说明，若接受副首相职务，可能面对的政治后果。 另一方面，一名不愿具名的巫统高级领袖强调，党员必须以政党利益为先，并遵从党主席的决定。 他说，党员过去曾遵从阿末扎希参与组建团结政府的决定，如今也应按照主席的指示行事。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
    ]
