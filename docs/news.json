@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:50:44+08:00",
+ "generated_at": "2026-12-22T12:00:55+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,41 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "中港台",
+   "time": "Tue, 22 Dec 2026 11:59:18 +0800",
+   "sort_time": "2026-12-22T11:59:18+08:00",
+   "title": "“智”字当选中国年度汉字 AI成年度焦点",
+   "url": "https://www.8world.com/greater-china/chinese-language-review-unveils-characters-and-words-of-the-year-3377106",
+   "id": "https://www.8world.com/greater-china/chinese-language-review-unveils-characters-and-words-of-the-year-3377106",
+   "paragraphs": [
+    "中国2026年度汉字和词语评选结果出炉。（图：《北京日报》）",
+    "人工智能（AI）成为中国今年的热门话题！中国2026年度汉字和词语评选结果出炉，“智”和“词元（token）”分别获选年度国内字和国内词，“人”和“人工智能治理”则获选年度国际字和国际词。",
+    "《北京日报》报道，中国国家语言资源监测与研究中心和商务印书馆联合主办“汉语盘点2026”活动，至今已迈入第21个年头，由大数据分析和专家评议，旨在通过一个字、一个词总结当年的中国与世界。",
+    "昨天（21日）公布评选结果，四个年度字词都与人工智能（AI）的发展及其对人类社会的影响息息相关。",
+    "其中，“词元”（token）是ChatGPT等人工智能大语言模型处理信息的基本单位。一段文字可以被拆分成多个词元，而词元数量也是计算人工智能使用费用的常见依据之一。",
+    "年度国际字“人”和国际词“人工智能治理”，则反映随着人工智能技术迅速发展，如何制定相关规则、确保科技造福人类，已成为全球关注的课题。",
+    "活动也公布了今年的十大媒体热词、十大网络流行语和十大新词语。",
+    "这些词语除了反映科技发展趋势，也记录了中国网民的生活方式和情绪。",
+    "人工智能也催生了不少新词语，例如借助AI工具独自经营业务的“一人公司”，以及利用AI技术制作的动漫短剧“AI漫剧”。",
+    "十大媒体热词： 长征胜利九十周年、霍尔木兹海峡、四大全球倡议、平陆运河、六张网、算电协同、词元（token）、智能向善、中餐、健康中国。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 22 Dec 2026 11:52:00 +0800",
+   "sort_time": "2026-12-22T11:52:00+08:00",
+   "title": "联合国秘书长遴选陷僵局 安理会建议波拉德暂代职务",
+   "url": "https://www.8world.com/world/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock-3377101",
+   "id": "https://www.8world.com/world/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock-3377101",
+   "paragraphs": [
+    "联合国安全理事会通过决议，建议任命代理秘书长暂时领导联合国两个月。有关任命有待联合国大会表决。 获安理会推荐的代理秘书长人选是目前主管联合国的管理战略、政策和合规事务的副秘书长波拉德（Ctherine Pollard）。此举是确保联合国不会在现任秘书长古特雷斯月底卸任后，陷入群龙无首的局面。 目前没有迹象显示，联合国大会会否决这项任命。波拉德的任期将从明年1月1日持续到2月28日。 较早前 ，新任秘书长的遴选工作陷入僵局，目前没有任何候选人能够获得安理会五个常任理事国的一致支持。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "新加坡",
@@ -561,26 +596,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Tue, 22 Dec 2026 09:19:00 +0800",
-   "sort_time": "2026-12-22T09:19:00+08:00",
-   "title": "本地骨痛热症病例连续三周上升 全岛五个黑区",
-   "url": "https://www.8world.com/singapore/dengue-update-3376891",
-   "id": "https://www.8world.com/singapore/dengue-update-3376891",
-   "paragraphs": [
-    "本地骨痛热症病例连续三个星期上升。截至上个星期六（19日）的一周内，共通报123起骨痛热症病例，比前一个星期多了11起。",
-    "国家环境局的最新数据显示，截至昨天（21日）目前，本地今年已累计通报3478起骨痛热症病例。",
-    "全岛目前有17个骨痛热症活跃区，当中包括五个累计出现至少十起病例的黑区。",
-    "最大黑区依旧是宏茂桥4道和5道一带，累计病例达28起。",
-    "其次是宏茂桥2道和西利那德径（Serenade Walk）一带以及高德礼道（Cowdray Avenue）和亨士利道（Hemsley Avenue）一带，分别累计24起和17起病例。",
-    "另外两个黑区则位于山景道（Hillview Avenue）和山景弯（Hillview Crescent）一带以及兀兰工业区一带，各累计15起和10起病例。",
-    "我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "09:12",
@@ -599,27 +614,6 @@
     "阿尔巴尼斯定于当天主持紧急会议，与各州和领地领导人商讨如何应对接连发生的网络犯罪事件。",
     "根据澳洲网络安全公司IronSights汇整的名单，澳洲12月已有超过90家机构遭遇网络安全事件，包括澳洲国民银行、生育诊所Monash IVF和五金连锁店Bunnings。",
     "澳洲最大连锁超市伍尔沃斯（Woolworths）的网上服务因黑客攻击中断，估计损失超过1亿美元，网上购物服务要到明年才能恢复。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "food",
-   "time": "Tue, 22 Dec 2026 09:04:00 +0800",
-   "sort_time": "2026-12-22T09:04:00+08:00",
-   "title": "TWG Tea推火羊年红茶与菠萝国王饼　2026年12月28日开卖，买茶送红包封套",
-   "url": "https://www.8world.com/food/crown-the-new-year-with-twg-teas-red-mountain-tea-and-pineapple-kings-3376986",
-   "id": "https://www.8world.com/food/crown-the-new-year-with-twg-teas-red-mountain-tea-and-pineapple-kings-3376986",
-   "paragraphs": [
-    "农历新年快到，TWG Tea也端出应景新品！配合火羊年，品牌推出限量版“Red Mountain Tea”（红山茶），包装以抢眼的深红与金色为主，印上优雅的山羊图案，茶罐本身就像一件收藏品。",
-    "这款来自Grand Mode Tea Collection的高海拔红茶，茶汤呈明亮琥珀红色，入口有熟莓果和柔和焦糖香，再带一点佛手柑与香草豆的细致气息，尾韵丝滑悠长。",
-    "Red Mountain Tea每罐100g售价$50，2026年12月28日起在全岛TWG Tea沙龙与精品店及官网发售。",
-    "配合新茶，TWG Tea也推出限定版8个装的Red Mountain Tea红包封套，同样以深红配金色，寓意丰盛、活力与好运。2026年12月28日起，凡购买Red Mountain Tea，即可获赠一套8个红包封套，只限新加坡TWG Tea沙龙与精品店及官网，送完为止。品牌同时推荐搭配传统宜兴紫砂茶壶，1.2ℓ售价$188，让茶香与茶具相得益彰。",
-    "Traditional King’s Cale Infused with Almond Tea（图：商家提供）",
-    "Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）",
-    "新年糕点方面，TWG Tea带来两款法国国王饼（Galette des Rois）。传统国王饼以酥皮包裹杏仁奶油馅，内馅融入杏仁茶，带出坚果香气；新推出的菠萝国王饼则把焦糖菠萝、椰香杏仁奶油和椰子茶结合，菠萝在华人文化里象征财富与兴旺，为法式经典添上吉祥寓意。",
-    "国王饼切片堂食每片$14，配冰淇淋$18；整个20cm国王饼可供6至8人享用，售价$56，2027年1月3日至31日在全岛TWG Tea沙龙与精品店发售。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
