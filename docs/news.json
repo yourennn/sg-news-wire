@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:30:53+08:00",
+ "generated_at": "2026-12-23T00:40:49+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,52 @@
   },
   "8world": {
    "ok": true,
-   "count": 20
+   "count": 19
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Wed, 23 Dec 2026 00:27:00 +0800",
+   "sort_time": "2026-12-23T00:27:00+08:00",
+   "title": "当百货公司难以吸引顾客 该何去何从？",
+   "url": "https://www.8world.com/singapore/the-demise-of-department-stores-3377736",
+   "id": "https://www.8world.com/singapore/the-demise-of-department-stores-3377736",
+   "paragraphs": [
+    "百货公司服饰展售区。（示意图：Unsplash/Albert Stoynov）",
+    "从化妆品、服饰到厨具和寝具，将琳琅满目商品集于一处的百货公司，曾是吸引消费者到购物商场的主要原因之一。然而，随着本地多家百货公司相继关闭分店，传统百货公司的经营模式也面临挑战。",
+    "娱乐新闻网站vibes by 8world早前报道 ，英国零售品牌Marks & Spencer（M&S）将在今年12月31日关闭营业长达40年的莱佛士城购物中心（Raffles City）分店。",
+    "《8视界新闻网》早前也报道， 伊势丹（Isetan） 在过去两年先后 关闭了两家分店 ， 百货公司美罗 （Metro）也将在租约届满后，关闭最后两家本地门市。",
+    "新传媒亚洲新闻台CNA报道，网络购物削弱了传统百货公司最大的卖点——便利性。消费者如今无须走遍百货公司的多个楼层，只需通过手机，就能浏览数以百计的品牌。",
+    "我国今年10月的整体零售销售额同比增长了1.5%，但百货公司的销售额却下跌8.6%。",
+    "不过，网购销售额仅占整体零售销售额约六分之一，显示消费者并未放弃实体购物。",
+    "随着越来越多品牌直接向消费者销售商品，商场业主也可将以往百货公司占据的大面积店面分租给多个零售商，有望获得更高的租金收入。",
+    "百货公司BHG在2021年关闭裕廊坊（Jurong Point）分店，去年也关闭碧山第八站（Junction 8）分店。后者原有的店面如今已有优衣库（Uniqlo）和Nitori等零售商进驻。",
+    "这意味着，传统百货公司面对的竞争已不再局限于网络购物，也来自商场内部。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Wed, 23 Dec 2026 00:25:00 +0800",
+   "sort_time": "2026-12-23T00:25:00+08:00",
+   "title": "涉借出账户让他人冒名租车 40岁男子将被控",
+   "url": "https://www.8world.com/singapore/man-to-be-charged-for-abetment-of-cheating-by-personation-3377731",
+   "id": "https://www.8world.com/singapore/man-to-be-charged-for-abetment-of-cheating-by-personation-3377731",
+   "paragraphs": [
+    "40岁男子与他人分享Tribecar账户登录资料，对方租借的轿车后来在后港出车祸。（图：Facebook/SGRV ADMIN）",
+    "一名40岁男子涉嫌将共享汽车平台账户的登录资料与另一名男子分享，让对方冒用他的身份租车，酿成交通事故。警方已逮捕这名40岁男子，他将在星期三（23日）被控上法庭。",
+    "警察部队星期二（22日）发布文告表示，初步调查显示，40岁男子在共享汽车平台Tribecar注册账户后，涉嫌将账户登录资料交给一名26岁男子使用。",
+    "26岁男子随后利用这个账户租用一辆轿车。轿车于本月16日在后港出车祸。26岁男子当场被警方逮捕，并已于本月18日被控上法庭。",
+    "《8视界新闻网》早前报道，涉事的26岁男子不但涉嫌危险驾驶导致他人受伤，以及触犯毒品相关的罪行。",
+    "勿洛警署的警员进一步调查后，确认了40岁男子的身份，并在星期二将他逮捕。",
+    "这名40岁男子将于星期三（23日）在《1871年刑事法典》第419条文与第109条文下，被控教唆他人冒充行骗的罪名。一旦罪成，可被判监禁最长五年、罚款，或两者兼施。",
+    "警方强调，将严肃看待这类罪行，并会对协助他人进行欺诈活动的人士采取严厉行动。",
+    "警方也提醒公众妥善保管个人账户登录资料，包括Singpass、银行账户及其他数码账户的登录资料，切勿和其他人分享。",
+    "若个人账户被用来协助进行犯罪活动，账户持有人也可能需要承担法律责任。"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -448,21 +490,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Tue, 22 Dec 2026 21:04:00 +0800",
-   "sort_time": "2026-12-22T21:04:00+08:00",
-   "title": "CapitaStar应用程序及相关服务暂无法使用 恢复后将补发积分",
-   "url": "https://www.8world.com/singapore/capitalands-shopping-rewards-app-capitastar-temporarily-unavailable-3377591",
-   "id": "https://www.8world.com/singapore/capitalands-shopping-rewards-app-capitastar-temporarily-unavailable-3377591",
-   "paragraphs": [
-    "CapitaStar应用程序及相关服务暂无法使用。",
-    "凯德集团旗下的会员奖励计划CapitaStar手机应用程序及相关服务暂时无法使用，团队正努力尽快恢复服务。 CapitaStar在官方网站发布通知说，会员通过已绑定的付款方式进行的符合条件的交易，将在服务恢复后获补发相应积分。 会员可查阅常见问题解答，以了解更多详情。 CapitaStar也就服务中断造成的不便致歉，并感谢会员的耐心等候和体谅。 《8视界新闻网》已联系凯德集团了解进一步详情。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "21:00",
@@ -523,39 +550,6 @@
     "在经历了疫后反弹、放缓与回升后，我国2021年至2025年的经济年均复合增长率达3.9%。根据新加坡统计局提供给《联合早报》的最新数据，这高于上一个五年，即2019年至2023年的2.9%。2017年至2021年为2.6%；2015年至2019年则是3.1%。",
     "同样在2021年至2025年期间，以每小时实际增值计算的劳动生产力年均增长1.3%。相较于其他小型先进经济体，我国在这方面的表现与瑞士（1.6%）相近，高于瑞典（0.2%）和芬兰（-0.2%）。",
     "若以领域细分，制造业的劳动生产力年均增长1.4%，整体服务业则是2.2%。这两个领域合计占我国经济约九成。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "jk-zone",
-   "time": "Tue, 22 Dec 2026 20:39:00 +0800",
-   "sort_time": "2026-12-22T20:39:00+08:00",
-   "title": "BTS新加坡最终场演唱会　IShowSpeed惊喜现身助阵！",
-   "url": "https://www.8world.com/jk-zone/ishowspeed-appears-during-opening-of-bts-day-4-concert-3377586",
-   "id": "https://www.8world.com/jk-zone/ishowspeed-appears-during-opening-of-bts-day-4-concert-3377586",
-   "paragraphs": [
-    "韩国天团BTS（防弹少年团）今晚（22日）迎来 新加坡演唱会 最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！",
-    "根据网上疯传的视频，IShowSpeed在演唱会开场的火焰环节登场，为BTS一连4场的新加坡演唱会最终场带来意外惊喜。",
-    "完全没料到IShowSpeed会成为BTS新加坡演唱会的惊喜嘉宾！",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Tue, 22 Dec 2026 20:38:00 +0800",
-   "sort_time": "2026-12-22T20:38:00+08:00",
-   "title": "胡塞武装指沙特空袭萨那郊区营地 酿13死18伤",
-   "url": "https://www.8world.com/world/yemen-houthis-say-13-killed-in-saudi-strike-on-sanaa-outskirts-3377581",
-   "id": "https://www.8world.com/world/yemen-houthis-say-13-killed-in-saudi-strike-on-sanaa-outskirts-3377581",
-   "paragraphs": [
-    "也门胡塞武装组织指责沙特阿拉伯对首都萨那郊区的一个营地发动空袭，造成至少13人死亡、18人受伤。",
-    "《法新社》报道，胡塞武装组织卫生部发言人表示，沙特战机对当地一处营地发动空袭，死伤者当中包括妇女和儿童。",
-    "胡塞武装组织旗下电视台报道，大批死伤者陆续被送往萨那的各家医院。电视台的画面显示，多名儿童浑身是血，躺在医院的病房内，也有多具被毯子和白布包裹的遗体由卡车运走。",
-    "也门是阿拉伯最贫穷的国家，饱受十多年战乱摧残。根据不同估计，也门黑人占全国人口的2%到10%，他们长期以来只能从事低薪工作，艰难维持生计。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
