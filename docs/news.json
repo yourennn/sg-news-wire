@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:11:03+08:00",
+ "generated_at": "2026-12-23T08:20:43+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,30 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 20
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Wed, 23 Dec 2026 08:11:00 +0800",
+   "sort_time": "2026-12-23T08:11:00+08:00",
+   "title": "涉49次使用注销车辆 63岁男子昨天认罪",
+   "url": "https://www.8world.com/singapore/man-pleaded-guilty-to-driving-deregistered-vehicle-3377806",
+   "id": "https://www.8world.com/singapore/man-pleaded-guilty-to-driving-deregistered-vehicle-3377806",
+   "paragraphs": [
+    "一名63岁本地男子在2024年到2025年期间，49次驾驶挂有假车牌的已注销车辆。男子昨天（22日）认罪。",
+    "陆路交通管理局昨天在Facebook发文表示，涉案男子Mohd Amin Bin Ungku Ismail所驾驶的车辆没有有效的路税和汽车保险。",
+    "调查显示，男子承认将原有的车辆报废后，在马来西亚向一名网上卖家购买另一辆同品牌、同型号的汽车，并将印有原有车辆注册号码的车牌装在这辆车上。",
+    "当局提醒，非法持有或使用未注册或已注销的车辆，最高可被判2万元罚款、两年监禁，或两者兼施。重犯面对的刑罚将加倍。",
+    "使用没有有效路税的车辆，最高可被判2000元罚款。使用假车牌则最高可被判5000元罚款、一年监禁，或两者兼施。",
+    "驾驶没有投保的车辆，最高可被判1000元罚款、三个月监禁，或两者兼施。",
+    "陆路交通管理局表示，将继续对已注销车辆展开执法行动，以确保道路安全。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
