@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:10:44+08:00",
+ "generated_at": "2026-12-23T10:20:45+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,29 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 17
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Wed, 23 Dec 2026 10:16:18 +0800",
+   "sort_time": "2026-12-23T10:16:18+08:00",
+   "title": "澳洲证券监管机构为防网络攻击 暂停线上服务至明年1月4日",
+   "url": "https://www.8world.com/world/australias-securities-regulator-to-suspend-online-services-until-january-4-3377846",
+   "id": "https://www.8world.com/world/australias-securities-regulator-to-suspend-online-services-until-january-4-3377846",
+   "paragraphs": [
+    "2026年12月22日，澳大利亚总理阿尔巴尼斯（左）在悉尼出席国家内阁会议后召开记者会，国家网络安全协调员麦吉尼斯中将和澳大利亚信号局局长布拉德肖陪同出席。（图：路透社）",
+    "澳大利亚证券监管机构将关闭线上服务直到明年1月4日。",
+    "澳洲证券和投资委员会（ASIC）今天（23日）宣布，将根据政府及网络安全机构的建议，暂时关闭旗下的线上登记系统、服务平台及交易服务。",
+    "服务暂停期间，公众将无法查阅线上登记资料、注册公司或商业名称、更新公司资料，也无法提交文件及监管报告。",
+    "委员会坦承，公众可能因此无法按时提呈文件，履行年度审查的义务。当局将不会采取监管行动，也不会追讨逾期费用。",
+    "委员会表示，暂停线上服务是预防性措施，以减少黑客可利用的入侵渠道，从而降低遭受网络威胁的风险，并保护系统所储存的资料。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -30,6 +49,26 @@
     "巴西总统卢拉领导的政府与鲁比奥掌管的美国国务院关系长期紧张 ，原因是巴西政府认为，美方试图影响拉丁美洲政治，扶持保守派势力。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Wed, 23 Dec 2026 10:06:03 +0800",
+   "sort_time": "2026-12-23T10:06:03+08:00",
+   "title": "特朗普会晤以色列新总理 称暂无计划对伊朗采取进一步行动",
+   "url": "https://www.8world.com/world/trump-says-no-immediate-plan-on-iran-after-meeting-new-israel-pm-3377836",
+   "id": "https://www.8world.com/world/trump-says-no-immediate-plan-on-iran-after-meeting-new-israel-pm-3377836",
+   "paragraphs": [
+    "2026年12月22日，美国总统特朗普与以色列总理艾森科特在佛罗里达州海湖庄园会面时握手。（图：路透社）",
+    "美国总统特朗普首次同以色列新任总理艾森科特面对面会谈，两国暂时没有计划对伊朗采取进一步行动。",
+    "特朗普在佛罗里达州海湖庄园同艾森科特会晤后，向记者表示这点。他指出，双方会留意事态发展，并不急于采取任何行动，因为伊朗目前的处境非常糟糕。",
+    "特朗普说，伊朗的石油储备只足够再维持一个星期，之后就会耗尽。伊朗的海军和空军也在战争中被摧毁。",
+    "在卡萨问题方面，特朗普表示，双方都希望巴勒斯坦武装组织哈马斯解除武装，具体如何处理会交由艾森科特决定。特朗普说，如果哈马斯拒绝解除武装，美国会支持以色列采取行动。",
+    "另外，特朗普认为，由以色列前总理内坦亚胡号召的反新政府示威将逐渐平息。",
+    "艾森科特则盛赞特朗普是以色列“最好的朋友”，并感谢特朗普为以色列国家安全与繁荣作出的贡献。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
    ]
   },
   {
@@ -483,81 +522,6 @@
     "近几个月来接连发生的黑客攻击事件，加上先进的人工智能模型能够识别软件漏洞，引发外界对隐私和网络安全的担忧。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Wed, 23 Dec 2026 07:11:00 +0800",
-   "sort_time": "2026-12-23T07:11:00+08:00",
-   "title": "马拉多纳死亡案六名医护人员过失杀人罪成 最高判监十年",
-   "url": "https://www.8world.com/world/argentine-court-convicts-six-in-maradona-homicide-trial-doctor-gets-10-3377766",
-   "id": "https://www.8world.com/world/argentine-court-convicts-six-in-maradona-homicide-trial-doctor-gets-10-3377766",
-   "paragraphs": [
-    "阿根廷已故球王马拉多纳（Diego Maradona）。（图：路透社）",
-    "涉及阿根廷已故球王马拉多纳（Diego Maradona）死亡案的六名医护人员被裁定过失杀人罪成，其中，神经外科医生卢克（Leopoldo Luque）被判坐牢十年，刑期最长。",
-    "其余五名被告，包括精神科医生、心理医生、居家看护协调人和护士，被判坐牢三年到九年不等。",
-    "当地媒体报道，六人暂时不会被收监，直到所有上诉程序结束、刑期最终确定为止。到时，只有剩余刑期超过三年的人才须入狱服刑。",
-    "马拉多纳2020年11月25日去世，终年60岁。他是在接受脑部手术后，在家中休养期间因心脏衰竭离世。",
-    "检方指马拉多纳的医疗团队在他的健康状况恶化时，没有提供适当的护理。所有被告都否认有任何不当行为。卢克的律师表示将提出上诉。",
-    "案件原本在去年3月开审，但由于一名法官违反司法规定，参与拍摄有关案件审讯的纪录片，导致审讯结果作废。",
-    "案件在今年4月重新开审，超过70名证人出庭供证，包括马拉多纳的亲属、医生和医疗专家。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Wed, 23 Dec 2026 06:59:51 +0800",
-   "sort_time": "2026-12-23T06:59:51+08:00",
-   "title": "SpaceX创历史 首次成功完整回收星舰飞船及助推器",
-   "url": "https://www.8world.com/world/spacex-lands-starship-upper-stage-and-booster-in-major-advance-3377756",
-   "id": "https://www.8world.com/world/spacex-lands-starship-upper-stage-and-booster-in-major-advance-3377756",
-   "paragraphs": [
-    "美国太空探索科技公司SpaceX首次成功完整回收星舰飞船和助推器。（图：路透社）",
-    "美国太空探索科技公司SpaceX首次成功完整回收星舰（Starship）飞船和助推器，为打造可完全重复使用的火箭系统，迈出重要的一步。",
-    "星舰在当地时间前天（21日）下午从得克萨斯州发射升空， 展开第16次试飞 。飞船进入轨道后，部署了24颗星链（Starlink）卫星，并在昨天（22日）返回发射基地，成功落在发射塔的机械臂。在此之前，助推器也在同一个地点成功着陆。、",
-    "SpaceX老板、美国富商马斯克在X社交平台发文宣告，这是人类史上首次完整回收轨道火箭系统。飞船和助推器的状态都很好，将再次执行飞行任务。",
-    "实现火箭完全重复使用将大幅降低每次发射的成本，是马斯克长期追求的目标。他认为，要实现人类在火星上建造殖民地的愿景，这项技术不可或缺。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "财经",
-   "time": "Wed, 23 Dec 2026 06:47:00 +0800",
-   "sort_time": "2026-12-23T06:47:00+08:00",
-   "title": "美股结束四连涨 华尔街三大股指全面下滑",
-   "url": "https://www.8world.com/finance/dow-jones-3377746",
-   "id": "https://www.8world.com/finance/dow-jones-3377746",
-   "paragraphs": [
-    "道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。",
-    "交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Wed, 23 Dec 2026 00:27:00 +0800",
-   "sort_time": "2026-12-23T00:27:00+08:00",
-   "title": "当百货公司难以吸引顾客 该何去何从？",
-   "url": "https://www.8world.com/singapore/the-demise-of-department-stores-3377736",
-   "id": "https://www.8world.com/singapore/the-demise-of-department-stores-3377736",
-   "paragraphs": [
-    "百货公司服饰展售区。（示意图：Unsplash/Albert Stoynov）",
-    "从化妆品、服饰到厨具和寝具，将琳琅满目商品集于一处的百货公司，曾是吸引消费者到购物商场的主要原因之一。然而，随着本地多家百货公司相继关闭分店，传统百货公司的经营模式也面临挑战。",
-    "娱乐新闻网站vibes by 8world早前报道 ，英国零售品牌Marks & Spencer（M&S）将在今年12月31日关闭营业长达40年的莱佛士城购物中心（Raffles City）分店。",
-    "《8视界新闻网》早前也报道， 伊势丹（Isetan） 在过去两年先后 关闭了两家分店 ， 百货公司美罗 （Metro）也将在租约届满后，关闭最后两家本地门市。",
-    "新传媒亚洲新闻台CNA报道，网络购物削弱了传统百货公司最大的卖点——便利性。消费者如今无须走遍百货公司的多个楼层，只需通过手机，就能浏览数以百计的品牌。",
-    "我国今年10月的整体零售销售额同比增长了1.5%，但百货公司的销售额却下跌8.6%。",
-    "不过，网购销售额仅占整体零售销售额约六分之一，显示消费者并未放弃实体购物。",
-    "随着越来越多品牌直接向消费者销售商品，商场业主也可将以往百货公司占据的大面积店面分租给多个零售商，有望获得更高的租金收入。",
-    "百货公司BHG在2021年关闭裕廊坊（Jurong Point）分店，去年也关闭碧山第八站（Junction 8）分店。后者原有的店面如今已有优衣库（Uniqlo）和Nitori等零售商进驻。",
-    "这意味着，传统百货公司面对的竞争已不再局限于网络购物，也来自商场内部。"
    ]
   },
   {
