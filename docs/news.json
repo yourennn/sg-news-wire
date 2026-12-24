@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:40:55+08:00",
+ "generated_at": "2026-12-25T06:50:52+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,24 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 20
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Fri, 25 Dec 2026 06:42:00 +0800",
+   "sort_time": "2026-12-25T06:42:00+08:00",
+   "title": "教宗良十四世叹国际局势复杂 吁世人团结互助",
+   "url": "https://www.8world.com/world/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world-3380751",
+   "id": "https://www.8world.com/world/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world-3380751",
+   "paragraphs": [
+    "罗马天主教教宗良十四世（Pope Leo XIV）在平安夜感叹当前国际局势复杂，并呼吁世人团结互助，以爱心和谦卑面对世界的挑战。 《路透社》报道，教宗在梵蒂冈圣伯多禄大殿主持圣诞子夜弥撒，数千名信徒出席。他在弥撒开始前，走到广场向信徒问候和祝福。 良十四世感叹，人类曾多次因为自身的错误、不公和欺骗造成伤害，并指人们应该彼此关怀、乐于分享，并以慈善、谦卑和奉献的精神生活。 虽然教宗没有直接提到任何国际冲突，但他过去曾多次呼吁结束乌克兰、伊朗和卡萨的战事。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "财经",
