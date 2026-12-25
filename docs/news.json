@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:40:40+08:00",
+ "generated_at": "2026-12-25T11:50:59+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,46 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Fri, 25 Dec 2026 11:43:48 +0800",
+   "sort_time": "2026-12-25T11:43:48+08:00",
+   "title": "问卷调查平台HappyDot遭入侵 9502名会员资料外泄",
+   "url": "https://www.8world.com/singapore/happydot-data-breach-3380856",
+   "id": "https://www.8world.com/singapore/happydot-data-breach-3380856",
+   "paragraphs": [
+    "网上问卷调查平台HappyDot.sg。（图：HappyDot.sg）",
+    "网上问卷调查平台HappyDot.sg的供应商系统遭黑客入侵，导致9502名会员的个人资料外泄，其中约100名会员的账户密码也外泄。事件不涉及身份证号码或Singpass账户资料。",
+    "HappyDot在答复《8视界新闻网》询问时透露，负责为平台提供软件的供应商系统是在这个星期一（21日）遭未经授权人士入侵。供应商当天采取行动保护受影响的服务器，平台也已向包括个人资料保护委员会在内的相关当局通报事件。",
+    "平台表示，黑客通过多阶段自动化攻击，找出软件中间件的漏洞，从而读取交易和审计日志，获取会员资料。",
+    "受影响会员外泄的资料不尽相同。大部分涉及姓名、手机号码、电邮地址，以及近期参与问卷调查所获奖品的详情。",
+    "约3500名会员的邮寄地址、出生日期、礼券兑换记录，以及种族、性别和婚姻状况等人口统计资料也外泄。",
+    "平台指出，由于没有储存会员的Singpass登入资料，因此相关资料并未外泄，黑客也没有取得任何Singpass账户的访问权限。",
+    "平台表示，已通知所有受影响的会员，并采取多项补救措施，包括重置会员账户密码、阻止未经授权的访问、停用欺诈账户，以及加强现有保安措施，降低类似事件再次发生的风险。",
+    "平台也在昨天（24日）发给会员的电邮中道歉，并提醒会员提高警惕，提防冒充平台人员的可疑来电、电邮或简讯，不要点击可疑链接，也不要向身份未经核实的人士提供个人资料。",
+    "如果会员在其他网站或应用程序使用相同或相似的密码，也应尽快更改密码，并为不同账户设置独立的密码。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "jk-zone",
+   "time": "Fri, 25 Dec 2026 11:43:43 +0800",
+   "sort_time": "2026-12-25T11:43:43+08:00",
+   "title": "15年没吃炸鸡！赵寅成不为减肥，真实原因笑翻众人",
+   "url": "https://www.8world.com/jk-zone/zo-in-sung-3380876",
+   "id": "https://www.8world.com/jk-zone/zo-in-sung-3380876",
+   "paragraphs": [
+    "（综合讯）韩国男神赵寅成凭藉逆天颜值与挺拔身材称霸演艺圈多年，私下的自律程度更是惊呆众人！他的同门好友车太铉和林周焕日前登上综艺节目《好吃的家伙们》，大爆赵寅成的私下趣事，没想到这位顶级男神竟创下长达“15 年没吃过炸鸡”的超狂纪录，离谱又好笑的内幕引爆全场惊叹。",
+    "节目中一聊到赵寅成，主持人金海俊立刻分享过去担任周岁宴司仪时亲眼目睹的震撼画面！他笑称：“当天赵寅成跟熟人打招呼、从椅子上站起来时，周围那些跟男友一起来的女生，虽然头没转过去，但眼珠子全部都在偷瞄他！我作为司仪在远处看得一清二楚。”生动形容逗笑所有人，他更忍不住竖起大拇指大赞：“本尊的颜值真的太惊人了！”",
+    "身为赵寅成多年好友兼公司共同代表的车太铉，更直接封他为“自我管理的终极王者”。他透露赵寅成平时其实很喜欢小酌两杯，但只要一感觉自己差不多快醉了，就会立刻喊卡、绝对不再多喝一口，自制力强到令人佩服。",
+    "一旁的林周焕也加码爆料，回忆起两人之前去日本旅游时，在居酒屋点了生啤酒和炸鸡，没想到赵寅成竟然一脸认真地说：“这是我相隔 15 年第一次吃炸鸡！”林周焕当场傻眼问他是不是不喜欢炸鸡？结果赵寅成给出的答案超意外——他并不是为了减肥刻意忌口，单纯只是因为自己一个人住在家里，没什么机会特别点炸鸡来吃。",
+    "这番话让主持人们完全不敢置信，文世润直呼：“是不是喝醉在说胡话啊？怎么可能 15 年不吃炸鸡！”金峻铉更是激动吐槽：“炸鸡一个人吃才是最爽的机会啊，完全没有人会跟你抢！”",
+    "除了爆笑逸事外，金海俊还当场神还原当年赵寅成在周岁宴上的帅气喝酒姿势，车太铉见状立刻拿起手机拍下来直接传给本尊告状。没想到赵寅成火速回覆：“哈哈哈哈，被我抓到就死定了！”金海俊则立刻浮夸接话：“就算死掉也没关系，好希望能见到他本人喔！”一来一往的隔空互动笑果满分。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "新加坡",
@@ -469,20 +509,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Fri, 25 Dec 2026 07:58:00 +0800",
-   "sort_time": "2026-12-25T07:58:00+08:00",
-   "title": "特朗普：未来数周将决定是否有必要对古巴动武",
-   "url": "https://www.8world.com/world/trump-says-weighing-whether-cuba-military-action-necessary-3380776",
-   "id": "https://www.8world.com/world/trump-says-weighing-whether-cuba-military-action-necessary-3380776",
-   "paragraphs": [
-    "美国总统特朗普表示，将在未来几个星期内决定是否有必要对古巴展开军事行动，并强调不会允许古巴拥有任何可能威胁美国的攻击性武器。 特朗普昨天（24日）接受美国《全国广播公司》电话访问时说，目前还不清楚古巴是否正在制造武器，但美方将在接下来几个星期内查明情况。 针对美国的军事行动是否可能导致古巴政权更迭，特朗普表示，目前没有人知道结果。 他随后在佛罗里达州海湖庄园告诉记者，美国国务卿卢比奥一直同古巴政府沟通，并重申，古巴不能拥有任何可能对美国构成威胁的武器。 另一方面，古巴总统迪亚斯-卡内尔警告，任何针对古巴的军事攻击，都将带来严重后果。 古巴总统府昨天也发布照片，显示身穿军装的总统，在首都哈瓦那听取安全简报。 他表示，古巴军队已达到高度战备状态，但仍须进一步加强准备。 美国持续加大对古巴的施压力度，包括切断委内瑞拉向古巴供应燃油，并对古巴实施制裁，导致当地经济和民生进一步受到冲击。 随着局势升温，美军这个星期也宣布在古巴东南部关塔那摩湾海军基地附近展开演习。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "07:52",
@@ -520,27 +546,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Fri, 25 Dec 2026 07:15:48 +0800",
-   "sort_time": "2026-12-25T07:15:48+08:00",
-   "title": "尚达曼圣诞寄语引长崎钟声故事 吁世人珍视和平",
-   "url": "https://www.8world.com/singapore/tharman-merry-christmas-3380761",
-   "id": "https://www.8world.com/singapore/tharman-merry-christmas-3380761",
-   "paragraphs": [
-    "尚达曼也附上与“长崎之钟”（The Bells of Nagasaki）有关的照片。（图：St. Kateri Institute）",
-    "President Tharman Shanmugaratnam wished Christians a blessed Christmas and all Singaporeans peace and togetherness.",
-    "He highlighted the Bells of Nagasaki as a symbol of hope and a call for peace. In August 2025, the two bells of Urakami Cathedral rang together for the first time in 80 years, marking the atomic bombing of Nagasaki.",
-    "The cathedral was destroyed in the bombing, but one bell survived intact. The second was recreated in the Netherlands at the initiative of a group of Catholics in the US and donated to the cathedral.",
-    "今天是圣诞节，尚达曼总统祝所有基督徒圣诞快乐，也祝愿全体新加坡人度过一个和平、团聚的佳节。",
-    "尚达曼在Facebook发文表示，圣诞节是欢乐的时刻，也是反思人性，以及我们应当秉持的价值观的契机，以重建一个让不同族群都能有尊严地生活的世界。",
-    "尚达曼也附上与“长崎之钟”（The Bells of Nagasaki）有关的照片，并指出，钟声是和平希望的简单而有力的象征，也是对和平的呼吁。去年8月，日本长崎浦上天主堂的两口钟时隔80年再次同时鸣响。",
-    "“钟声纪念美国向长崎投下原子弹的周年纪念日。这次原子弹轰炸促使日本投降，也为太平洋战争及第二次世界大战画下句点。正如长崎总主教所说，人们希望每当钟声响起，大家都能学习如何建立和平。”",
-    "浦上天主堂在原子弹轰炸中被摧毁，但其中一口钟在废墟中被发现时完好无损，后来被安放在重建后的天主堂其中一座钟楼内。80年后，在美国一个天主教徒团体的倡议下，另一口钟在荷兰重新铸造，并捐赠给浦上天主堂。",
-    "Download our app and get the latest news updates on-the-go"
    ]
   },
   {
