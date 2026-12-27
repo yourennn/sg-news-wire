@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:10:40+08:00",
+ "generated_at": "2026-12-27T09:20:44+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,15 +7,36 @@
   },
   "8world": {
    "ok": true,
-   "count": 20
+   "count": 19
   }
  },
  "articles": [
   {
    "source": "8world",
+   "section": "国际",
+   "time": "Sun, 27 Dec 2026 09:19:06 +0800",
+   "sort_time": "2026-12-27T09:19:06+08:00",
+   "title": "印度籍巴士司机家属致歉 妹妹称事发当天未察觉异样",
+   "url": "https://www.8world.com/world/indian-bus-driver-family-apologises-sister-says-she-noticed-nothing-3382011",
+   "id": "https://www.8world.com/world/indian-bus-driver-family-apologises-sister-says-she-noticed-nothing-3382011",
+   "paragraphs": [
+    "印度籍巴士司机在我国快速公路连撞多辆车后遭警方击毙 。家属为他的行为向公众诚恳道歉，并请求原谅。死者妹妹说，事发当天与哥哥通话时未察觉异样，否则定会通知公司，不让他开车。",
+    "根据早前报道，40岁的死者纳兰基利（Nalangilli Nagarajan）在一家私人交通运输公司担任司机，本周三（23日）晚上驾驶公司的巴士，在快速公路连撞多车，造成45辆车受损、21人受伤送院。 司机最终遭我国警方击毙。",
+    "《淡米尔之声》（Tamil Murasu）报道，死者35岁的妹妹阿妮塔（Anita Nagarajan）透露，据家人所知，哥哥并没有面对精神压力或相关问题，事发当天与他交谈时也未察觉任何异样。",
+    "阿妮塔哭诉，哥哥每天早晚都会打电话关心家人的近况。",
+    "她说：“事发当天他说话也和平时一样。如果察觉他有什么异样，我们一定会直接联系公司，要求公司不要让他驾驶车辆。”",
+    "阿妮塔表示，即使哥哥受伤或受到其他惩罚，家人至少还能见到活着的他，如今却难以接受他离世的事实。",
+    "纳兰基利拥有商科学士学位和工商管理硕士学位，自2010年起就在我国工作。他和妻子育有一名七岁的特需儿子，以及一名五岁的女儿。",
+    "纳兰基利和妻子育有一名七岁的特需儿子。（图：淡米尔之声）",
+    "家人透露，儿子的医疗、特殊学校教育及语言训练费用，一直由纳兰基利承担。如今他突然离世，家人十分担忧今后由谁来承担这些开销。",
+    "阿妮塔也说，年迈的父母和两名年幼子女都依靠哥哥的收入维持生计。"
+   ]
+  },
+  {
+   "source": "8world",
    "section": "东南亚",
-   "time": "Sun, 27 Dec 2026 08:59:18 +0800",
-   "sort_time": "2026-12-27T08:59:18+08:00",
+   "time": "Sun, 27 Dec 2026 08:59:00 +0800",
+   "sort_time": "2026-12-27T08:59:00+08:00",
    "title": "缅甸总统敏昂莱访华三天 出席区域峰会并会晤中国政府官员",
    "url": "https://www.8world.com/southeast-asia/myanmar-military-backed-leader-to-visit-china-ahead-of-peace-conference-3382001",
    "id": "https://www.8world.com/southeast-asia/myanmar-military-backed-leader-to-visit-china-ahead-of-peace-conference-3382001",
@@ -585,25 +606,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Sat, 26 Dec 2026 22:34:05 +0800",
-   "sort_time": "2026-12-26T22:34:05+08:00",
-   "title": "参加幼儿园玩雪活动失踪 日本三岁童倒卧水沟送院不治",
-   "url": "https://www.8world.com/world/3-year-old-boy-in-japan-found-dead-in-ditch-during-kindergarten-trip-3381871",
-   "id": "https://www.8world.com/world/3-year-old-boy-in-japan-found-dead-in-ditch-during-kindergarten-trip-3381871",
-   "paragraphs": [
-    "日本一名三岁男童参加幼儿园组织的玩雪活动时失踪，随后被发现倒卧在一条水沟内，送院后宣告不治。",
-    "日本共同社报道，这起事件今天（26日）发生新潟县滑雪胜地汤泽町。",
-    "来自横滨市的男童参加了为期两天的玩雪活动，随行的还包括约130名幼儿园孩童，以及40名人员。",
-    "当天早上，孩童们在住宿地点附近的空地玩雪。幼儿园职员于早上11点左右清点人数时，发现男童不见踪影，在搜寻约一个小时无果后报警。",
-    "据报道，消防人员于下午2点20分左右，在附近住宅区的一条排水沟内发现男童。他当时身穿滑雪服，仰面倒卧在水沟内，随后被送往医院，但最终宣告不治。",
-    "警方表示，发现男童的排水沟就在孩童们玩雪的空地附近，沟内有水流过。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "22:03",
@@ -641,27 +643,6 @@
     "不过，制造先进晶片难度极高，新法案除了将限制英伟达的Blackwell等先进晶片出口，还将收紧对华出售晶片制造设备，并要求贸易伙伴与美国的政策步伐一致，这可能让中国研制先进晶片的进程难上加难。",
     "华盛顿智库科技与治国方略中心（Center for Technology and Statecraft ）估计，在中国安装的晶片中约有38%是走私而来，而中国企业使用的AI算力中，约三分之一来自海外远程访问。",
     "曾在美国国家安全局担任高级AI官员，现任华府智库外交关系协会AI高级学者阮荣（Vinh Nguyen）认同，随着晶片管制和执法的加强，美国在AI领域约六个月的领先优势可能进一步扩大。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Sat, 26 Dec 2026 21:57:12 +0800",
-   "sort_time": "2026-12-26T21:57:12+08:00",
-   "title": "曾借抵制潮开设58家分店 马国本土炸鸡连锁宣布停业",
-   "url": "https://www.8world.com/southeast-asia/ahmads-fried-chicken-closure-3381851",
-   "id": "https://www.8world.com/southeast-asia/ahmads-fried-chicken-closure-3381851",
-   "paragraphs": [
-    "马来西亚本土炸鸡连锁品牌Ahmad’s Fried Chicken。（图：Facebook/Ahmad’s Fried Chicken）",
-    "曾在马来西亚抵制西方快餐浪潮中迅速崛起的本土炸鸡连锁品牌Ahmad’s Fried Chicken宣布结束营业，仅剩的四家分店将营业至明年1月25日。",
-    "《星洲日报》报道，据悉，剩余四家分店分别位于雪兰莪州赛城、吉隆坡斯迪亚旺沙、布城及吉兰丹州敦绒。",
-    "Ahmad’s炸鸡创办人今天（26日）通过Facebook发表声明，宣布即日起停止全国所有门店的运营。",
-    "管理层坦言，尽管曾尝试多种方法重振业务，但经营受挫归根结底是因管理不善，最终不得不作出停业的决定。",
-    "“做出这个决定并不容易，我们怀揣着宏大的梦想创立了Ahmad’s炸鸡，希望它能成为本地人的骄傲。”",
-    "管理层也向员工、供应商、商业合作伙伴及顾客表达谢意，并就经营过程中出现的失误及不足致歉。他们也坦言，停业不仅影响公司，还波及员工及其家庭的生计。",
-    "Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇当时发现，民众对本土炸鸡的兴趣日益浓厚，于是从烘焙业转行，并以丈夫童年小名“Ahmad”为品牌命名。",
-    "随着马国掀起抵制西方快餐品牌的浪潮，主打由当地回教徒全资拥有的Ahmad’s炸鸡迅速崛起，并于2024年12月开设首家实体餐厅。短短七个月内，该品牌便扩展至30家分店，鼎盛时期更拥有58家分店。",
-    "不过，在快速扩张期间，该品牌也频频遭网民诟病品控失衡。随着抵制热潮消退，加上客源流失，品牌虽曾尝试重组业务，最终仍难逃全面停业的命运。"
    ]
   },
   {
