@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:01:24+08:00",
+ "generated_at": "2026-12-27T09:10:40+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,30 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 20
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "东南亚",
+   "time": "Sun, 27 Dec 2026 08:59:18 +0800",
+   "sort_time": "2026-12-27T08:59:18+08:00",
+   "title": "缅甸总统敏昂莱访华三天 出席区域峰会并会晤中国政府官员",
+   "url": "https://www.8world.com/southeast-asia/myanmar-military-backed-leader-to-visit-china-ahead-of-peace-conference-3382001",
+   "id": "https://www.8world.com/southeast-asia/myanmar-military-backed-leader-to-visit-china-ahead-of-peace-conference-3382001",
+   "paragraphs": [
+    "缅甸总统敏昂莱今天（27日）起对中国展开为期三天的访问，出席区域峰会，并同中国政府官员举行会谈。",
+    "《路透社》报道，缅甸总统发言人通过通讯平台Telegram表示，敏昂莱将在中国南部城市桂林出席峰会，并同中国政府官员举行会谈。他也将会见香港特区行政长官李家超和商界代表。",
+    "这是敏昂莱今年出任总统以来第二次访华。他今年6月曾对中国进行为期五天的国事访问，并同中国国家主席习近平会晤。",
+    "缅甸军方早前宣布， 从本月24日起，暂停对多个反政府武装组织的一切进攻行动，为期两天。",
+    "缅甸政府也计划明年2月5日到9日，在首都内比都召开和平会议。",
+    "《路透社》报道，由军方主导的国家团结与和平谈判委员会已拟定新的框架，让缅甸多个武装组织通过不同途径参与和平进程。",
+    "缅甸军方2021年发动政变，推翻昂山素季领导的民选政府后，缅甸就一直深陷内战。冲突至今已造成超过10万人死亡，380万人流离失所。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
