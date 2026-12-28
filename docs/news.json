@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:40:42+08:00",
+ "generated_at": "2026-12-29T06:50:42+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,62 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 20
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 29 Dec 2026 06:43:18 +0800",
+   "sort_time": "2026-12-29T06:43:18+08:00",
+   "title": "普京承认俄军巡航导因技术故障弹闯入芬兰领空",
+   "url": "https://www.8world.com/world/putin-admits-russian-cruise-missile-entered-finnish-airspace-3383371",
+   "id": "https://www.8world.com/world/putin-admits-russian-cruise-missile-entered-finnish-airspace-3383371",
+   "paragraphs": [
+    "俄罗斯总统普京。（图：路透社/Gavriil Grigorov）",
+    "俄罗斯总统普京承认俄军一枚巡航导弹上星期闯入芬兰领空，并将事件归咎于技术故障。",
+    "芬兰空军上星期三（24日）)出动战机，击落闯入领空的不明飞行物。 芬兰当局过后证实 ，被击落的飞行物是一枚载有炸药的俄罗斯巡航导弹。",
+    "普京昨天（28日）就此事同芬兰总统斯图布（Alexander Stubb）通电话，历时约45分钟。",
+    "普京告诉记者，他已向斯图布解释这起事件纯属意外，并非蓄意。导弹因技术故障，偏离既定飞行路线。俄军曾下令在导弹仍处于俄罗斯领空时将它击落，但最终未能成功。",
+    "普京表示，俄方正展开全面调查，并将竭尽所能，防止类似事件再次发生。",
+    "斯图布则表示，普京已向芬兰道歉。他也告诉普京，芬兰将很快决定将采取哪些进一步的措施，包括本国的应对行动，以及同欧洲联盟和北大西洋公约组织盟友共同采取的措施。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "财经",
+   "time": "Tue, 29 Dec 2026 06:39:30 +0800",
+   "sort_time": "2026-12-29T06:39:30+08:00",
+   "title": "美国对古巴动武加剧地缘政治不确定性 华尔街股市走低",
+   "url": "https://www.8world.com/finance/us-stock-3383366",
+   "id": "https://www.8world.com/finance/us-stock-3383366",
+   "paragraphs": [
+    "道琼斯工商指数下跌57点，报5万零482点；标准与普尔500指数退低12点，报7419点；反映科技股走势的纳斯达克指数下滑97点，报2万5091点。",
+    "交易员说，美国对古巴发动军事打击，加剧了地缘政治的不确定性。此外，美国总统特朗普表示不会签署国会通过的晶片出口管制法案，但也不会否决法案，而是让法案自动生效，拖累科技股下跌。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Tue, 29 Dec 2026 06:35:00 +0800",
+   "sort_time": "2026-12-29T06:35:00+08:00",
+   "title": "网络攻击规模扩大  金管局：我国支付系统仍具韧性",
+   "url": "https://www.8world.com/singapore/mas-says-sg-payment-system-resilient-amid-increased-cyberattacks-3383301",
+   "id": "https://www.8world.com/singapore/mas-says-sg-payment-system-resilient-amid-increased-cyberattacks-3383301",
+   "paragraphs": [
+    "本地近日频频传出网络安全事件。金融管理局表示，尽管网络攻击威胁加剧，我国支付系统依然具有韧性，运作正常。",
+    "金融管理局星期一（28日）在答复亚洲新闻台CNA时指出，我国金融机构已经加强网络安全防护措施，一旦侦测到任何异常活动，可能暂时停止特定网上服务，以策安全。",
+    "金管局发言人表示，受影响的用户可使用其他付款方式，例如PayNow、扫描QR码付款、NETS借记卡、信用卡、电子钱包或现金。",
+    "《8视界新闻网》早前报道 ，马来亚银行新加坡星期天（27日）透露，约1160名客户受到网安事故影响。 我国近期 接连发生网络攻击和数据外泄事件 ，警方和网络安全局星期天表示，根据调查，一些干案者利用人工智能驱动的工具，包括代理式攻击框架（Agentic Offensive Frameworks，简称AOF）来发动网络攻击。 金管局和新加坡银行公会（ABS） 早在今年7月就已宣布成立工作小组 ，提升金融业整体应对人工智能带来的网络安全威胁的能力。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -655,25 +707,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Mon, 28 Dec 2026 19:59:00 +0800",
-   "sort_time": "2026-12-28T19:59:00+08:00",
-   "title": "开巴士连撞多车 男司机遗体预计明早运抵印度家乡",
-   "url": "https://www.8world.com/singapore/cte-bus-driver-body-repatriation-india-3383171",
-   "id": "https://www.8world.com/singapore/cte-bus-driver-body-repatriation-india-3383171",
-   "paragraphs": [
-    "在中央快速公路驾驶巴士连撞多辆车的40岁印度籍司机纳兰基利（Nalangilli Nagarajan），遗体预计明天（29日）早上运抵印度南部的家乡，并按照家属的意愿在当地火化。",
-    "据了解，纳兰基利的遗体将空运至印度泰米尔纳德邦的蒂鲁吉拉帕利（Tiruchirappalli）机场，随后运往纳兰基利的家乡东蓬纳普尔村（Ponnapur East），预计当地时间清晨6点左右抵达。",
-    "一名负责处理死者身后事的殡葬公司员工今天（28日）受访时说，正以最快、最有效率的方式处理遗体运返事宜。",
-    "“所有手续都已办妥，他即将被送返。目前一切都已安排妥当，他正被送往机场，准备启程回国。”",
-    "《8视界新闻网》 早前报道 ，纳兰基利的一名亲属昨天（27日）到卫生科学局停尸间认领遗体。死者的亲友当天下午也陆续到芽笼峇鲁的殡仪馆，向他作最后道别。",
-    "纳兰基利上星期三（23日）晚上驾驶私人巴士 在中央快速公路连撞多辆车 ，随后被警方开枪击中，送院后不治。根据警方初步调查，事件造成45辆车受损、21人受伤送院",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "19:57",
@@ -692,24 +725,6 @@
     "发言人说，第三方服务供应商已着手处理这起网安事件，并将清除系统内与宽带服务用户有关的资料。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "jk-zone",
-   "time": "Mon, 28 Dec 2026 19:53:32 +0800",
-   "sort_time": "2026-12-28T19:53:32+08:00",
-   "title": "Super Junior始源晒照疑似放闪！用中文亲揭“女友”身份笑翻网民",
-   "url": "https://www.8world.com/jk-zone/choi-siwon-responds-to-fan-in-chinese-3383191",
-   "id": "https://www.8world.com/jk-zone/choi-siwon-responds-to-fan-in-chinese-3383191",
-   "paragraphs": [
-    "（综合讯）始源终于脱单了？韩国男团Super Junior成员 崔始源 今天（28日）在个人社媒账号分享冬日生活照，原本只是想记录悠闲的散步时光，没想到一张与短发女子并肩而行的照片，竟意外掀起恋爱联想！面对粉丝好奇追问，始源火速现身留言区，还亲自用中文揭晓神秘女子的身份，笑翻一众网民。",
-    "从始源晒出的照片可见，他趁着天气晴朗，到传统韩屋建筑一带散步，享受冬日暖阳，相当惬意。不过，其中一张照片却格外引人注目，只见他与一名短发女子穿着色系相近的驼色上衣，宛如情侣装，两人并肩而行，加上女方仅露出背影，更添几分神秘感，让粉丝忍不住猜测偶像是不是悄悄谈恋爱了。",
-    "有台湾粉丝按捺不住好奇心，在Threads留言问道：“难道oppa终于有女朋友了？好像第一次看到这样的照片，好少只拍背面。”",
-    "没想到，始源竟亲自现身解答，还直接用中文回复“这位是我的妈妈”，短短一句话，瞬间破解恋爱传闻，这则留言也吸引超过2万名网民围观。",
-    "始源亲用中文辟谣的逗趣反应，也让网民笑翻，纷纷留言：“始源中文能力已经可以直接在Threads上辟谣”、“你的留言急到Siwon，他回复你了”、“妈妈的背影跟少女一样”、“快跟妈妈说，妈妈背影很年轻”。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
