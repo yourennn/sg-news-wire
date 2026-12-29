@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:20:44+08:00",
+ "generated_at": "2026-12-29T20:30:55+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,44 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Tue, 29 Dec 2026 20:25:34 +0800",
+   "sort_time": "2026-12-29T20:25:34+08:00",
+   "title": "新加坡博彩公司发生网安事故 近50万人个人资料恐外泄",
+   "url": "https://www.8world.com/singapore/singapore-pool-data-breach-3383986",
+   "id": "https://www.8world.com/singapore/singapore-pool-data-breach-3383986",
+   "paragraphs": [
+    "新加坡博彩公司。（图： Mediacorp/Kevin Kwang）",
+    "新加坡博彩公司（Singapore Pools）发生网络安全事故，导致49万4000人的个人资料遭未经授权访问。不过，博彩账户、投注资料及交易均未受到影响。",
+    "新加坡博彩公司今天（29日）发布文告表示，公司上个星期六（26日）发现，用于核实客户身份的系统（Customer Onboarding Module）发生网络安全事故。",
+    "事故涉及曾在公司分行或通过线上视频核实身份的客户。通过Singpass核实身份的客户则不受影响。",
+    "遭未经授权访问的资料包括用户姓名、身份证号码、住址、出生日期和国籍，以及约500份客户在申请账户时提交的证明文件。",
+    "公司表示，目前没有证据显示客户的博彩账户、密码或账户余额遭外泄，也没有发现与这起事故有关的未经授权投注或金融交易。",
+    "作为预防措施，公司也已暂时关闭受影响的系统。",
+    "在此期间，新用户仍可通过Singpass注册账户，博彩业务也照常运作。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "jk-zone",
+   "time": "Tue, 29 Dec 2026 20:24:45 +0800",
+   "sort_time": "2026-12-29T20:24:45+08:00",
+   "title": "为阻止爱犬打架，李孝利手指神经断裂，至今指甲长不回来",
+   "url": "https://www.8world.com/jk-zone/lee-hyori-severed-a-finger-nerve-breaking-up-a-fight-between-her-dogs-3383991",
+   "id": "https://www.8world.com/jk-zone/lee-hyori-severed-a-finger-nerve-breaking-up-a-fight-between-her-dogs-3383991",
+   "paragraphs": [
+    "（综合讯）韩国女星李孝利曾为了阻止家中狗狗打架，不慎弄伤左手中指，导致神经断裂，甚至住院接受手术。伤势至今仍留下痕迹，手指指甲也无法再生长。",
+    "李孝利近日担任一档美妆竞赛节目的模特儿，参赛者特别为她设计一副专属美甲。不仅考虑到她的手部状况，还巧妙融入受伤部位的细节，让李孝利十分感动，看到作品后忍不住落泪。",
+    "李孝利曾在纪录片中回忆，当时为了阻止家中爱犬打架，意外导致手指受伤，伤势严重到手指一度晃动，让她以为手指是不是快被切断。虽然之后接受住院治疗及手术，但左手中指至今仍无法长出指甲。",
+    "这次参赛者细心为她量身打造美甲，也让这段受伤经历再次受到关注。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "8world",
    "section": "国际",
@@ -50,7 +88,7 @@
    "section": "新加坡",
    "time": "20:10",
    "sort_time": "2026-12-29T20:10:51+08:00",
-   "title": "ERP 2下周一开始收费 约3400辆车未安装智能行车器",
+   "title": "ERP 2明年1月4日起收费 约3400辆车仍未安装智能行车器",
    "url": "https://www.zaobao.com.sg/news/singapore/story20261229-10219840",
    "id": "https://www.zaobao.com.sg/news/singapore/story20261229-10219840",
    "paragraphs": [
@@ -681,27 +719,6 @@
   },
   {
    "source": "8world",
-   "section": "新加坡",
-   "time": "Tue, 29 Dec 2026 18:00:00 +0800",
-   "sort_time": "2026-12-29T18:00:00+08:00",
-   "title": "动工前先“走进”建筑物  本地公司研发虚拟实境技术助业者省时省钱",
-   "url": "https://www.8world.com/singapore/be-industry-digital-transformation-with-new-technologies-3381396",
-   "id": "https://www.8world.com/singapore/be-industry-digital-transformation-with-new-technologies-3381396",
-   "paragraphs": [
-    "IDA Technology首席技术长张竟文(右)展示团队研发的BiMatrix软件。",
-    "科技逐渐改变本地建筑业的作业模式。有本地公司研发虚拟实境软件，让业者在动工前就能发现设计问题，减少超过三成的修改工程，节省成本和时间。",
-    "新科技持续改变本地建筑业的作业模式，有本地科技公司研发结合虚拟实境和人工智能的建筑设计软件，协助业者在动工前就能发现设计问题，节省建筑成本和时间。",
-    "科技公司说这套方案可让业者减少超过三成的修改工程，也可以用来培训员工和查看建筑物。",
-    "本地科技公司IDA Technology正为即将推出的虚拟技术方案BIMatrix 2.0进行最后调整。这项技术结合建筑模型数据、虚拟实境技术和人工智能，让建筑师、发展商和承包商在工程展开前，就能身临其境地查看建筑物的设计。",
-    "记者亲身体验这项技术，发现以一比一比例呈现的虚拟建筑，让人仿佛置身真实建筑物内，墙壁的颜色和材质等细节，也可根据设计师的选择进行调整。",
-    "IDA Technology首席技术长张竟文指出，这项技术除了协助设计师和建筑业者提前发现设计问题，也能让客户和买家了解建筑师的设计，改善双方的沟通。如果客户有不满意的地方，也能在动工前提出修改要求，避免后期不必要的修改工程。",
-    "张竟文说：“这些工程比较复杂，不容易在二维画面看得出所有细节，模拟实境技术让我们可以进去这个立体建筑，可以看到出了什么问题。”",
-    "张竟文透露，公司早在2017年就推出BIMatrix 1.0版本，除了让公司内部的建筑师使用，本地已有20多个建筑项目采用这个软件协助设计和建造。",
-    "不过，采用新科技的成本较高，并非所有业者都能负担，因此公司计划在明年初推出免费版本，让更多业者受惠，进而推动建筑环境领域的数码转型。"
-   ]
-  },
-  {
-   "source": "8world",
    "section": "中港台",
    "time": "Tue, 29 Dec 2026 17:38:00 +0800",
    "sort_time": "2026-12-29T17:38:00+08:00",
@@ -719,24 +736,6 @@
     "自中国在 2024 年底对韩国旅客实施免签入境后，韩国旅客人数在 2025 年增加了一倍多。",
     "其中，年轻韩国旅客是这股热潮的推动力之一，他们把上海视为周末出游的目的地。",
     "在线旅游平台 Klook 的数据也显示，今年上半年，上海旅游产品的预订量同比增加 59% ，旅游和体验项目的预订量则激增 331% 。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Tue, 29 Dec 2026 17:24:49 +0800",
-   "sort_time": "2026-12-29T17:24:49+08:00",
-   "title": "尼日利亚严重车祸 至少41死70伤",
-   "url": "https://www.8world.com/world/nigeria-truck-crash-kills-at-least-41-3383831",
-   "id": "https://www.8world.com/world/nigeria-truck-crash-kills-at-least-41-3383831",
-   "paragraphs": [
-    "尼日利亚中北部的尼日尔州发生严重致命车祸。（图：尼日利亚锚报）",
-    "尼日利亚中北部的尼日尔州发生严重致命车祸，造成至少41人死亡，70多人受伤。",
-    "《路透社》报道，联邦道路安全局负责人萨阿杜（Aishatu Sa'adu）表示，这起事故发在昨天（28日）。",
-    "初步调查显示，涉事的卡车当时载有超过100人，司机疑因超速行驶，导致车辆失控，酿成惨祸。",
-    "遇难者的遗体已经被送往苏莱贾综合医院（Suleja General Hospital），伤者则被送往当地四家医疗机构接受治疗。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
