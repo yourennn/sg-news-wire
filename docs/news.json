@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:30:53+08:00",
+ "generated_at": "2026-12-29T11:40:46+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,27 +11,6 @@
   }
  },
  "articles": [
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Tue, 29 Dec 2026 11:15:27 +0800",
-   "sort_time": "2026-12-29T11:15:27+08:00",
-   "title": "财富管理平台Endowus发生资料外泄事故",
-   "url": "https://www.8world.com/singapore/endowus-data-exposure-incident-3383496",
-   "id": "https://www.8world.com/singapore/endowus-data-exposure-incident-3383496",
-   "paragraphs": [
-    "线上财富管理平台Endowus广告。（图：Facebook/Endowus）",
-    "线上财富管理平台Endowus发生资料外泄事故，部分客户的个人资料包括电邮地址外泄。不过，平台表示，目前没有证据显示应用程序、网站、客户账户、投资或现金遭到未经授权的访问。",
-    "据亚洲新闻台CNA报道，Endowus在发给受影响客户的电邮中表示，事故涉及第三方服务供应商Nightfall所发生的网络安全事件。这个供应商负责协助公司侦测和保护内部系统的敏感资料。",
-    "“我们的调查发现，有未经授权的一方在12月24日利用Nightfall的访问权限，从Endowus的内部文件储存系统下载文件。”",
-    "平台表示，这起网安事故也波及了Nightfall在区域内的多家客户。",
-    "平台说，目前没有证据显示其应用程序、网站、客户账户、投资或资金因这起事故遭到未经授权的访问。",
-    "平台也没有在已审查的文件中发现客户的密码或一次性密码（OTP）。",
-    "Nightfall已在12月24日停用遭盗用的访问密钥。作为预防措施，Endowus也已撤销Nightfall访问公司系统的所有其他权限。",
-    "调查仍在进行中。公司提醒客户保持警惕，提防骗子利用外泄的资料冒充Endowus、银行或有关当局行骗。",
-    "Download our app and get the latest news updates on-the-go"
-   ]
-  },
   {
    "source": "8world",
    "section": "food",
@@ -48,6 +27,27 @@
     "1.  糯米洗净，用清水浸泡约3小时，沥干水分。 2.  加入清水和麻油，放入电饭锅煮熟。煮好后轻轻翻松，让糯米饭稍微散热备用。 3.  锅中加入食用油，先放入红葱片和蒜末，以小火炒至香气释放。加入虾米、香菇丁和腊肠丁，继续翻炒，让虾米的鲜香、香菇的菌香和腊肠的油脂香充分融合。最后加入鸡肉丁，炒至表面变色、基本熟透。 4.  加入白糖、胡椒粉、五香粉、生抽、盐和甜酱油，充分翻炒，让所有调味料均匀包裹食材。加入芹菜碎，快速拌匀即可。 5.  将炒好的馅料倒入糯米饭中，用饭勺轻轻翻拌，让糯米均匀吸收香菇、虾米、腊肠和鸡肉的香味。拌匀后放凉备用。 6.  腐竹皮剪成适合的大小，放在干净的工作台上。如果使用干腐竹皮，可稍微喷湿或用湿布轻轻覆盖，使它变得柔软，方便包裹。 7.  取适量糯米馅放在腐竹皮上，整理成长条形，将两侧向内折，再慢慢卷起，收口处压紧。 8.  锅中倒入适量食用油，加热至170°C。将糯米卷均匀裹上一层薄薄粉浆，轻轻放入油锅。保持中小火，炸至外皮呈现金黄色、表面酥脆即可捞起。放在沥油架上沥干多余油分，即成。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Tue, 29 Dec 2026 11:15:00 +0800",
+   "sort_time": "2026-12-29T11:15:00+08:00",
+   "title": "财富管理平台Endowus发生资料外泄事故",
+   "url": "https://www.8world.com/singapore/endowus-data-exposure-incident-3383496",
+   "id": "https://www.8world.com/singapore/endowus-data-exposure-incident-3383496",
+   "paragraphs": [
+    "线上财富管理平台Endowus广告。（图：Facebook/Endowus）",
+    "线上财富管理平台Endowus发生资料外泄事故，部分客户的个人资料包括电邮地址外泄。不过，平台表示，目前没有证据显示应用程序、网站、客户账户、投资或现金遭到未经授权的访问。",
+    "据亚洲新闻台CNA报道，Endowus在发给受影响客户的电邮中表示，事故涉及第三方服务供应商Nightfall所发生的网络安全事件。这个供应商负责协助公司侦测和保护内部系统的敏感资料。",
+    "“我们的调查发现，有未经授权的一方在12月24日利用Nightfall的访问权限，从Endowus的内部文件储存系统下载文件。”",
+    "平台表示，这起网安事故也波及了Nightfall在区域内的多家客户。",
+    "平台说，目前没有证据显示其应用程序、网站、客户账户、投资或资金因这起事故遭到未经授权的访问。",
+    "平台也没有在已审查的文件中发现客户的密码或一次性密码（OTP）。",
+    "Nightfall已在12月24日停用遭盗用的访问密钥。作为预防措施，Endowus也已撤销Nightfall访问公司系统的所有其他权限。",
+    "调查仍在进行中。公司提醒客户保持警惕，提防骗子利用外泄的资料冒充Endowus、银行或有关当局行骗。",
+    "Download our app and get the latest news updates on-the-go"
    ]
   },
   {
