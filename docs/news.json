@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:10:45+08:00",
+ "generated_at": "2026-12-29T19:20:45+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,26 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Tue, 29 Dec 2026 19:11:36 +0800",
+   "sort_time": "2026-12-29T19:11:36+08:00",
+   "title": "韩法务部多个网站遭网攻 逾39万外国人个资外泄",
+   "url": "https://www.8world.com/world/foreigners-personal-info-leaked-cyberattack-south-korea-justice-ministry-3383951",
+   "id": "https://www.8world.com/world/foreigners-personal-info-leaked-cyberattack-south-korea-justice-ministry-3383951",
+   "paragraphs": [
+    "韩国网上签证申请平台 （K-ETA）。（图：韩联社）",
+    "韩国法务部旗下多个网站近期遭到网络攻击，包括网上签证申请平台，导致约39万8000笔外国人的个人资料外泄。",
+    "《韩联社》报道，韩国电子旅行许可（K-ETA）网站在12月13日遭到网络攻击，韩国签证门户网站也在隔天遭到攻击，而外国人综合服务网站Hi Korea则分别在12月14日和19日遭到攻击。韩国法务部随后对这些网站的异常访问记录展开分析，并公布调查结果。",
+    "截至今天（29日），法务部确认约1万2000笔电子旅行许可申请记录、35万2000笔签证申请记录，以及3万4000笔和外国人居留相关的资料外泄。",
+    "外泄的个人资料包括电子旅行许可和签证申请者的姓名、出生日期、国籍、护照号码及联系方式。",
+    "法务部对个人资料外泄所引起的担忧和不便深表歉意，并表示将展开全面检讨，制定措施堵塞安全漏洞。",
+    "当局已通知可能受影响的人士，并已要求警方介入调查。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -754,26 +774,6 @@
     "邵医生指出，消化道穿孔可导致消化液等流入腹腔，并引发腹膜炎，严重时可导致脓毒症、感染性休克，甚至危及生命。",
     "他提醒，饮食不规律、空腹大量喝咖啡或浓茶及长期熬夜，都可能影响肠胃健康。",
     "胃溃疡患者若未接受规范治疗，病情可能加重，甚至出现穿孔。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Tue, 29 Dec 2026 16:43:00 +0800",
-   "sort_time": "2026-12-29T16:43:00+08:00",
-   "title": "IHH医疗集团部分网站遭未经授权访问 四家私立医院暂停部分网上服务",
-   "url": "https://www.8world.com/singapore/ihh-healthcare-reports-unauthorised-access-to-some-websites-3383761",
-   "id": "https://www.8world.com/singapore/ihh-healthcare-reports-unauthorised-access-to-some-websites-3383761",
-   "paragraphs": [
-    "IHH医疗集团新加坡办公室。（资料图：路透社/Yantoultra Ngui）",
-    "本地私立医疗集团IHH发现旗下部分网站遭未经授权访问。作为预防措施，集团暂时限制部分网站及互动功能的使用。但集团强调，医院和诊所的临床运作及服务一切如常。",
-    "IHH医疗集团答复《8视界新闻网》询问时说，集团是在进行网络安全审查时，发现IHH及旗下机构的部分网站遭未经授权访问。",
-    "涉及的资料包括通过网站联络和反馈表格提交的部分资料，以及已公开的企业和医生资料。集团已通知有关当局和可能受影响的人士。",
-    "集团旗下鹰阁医院、百汇东岸医院、伊丽莎白医院和伊丽莎白诺维娜医院的网站都挂上了暂时进行维护工作的通知。",
-    "有关措施从上个星期五（25日）起生效，直到另行通知。受影响的服务包括网上预约看诊、查询表格和反馈表格。",
-    "集团强调，限制网站使用属于预防措施，不应被视为有关网站或平台已遭入侵的迹象。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
