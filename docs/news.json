@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:41:01+08:00",
+ "generated_at": "2026-12-30T22:51:00+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,27 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Wed, 30 Dec 2026 22:50:27 +0800",
+   "sort_time": "2026-12-30T22:50:27+08:00",
+   "title": "警方两个电子服务平台遭未经授权访问 超过200人个人资料受影响",
+   "url": "https://www.8world.com/singapore/cybersecurity-incident-involving-two-police-eservice-3385831",
+   "id": "https://www.8world.com/singapore/cybersecurity-incident-involving-two-police-eservice-3385831",
+   "paragraphs": [
+    "警方两个电子服务平台因系统供应商配置不当，遭未经授权访问。初步调查显示，超过200人的个人资料被查阅，包括身份证号码、出生日期和驾驶执照相关资料等。安全漏洞目前已修复，警方正联系受影响人士。",
+    "警方今天（30日）发文告说，正调查这起涉及电子驾驶员资料及查询系统（Electronic Driver Data Information & Enquiry System，简称EDDIES），以及可疑交易报告办公室（Suspicious Transaction Reporting Office，简称STRO）网上通知与报告平台（Online Notices And Reporting platform，简称SONAR）的网络安全事件。",
+    "电子驾驶员资料及查询系统供公众申请驾驶执照、提出申诉，以及查询驾照、交通违例和驾驶扣分等资料。网上通知与报告平台则供企业和员工提交可疑交易报告、跨境现金流动报告等。",
+    "警方是在这个月26日发现两个电子服务平台收到异常大量的请求后，察觉这起事件，并立即采取行动核实和阻止这些请求。",
+    "初步调查显示，未经授权的人士通过这两个平台，查阅了超过200人的个人资料。",
+    "电子驾驶员资料及查询系统分别在今年10月5日，以及这个月3日、25日和26日遭未经授权访问。",
+    "被查阅的资料包括姓名、身份证号码或外国人身份号码、出生日期、驾驶执照状态、持有的驾照类别和有效期限，以及驾照吊扣、吊销和取消驾驶资格等记录。",
+    "至于可疑交易报告办公室的网上通知与报告平台，则是在本月25日和26日遭未经授权访问。被查阅的资料包括姓名、出生日期、身份证号码、电邮地址和公司地址。",
+    "警方表示，系统供应商对两个电子服务平台的配置不当，导致未经授权的人士得以访问部分资料。",
+    "有关安全漏洞已修复，警方其他电子服务不受影响，所有电子服务也继续正常运作。"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -694,24 +715,6 @@
     "警方随后展开追查，在卡诺瓦乘坐客货车准备离开比萨市时将他拦下。他没有对自己的行为作出任何解释。",
     "卡诺瓦被控涉嫌非法使用文化遗产。据当地媒体报道，他可被判处最高1万欧元的罚款。",
     "当局正在调查男子如何避开安全检查，以及他策划这次跳伞行动是否为了拍摄视频发布到社交媒体上。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "东南亚",
-   "time": "Wed, 30 Dec 2026 18:36:44 +0800",
-   "sort_time": "2026-12-30T18:36:44+08:00",
-   "title": "印尼称英伟达晶片用于当地数据中心 非转售他国",
-   "url": "https://www.8world.com/southeast-asia/indonesia-says-it-does-not-reexport-nvidia-chips-3385566",
-   "id": "https://www.8world.com/southeast-asia/indonesia-says-it-does-not-reexport-nvidia-chips-3385566",
-   "paragraphs": [
-    "印度尼西亚表示，当地数据中心使用美国晶片制造商英伟达的晶片，是为了满足国内营运需求，并没有把晶片转口到其他国家。",
-    "《路透社》报道，印尼经济事务统筹部长艾尔朗加（Airlangga Hartarto）发表声明说，美国政府对晶片可能被转运到其他国家表示关注，但印尼的立场是，英伟达的晶片用于数据中心，而非转售。",
-    "艾尔朗加表示，当局正拟定相关条例，包括规范数据中心高性能计算硬件的使用，以健全国家数码生态系统。",
-    "随着全球人工智能产业蓬勃发展，印尼希望吸引更多外资投入数据中心领域。当地数据中心目前的总容量为800兆瓦，另有总容量达1300兆瓦的项目正在筹备中。",
-    "美国特朗普政府这个月较早前将数十家公司列入贸易黑名单，其中包括新加坡云端服务公司超速国际Megaspeed的印尼子公司，以打击将先进晶片走私到中国的活动。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
    ]
