@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:51:00+08:00",
+ "generated_at": "2026-12-30T23:01:03+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -13,9 +13,28 @@
  "articles": [
   {
    "source": "8world",
+   "section": "国际",
+   "time": "Wed, 30 Dec 2026 22:53:48 +0800",
+   "sort_time": "2026-12-30T22:53:48+08:00",
+   "title": "全球金融业网安威胁加剧 中国银行恢复人工审核",
+   "url": "https://www.8world.com/world/global-cybersecurity-3385826",
+   "id": "https://www.8world.com/world/global-cybersecurity-3385826",
+   "paragraphs": [
+    "网络攻击事件频传，全球金融业面临更严峻的网络安全威胁。中国多家大型银行在接连发生资金盗窃事件后，恢复以人工审核部分交易。印度央行则要求银行进行网络安全压力测试。",
+    "路透社引述知情人士报道，中国多家企业上星期遭到网络攻击，黑客借助人工智能技术，在企业系统中植入恶意软件，通过第三方支付平台发出虚假付款指令，将企业资金转走，部分企业蒙受数百万元人民币的损失。",
+    "多家大型银行已恢复对企业付款的人工审核，并加强对第三方系统的审查。",
+    "中国四大国有银行和多家股份制银行则要求企业客户排查支付系统的安全漏洞。",
+    "中国公安部也证实多个机构的支付系统遭到入侵，呼吁企业加强网络安全防护。 而在印度，这个月就有五家银行通报遭到网络攻击，其中一家银行被盗取超过9亿卢比，相当于大约1250万新元。",
+    "印度央行已要求银行模拟20多种网络攻击和诈骗情境，包括账户认证资料、一次性密码系统以及关键支付系统遭到入侵，以检验银行的防御和应对能力。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2026"
+   ]
+  },
+  {
+   "source": "8world",
    "section": "新加坡",
-   "time": "Wed, 30 Dec 2026 22:50:27 +0800",
-   "sort_time": "2026-12-30T22:50:27+08:00",
+   "time": "Wed, 30 Dec 2026 22:50:00 +0800",
+   "sort_time": "2026-12-30T22:50:00+08:00",
    "title": "警方两个电子服务平台遭未经授权访问 超过200人个人资料受影响",
    "url": "https://www.8world.com/singapore/cybersecurity-incident-involving-two-police-eservice-3385831",
    "id": "https://www.8world.com/singapore/cybersecurity-incident-involving-two-police-eservice-3385831",
@@ -695,26 +714,6 @@
     "事件导致九龙塘站三个出入口一度关闭，目前已恢复开放，列车服务正常。",
     "警方随后锁定嫌犯身份，前往他位于深水埗的住处，以涉嫌炸弹恐吓将他逮捕。",
     "据报道，被捕男子是一名在香港就读大学的日本籍留学生，今年 10 月曾因使用电动脚踏车遭警方逮捕，疑因心生不满而犯案。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Wed, 30 Dec 2026 18:42:00 +0800",
-   "sort_time": "2026-12-30T18:42:00+08:00",
-   "title": "男子比萨斜塔高处跳伞 事后逃逸终被捕",
-   "url": "https://www.8world.com/world/man-faces-charges-after-parachuting-from-tower-of-pisa-3384721",
-   "id": "https://www.8world.com/world/man-faces-charges-after-parachuting-from-tower-of-pisa-3384721",
-   "paragraphs": [
-    "意大利一名32岁男子假扮成一般游客，登上当地著名地标比萨斜塔，从接近塔顶约50米的高处跳伞，在数百名游客的目光下安然着陆，随后逃离现场。警方事后将他逮捕，并以涉嫌非法使用文化遗产的罪名提控他。",
-    "综合意大利《民族报》、安莎通讯社以及阿德克罗诺斯通讯社报道，事件发生在当地时间星期二（12月29日）上午10点左右。涉事男子是来自米兰的低空跳伞及攀岩运动员卡诺瓦（Sergio Bob Canova）。",
-    "卡诺瓦翻越比萨斜塔第七层的防护网后纵身跃下，几秒钟后在半空中打开小型降落伞，整个降落过程历时约十秒。他双脚平稳着地，降落在奇迹广场的草坪上，随后迅速收起降落伞，拔腿逃离现场。广场当时聚集了数百名游客，不少人目睹并拍下了整个过程。",
-    "据了解，卡诺瓦之前一天已购买参观门票，事发当天以一般游客的身份进入比萨斜塔，相信是把跳伞装备藏在衣服内，避开安全检查和塔内保安人员目光。",
-    "警方随后展开追查，在卡诺瓦乘坐客货车准备离开比萨市时将他拦下。他没有对自己的行为作出任何解释。",
-    "卡诺瓦被控涉嫌非法使用文化遗产。据当地媒体报道，他可被判处最高1万欧元的罚款。",
-    "当局正在调查男子如何避开安全检查，以及他策划这次跳伞行动是否为了拍摄视频发布到社交媒体上。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
    ]
