@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:50:42+08:00",
+ "generated_at": "2026-12-31T09:01:00+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,27 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Thu, 31 Dec 2026 08:52:00 +0800",
+   "sort_time": "2026-12-31T08:52:00+08:00",
+   "title": "马斯克称与Anthropic争端已解决 特斯拉签署长期合作协议",
+   "url": "https://www.8world.com/world/musk-tesla-anthropic-long-term-ai-agreement-3385991",
+   "id": "https://www.8world.com/world/musk-tesla-anthropic-long-term-ai-agreement-3385991",
+   "paragraphs": [
+    "SpaceX和Anthropic。（图：路透社）",
+    "美国富商马斯克表示，旗下公司特斯拉（Tesla）上星期已签署一项长期协议，长期使用人工智能企业Anthropic的技术，并形容公司之间的关系非常良好。",
+    "较早前，《纽约时报》报道，马斯克旗下太空探索技术公司SpaceX的工程师，一年多来一直暗中使用Anthropic的人工智能模型，训练旗下的聊天机械人Grok，而且每当使用权限被切断，公司就会寻找新方法，继续使用有关模型。",
+    "利用一个人工智能模型的答案来训练另一个模型，已成为科技行业的普遍做法。不过，Anthropic和其他大多数公司的服务条款都禁止这么做，并正加大力度打击此类行为。",
+    "报道指出，Anthropic高层获悉SpaceX工程师的行为后，向SpaceX的高层提出了抗议。",
+    "SpaceX和特斯拉员工上个月被禁使用Anthropic的人工智能模型。",
+    "员工的使用权限在数天后恢复，但负责训练Grok的人员则被永久禁止使用。Anthropic事后也获得审查SpaceX如何使用旗下人工智能模型的权利。",
+    "马斯克过后在X社交平台发文，批评《纽约时报》的报道充斥半真半假的陈述及彻头彻尾的谎言。",
+    "他说，公司用了130万亿个词元训练Grok，来自Anthropic的程式码范例数量微不足道，根本无关紧要，并澄清他主动暂停员工使用Anthropic模型，同\"受污染数据”有关。",
+    "他指出，绝不能因为SpaceX或特斯拉的任何数据经过Anthropic、OpenAI或谷歌的处理，就意味着这些公司以任何形式拥有了这些数据。"
+   ]
+  },
   {
    "source": "8world",
    "section": "新加坡",
@@ -690,26 +711,6 @@
     "巴黎方面已将矛头指向伊朗伊斯兰革命卫队；至少另外11个欧洲国家在11月初也通报类似事件。德黑兰则驳斥这个指控“毫无根据”。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Wed, 30 Dec 2026 23:28:22 +0800",
-   "sort_time": "2026-12-30T23:28:22+08:00",
-   "title": "WhatsApp出现假法庭传票  法院吁公众勿打开可疑附件",
-   "url": "https://www.8world.com/singapore/singapore-courts-fake-court-summons-sent-via-whatsapp-3385796",
-   "id": "https://www.8world.com/singapore/singapore-courts-fake-court-summons-sent-via-whatsapp-3385796",
-   "paragraphs": [
-    "新加坡法院发出诈骗警示，指有人通过WhatsApp发送声称内含高等法院传票的压缩文件，附件可能含有恶意软件，当局呼吁公众提高警惕，切勿下载、打开或转发可疑附件。（图：彭博社）",
-    "新加坡法院发出诈骗警示，指有人通过WhatsApp发送声称内含高等法院传票的压缩文件，附件可能含有恶意软件。当局呼吁公众提高警惕，切勿下载、打开或转发可疑附件。",
-    "新加坡法院今天（30日）在Facebook发文指出，当局留意到一则可疑的WhatsApp信息，附有一个ZIP压缩文件，声称内含由高等法院普通庭发出的传票。",
-    "信息还要求收件人将文件转发给公司的财务经理，并使用电脑打开文件。",
-    "新加坡法院提醒公众，即使信息来自认识的人，也不应下载、打开或转发任何可疑附件。",
-    "若对法庭文件的真实性存有疑问，公众可通过 新加坡法院官方网站所列出的官方渠道 联系当局，也可通过 庭令认证网站（Authentic Court Orders）的网页 核实符合条件的庭令。",
-    "公众如需要有关诈骗的咨询，也可拨打ScamShield防诈骗热线1799询问。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
    ]
   },
   {
