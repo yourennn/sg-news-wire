@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:30:49+08:00",
+ "generated_at": "2027-01-01T08:40:33+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,25 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Fri, 01 Jan 2027 08:33:00 +0800",
+   "sort_time": "2027-01-01T08:33:00+08:00",
+   "title": "法国检方怀疑年底四起网攻事件 幕后黑手为同一人",
+   "url": "https://www.8world.com/world/same-hacker-done-cyberattack-3386831",
+   "id": "https://www.8world.com/world/same-hacker-done-cyberattack-3386831",
+   "paragraphs": [
+    "法国检方怀疑最近发生的网攻事件是代号“OxRuby”的黑客所为。（图：The National News）",
+    "法国检察官怀疑，年终佳节期间当地发生的四起网络袭击事件，幕后黑手都是同一个。",
+    "巴黎检察官贝屈奥（Laure Beccuau）的办公室说，当局怀疑法国议会和房地产登记网站遭受的网络攻击，都是代号“OxRuby”的黑客干下的。",
+    "当地的检察机关也已经把另外两起新的网络攻击事件，纳入同一起案件调查。其中一起是昨天（31日）法国身份证相关网站遭受的攻击，另一起是同法国大学招生平台Parcoursup有关的网站袭击的事件。",
+    "根据法国一个数据外泄警报网站（FrenchBreaches），一名黑客宣称从驾驶执照管理系统窃取了超过1亿2000万行的数据，而且掌握了7万张法国身份证和护照的扫描图片。",
+    "法国总理勒科尔尼星期三（30日）警告，法国正面临一波“前所未有”的、由人工智能驱动的网络攻击。近期遭殃的包括：议会网站、房地产登记网站、记者证签发机构、连锁零售店等。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2027"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -654,26 +673,6 @@
     "澳大利亚也在悉尼海港大桥（ Sydney Harbour Bridge ）上空举行烟花汇演和音乐盛典迎接新年。",
     "雅典则准备在卫城（ Acropolis ）绽放烟花，而纽约时代广场（ Times Square ）的跨年活动举办方则正在测试跨年水晶球，为一年一度的降球仪式做准备。",
     "即将过去的一年因中东冲突、伊波拉和麻疹疫情以及极端天气等事件而留下印记，但这一年也充满足球 世界杯 、美国建国 250 周年庆典、医学和太空探索进展等欢乐时刻。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Thu, 31 Dec 2026 21:52:35 +0800",
-   "sort_time": "2026-12-31T21:52:35+08:00",
-   "title": "加冷跨年倒数活动人潮渐增 警方关闭两个区域",
-   "url": "https://www.8world.com/singapore/kallang-crowd-3386601",
-   "id": "https://www.8world.com/singapore/kallang-crowd-3386601",
-   "paragraphs": [
-    "加冷跨年倒数活动人潮涌现，警方为确保公众安全，已暂时关闭水上活动中心和体育城河滨走道一带的通道。（图：Facebook/新加坡警察部队）",
-    "大批民众涌入加冷一带参加跨年倒数活动，警方为确保公众安全和避免人群过度拥挤，已暂时关闭水上活动中心和体育城河滨走道一带两个区域。",
-    "警方今晚（31日）8点31分在Facebook发布首则人潮情况通报，指加冷一带的人潮不断增加，因此暂时关闭水上活动中心（Water Sports Centre）周边区域。",
-    "警方随后在晚上9点10分发布第二则通报，宣布进一步关闭体育城河滨走道（Stadium Riverside Walk）的周边区域。",
-    "警方吁请公众避开上述两个区域，并通过警方的Facebook专页或上网查询最新人潮和通道关闭情况，再规划行程。",
-    "滨海湾： https://go.gov.sg/crowd-at-marina-bay",
-    "加冷： https://go.gov.sg/crowd-at-the-kallang",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2026"
    ]
