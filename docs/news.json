@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:20:37+08:00",
+ "generated_at": "2027-01-01T09:30:52+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,48 @@
   }
  },
  "articles": [
+  {
+   "source": "zaobao",
+   "section": "国际",
+   "time": "09:23",
+   "sort_time": "2027-01-01T09:23:05+08:00",
+   "title": "疑似受美司法部调查中国籍女律师  否认涉及间谍活动",
+   "url": "https://www.zaobao.com.sg/news/world/story20270101-10232611",
+   "id": "https://www.zaobao.com.sg/news/world/story20270101-10232611",
+   "paragraphs": [
+    "据报涉及针对美国驻北京官员情报活动的中国籍女律师刘婷婷坚称，自己不是间谍，也从未利用她在美国律师事务所北京办公室的职位，与美国官员发展恋情以搜集情报。",
+    "《纽约时报》星期四（2026年12月31日）报道，刘婷婷（Tingting Liu，音译）于当天在领英网页上贴文，否认涉及中美情报活动。她说：“至于我的个人生活，我曾有过的感情都是真诚的。”",
+    "刘婷婷说：“我对交往过的人怀有极大的尊重与欣赏。看到自己的私生活被如此阴暗地重新解读，令人极为痛苦。我从未试图通过私人关系从任何人那里获取敏感信息，也从未试图要挟或施压于任何人。”",
+    "《纽约时报》12月30日报道，美国司法部正在调查曾在美国伟凯律师事务所（WilmerHale）任职的刘婷婷，是否受中国情报部门指使，利用她在该所的职位与美国驻北京外交官发展性关系，从而对他们进行要挟。",
+    "报道称，2024年联邦当局向伟凯通报刘婷婷与中国情报部门的关联后，伟凯迅速将她解雇，并开始配合司法部的调查。",
+    "据报，刘婷婷目前下落不明。她此前一直在新加坡为一家英国律师事务所工作。本周，她在新加坡的工作签证也被吊销。一名执法官员向《纽约时报》透露，她近期飞往泰国，但本周突然离开，可能前往中国。",
+    "在领英的帖文中，刘婷婷没有谈及自己的行踪，但对有关她涉嫌为中国情报部门工作的报道予以强烈反驳。",
+    "她说：“尤其令我心碎的是，中国职业女性的私生活竟可以如此轻易地被性化和政治化。”",
+    "刘婷婷呼吁外界给予她“一点公平、一点同情，以及被推定无罪应有的尊严”。",
+    "她说：“一个女人可以用半生时间求学、打拼事业、赢得同行的尊重，却几乎在一夜之间发现，她所有努力换来的一切，都被简化为一种极具侮辱性的刻板印象。”"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "东南亚",
+   "time": "Fri, 01 Jan 2027 09:21:29 +0800",
+   "sort_time": "2027-01-01T09:21:29+08:00",
+   "title": "马国71个公民组织促安华做满任期 公布大选暂定日期",
+   "url": "https://www.8world.com/southeast-asia/71-malaysian-civil-society-organisations-sign-joint-statement-3386851",
+   "id": "https://www.8world.com/southeast-asia/71-malaysian-civil-society-organisations-sign-joint-statement-3386851",
+   "paragraphs": [
+    "马国71个公民组织联署，促请马国首相安华承诺做满任期，并公布来届全国大选的暂定投票日。（图：马新社）",
+    "马来西亚71个公民组织和58名人士联署，促请马国首相安华通过书面声明或宪报，明确承诺政府将做满任期，并通知选举委员会公布第16届全国大选的暂定投票日，以减少政治不确定性。",
+    "马国媒体《星洲日报》报道，这项联署由安盛专案发起，参与组织包括净选盟、董总、教总及隆雪华堂。联署人士则包括政治学者黄进发、同心党全国领袖李健聪及巴生区前国会议员查尔斯。",
+    "联署团体指出，根据马国《联邦宪法》，除非提前解散，否则国会任期将于2027年12月18日届满。",
+    "即使选委会预先公布暂定投票日，一旦政府失去国会多数支持，国会仍可提前解散。",
+    "联署团体指出，尽管安华多次表明有意做满任期，但提前大选的揣测不断，预先公布暂定投票日有助于减少政治不确定性。",
+    "团体也促请安华与国盟主席阿末山苏里及国会反对党领袖韩沙再努丁商讨跨党派协议。",
+    "团体建议，反对党应在族群、宗教及语言课题上保持克制，政府则须确保朝野公平竞争，并立法保障所有国会议员公平获得选区拨款。",
+    "联署团体建议，跨党派协议应涵盖七项改革，包括将首相任期限制在十年、落实总检察长与检控官职权分立、制定资讯自由法令、申诉专员法令及公平选区拨款法令，以及制定政治献金法令、为政党提供公共拨款，并让选委会直接向国会负责。",
+    "此外，联署团体也欢迎马国国家王宫于上月28日发表文告，表明国家元首不会理会任何涉及党派政治事务的游说，并呼吁政治人物尊重君主立宪制度，避免将王室卷入政治纷争。"
+   ]
+  },
   {
    "source": "8world",
    "section": "food",
@@ -627,20 +669,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Thu, 31 Dec 2026 22:56:41 +0800",
-   "sort_time": "2026-12-31T22:56:41+08:00",
-   "title": "百宝柜系统遭入侵  274笔包裹交易及送货司机记录受影响",
-   "url": "https://www.8world.com/singapore/pick-network-update-on-cybersecurity-incident-3386711",
-   "id": "https://www.8world.com/singapore/pick-network-update-on-cybersecurity-incident-3386711",
-   "paragraphs": [
-    "资讯通信媒体发展局全资子公司百宝柜（Pick! Network）发生网络安全事故，初步调查显示，共有224笔包裹交易记录和50笔送货司机记录遭未经授权访问。这些记录含有手机号码和电邮地址，但没有付款资料或其他个人资料外泄。 百宝柜今天（31日）发声明说，负责系统营运的供应商在12月28日发现公司整合系统遭未经授权访问。公司随即采取措施保障系统安全，包括停用受影响的门户网站，并加强访问权限管控。 公司已通报个人资料保护委员会（Personal Data Protection Commission，简称PDPC），目前正在通知受影响的合作伙伴。公司也正同资讯通信媒体发展局（Infocomm Media Development Authority，简称IMDA）合作，调查事件并加强网络安全措施。 公司表示，高度重视系统安全和个人资料保护，并对事件可能引起的担忧致歉，同时提醒用户保持警惕，提防可疑信息或来电。 百宝柜在全岛组屋区、民众俱乐部和交通枢纽等地点设有1000个包裹储物柜，为电商平台、商家和物流服务供应商提供服务。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2026"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "22:52",
@@ -701,27 +729,6 @@
     "根据委员会2026年9月 公布的数据 ，委员会投入运作后的首两个月内共接获逾500起举报，当中以恶意公开隐私最常见，占44%；各类网络伤害的受害人性别分布没有显著差异。",
     "< > 2026 will be over in a few hours. One… | Francis Ng",
     "< > 2026 will be over in a few hours. One of the significant developments in Singapore’s online safety landscape this year has been the establishment of the Online Safety Commission, Singapore (“OSC”) by the Ministry of Digital Development and Information, the Ministry of Law, Singapore, and IMDA. This year-end season is a timely reminder of why the OSC is so sorely needed — to help those who carry the hurt and pain caused by online harms, for whom this may be a season that feels far from festive. Since commencing operations on 29 June 2026, the OSC has dealt with over 850 reports of online harassment, online stalking, doxxing, intimate image abuse and image-based child abuse, successfully resolving the vast majority of them. None of this would have been possible without the dedicated men and women of the OSC, whom I have the distinct privilege of working alongside as Commissioner of Online Safety. Our promise for the new year is to continue doing our very best to provide lasting relief to every victim who places their trust in the OSC, and to bring hope as we work together to overcome online harms. On a personal note, 2026 has been a full year for me — one marked by challenges and uncertainty, but also blessings, serendipity and, above all, growth. Stepping away from the familiar to take on my current role has opened up opportunities to share the importance of the OSC’s mission for Singapore, and to meet many amazing individuals who are working to make our online spaces safer. Special thanks go to Julie Inman Grant PSM and eSafety Commissioner for their generous sharing of experiences and insights with the OSC. Above all, I am grateful for my faith. The Bible is filled with stories of trust in the face of great uncertainty. Perhaps the most significant of these, for me, is the Annunciation — Mary’s willingness to place her trust in God and say yes to His plan, despite the uncertainty of what lay ahead. Taking on this role was something I prayed about, and ultimately trusted to be part of God’s plan for my life. As we enter the new year, my resolution is to continue trusting unwaveringly in God’s providence, as I do my part to help build a safer, kinder and more gracious online space. Wishing everyone a blessed and hopeful 2027."
-   ]
-  },
-  {
-   "source": "zaobao",
-   "section": "国际",
-   "time": "21:42",
-   "sort_time": "2026-12-31T21:42:38+08:00",
-   "title": "土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机",
-   "url": "https://www.zaobao.com.sg/news/world/story20261231-10231970",
-   "id": "https://www.zaobao.com.sg/news/world/story20261231-10231970",
-   "paragraphs": [
-    "土耳其 证实已放弃俄罗斯制造的S-400防空导弹系统，并将系统移出国境，为化解与美国持续多年的军购争端扫除关键障碍。土耳其国防部敦促美国尽快解除制裁，恢复向土耳其供应F-35战斗机。",
-    "法新社报道， 土耳其星期三（12月30日）宣布不再拥有S-400系统 ，美国对此表示欢迎。",
-    "土耳其国防部星期四发表声明说：“我们期待盟友美国尽快完成必要的法律及行政程序，并采取具体措施，解除对我国实施的限制。”",
-    "土耳其2017年购买俄罗斯S-400防空系统，引起美国强烈不满。美国随后叫停向土耳其交付六架F-35战机，将土耳其逐出F-35战机项目，并援引《以制裁反击美国敌人法》对土耳其实施制裁。",
-    "华盛顿担心，土耳其将俄制系统纳入国防体系，可能导致F-35战机的敏感数据落入俄罗斯手中。",
-    "土耳其长期寻求摆脱这一备受争议的防空系统。土耳其国防部说，现阶段已可同步推进解除制裁及消除采购F-35战机的法律障碍。",
-    "美国驻土耳其大使巴拉克在社媒发文，欢迎北约盟友土耳其采取这一举措，并肯定美国总统特朗普和土耳其总统埃尔多安为此作出的努力。",
-    "巴拉克说，美方接下来将核实S-400系统是否已撤离土耳其。根据美国法律，解除制裁及恢复土耳其采购F-35战机的资格须分别履行不同程序，两者均涉及美国国会。",
-    "智库卡内基欧洲中心高级研究员于尔根指出，美国国务院接下来有90天时间向国会确认土耳其已满足相关条件，为交付战机铺路。",
-    "不过，他提醒，战机交付仍可能延迟，因为曾接受F-35战机驾驶训练的土耳其飞行员已失去相关资格，须重新接受数月训练。"
    ]
   },
   {
