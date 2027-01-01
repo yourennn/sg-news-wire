@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:31:06+08:00",
+ "generated_at": "2027-01-01T11:40:44+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,24 @@
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Fri, 01 Jan 2027 11:33:18 +0800",
+   "sort_time": "2027-01-01T11:33:18+08:00",
+   "title": "特朗普指伊朗“不听话” 但暂不发动袭击",
+   "url": "https://www.8world.com/world/donald-trump-say-currently-wont-attack-iran-3386906",
+   "id": "https://www.8world.com/world/donald-trump-say-currently-wont-attack-iran-3386906",
+   "paragraphs": [
+    "特朗普指伊朗“不听话”，但美国暂时不会再次对伊朗发动袭击。（图：路透社）",
+    "美国总统特朗普指伊朗“不听话”，但美国暂时不会再次对伊朗发动袭击。",
+    "特朗普抵达位于佛罗里达州的海湖庄园出席元旦前夕派对时，向记者表示这点。",
+    "早前，《纽约时报》、新闻网站Axios和《华尔街日报》都有报道，指特朗普星期三在海湖庄园同国家安全团队开会，考虑对伊朗展开新一轮的较大规模空袭行动。",
+    "美国官员在特朗普发言前几个小时告诉法新社，美方不会在元旦前夕攻击伊朗。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2027"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -581,23 +599,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Fri, 01 Jan 2027 08:01:54 +0800",
-   "sort_time": "2027-01-01T08:01:54+08:00",
-   "title": "美加再爆贸易战 特朗普将加拿大汽车关税提高至35%",
-   "url": "https://www.8world.com/world/tariff-war-between-us-and-canada-3386811",
-   "id": "https://www.8world.com/world/tariff-war-between-us-and-canada-3386811",
-   "paragraphs": [
-    "美国调高加拿大汽车和零件关税。（图：路透社）",
-    "美国总统特朗普下令，把加拿大输美汽车和汽车零部件的关税，从25%提高到35%。他在白宫昨天（31日）发布的公告中，指加拿大多年来一直在占美国的便宜。",
-    "美国当局将根据《贸易扩展法》第232条加征关税。新税率将在美国《联邦公报》刊登相关通知后生效，但公告未明确列出具体日期。",
-    "加拿大总理卡尼抨击美国实施这项举措毫无正当理由。他表明，一旦新关税生效，加拿大将采取适当行动，捍卫加拿大工人和企业的利益。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2027"
    ]
   },
   {
