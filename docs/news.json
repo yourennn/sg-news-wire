@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:40:34+08:00",
+ "generated_at": "2027-01-01T23:50:37+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -68,12 +68,12 @@
   },
   {
    "source": "8world",
-   "section": "新加坡",
+   "section": "财经",
    "time": "Fri, 01 Jan 2027 23:19:00 +0800",
    "sort_time": "2027-01-01T23:19:00+08:00",
    "title": "币安钱包和Crypto.com第三方服务商 接连发生网络安全事故",
-   "url": "https://www.8world.com/singapore/binance-wallet-and-cryptocom-security-incident-3387451",
-   "id": "https://www.8world.com/singapore/binance-wallet-and-cryptocom-security-incident-3387451",
+   "url": "https://www.8world.com/finance/binance-wallet-and-cryptocom-security-incident-3387451",
+   "id": "https://www.8world.com/finance/binance-wallet-and-cryptocom-security-incident-3387451",
    "paragraphs": [
     "币安钱包和Crypto.com第三方服务商发生网络安全事故。（图：币安和crypto.com官网）",
     "币安钱包和Crypto.com接连通报第三方服务商发生网络安全事故。其中，币安钱包已停用涉事服务商提供的跨链交易路径，Crypto.com旗下交易所客户的交易数据则可能受到影响。",
