@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T19:20:37+08:00",
+ "generated_at": "2027-01-02T19:30:44+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -211,26 +211,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Sat, 02 Jan 2027 18:20:53 +0800",
-   "sort_time": "2027-01-02T18:20:53+08:00",
-   "title": "涉未经授权从客户银行户头扣款 学生托管中心董事被控",
-   "url": "https://www.8world.com/singapore/little-professors-false-giro-deduction-3387811",
-   "id": "https://www.8world.com/singapore/little-professors-false-giro-deduction-3387811",
-   "paragraphs": [
-    "Little Professors Learning Centre的唯一董事兼股东Wang Weijin今天(2日）被控以虚假陈述进行欺诈的控状。（图：Facebook/Little Professors Learning Centre）",
-    "学生托管服务业者Little Professors Learning Centre的唯一董事兼股东因未经客户授权，擅自通过财路从客户银行户头扣款，今天（2日）被控以虚假陈述进行欺诈的控状。",
-    "被告是42岁的Wang Weijin。 他被指向大华银行作出虚假陈述，谎称有关扣款已获得客户授权。",
-    "警方自去年2月起，陆续接获多起有关Little Professors Learning Centre未经授权扣款的报案。",
-    "被告在警方接获首起报案前已离境，但他在跨年夜返回我国时被捕。",
-    "如果罪名成立，他可被判监禁最长20年,或罚款,或两者兼施。",
-    "《8视界新闻网》 早前报道 ，Little Professors Learning Centre原本在八所小学提供服务，但因拖欠员工薪金及重复扣除家长费用等问题，去年2月被教育部终止合约，共有1800名学生受到影响",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2027"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "新加坡",
    "time": "18:20",
@@ -249,6 +229,26 @@
     "云升绿色科技2023年11月推出我国首艘全电动货船Hydromover，并在2025年10月推出第二代Hydromover 2.0。据了解，出事的Hydromover 002是第二代系列五艘电动轻型货船之一。",
     "根据公司当时发布的文告，新一代货船采用铝制双体船设计，船身长23.4米、宽7.6米，最多可运载25公吨货物。",
     "与第一代货船相比，新一代货船的续航力增至原来的三倍，最远可航行130海里，足以覆盖新加坡港口水域内的所有锚地。载货能力也提高25%，充满电所需时间不到两小时。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "新加坡",
+   "time": "Sat, 02 Jan 2027 18:20:00 +0800",
+   "sort_time": "2027-01-02T18:20:00+08:00",
+   "title": "涉未经授权从客户银行户头扣款 学生托管中心董事被控",
+   "url": "https://www.8world.com/singapore/little-professors-false-giro-deduction-3387811",
+   "id": "https://www.8world.com/singapore/little-professors-false-giro-deduction-3387811",
+   "paragraphs": [
+    "Little Professors Learning Centre的唯一董事兼股东Wang Weijin今天(2日）被控以虚假陈述进行欺诈的控状。（图：Facebook/Little Professors Learning Centre）",
+    "学生托管服务业者Little Professors Learning Centre的唯一董事兼股东因未经客户授权，擅自通过财路从客户银行户头扣款，今天（2日）被控以虚假陈述进行欺诈的控状。",
+    "被告是42岁的Wang Weijin。 他被指向大华银行作出虚假陈述，谎称有关扣款已获得客户授权。",
+    "警方自去年2月起，陆续接获多起有关Little Professors Learning Centre未经授权扣款的报案。",
+    "被告在警方接获首起报案前已离境，但他在跨年夜返回我国时被捕。",
+    "如果罪名成立，他可被判监禁最长20年,或罚款,或两者兼施。",
+    "《8视界新闻网》 早前报道 ，Little Professors Learning Centre原本在八所小学提供服务，但因拖欠员工薪金及重复扣除家长费用等问题，去年2月被教育部终止合约，共有1800名学生受到影响",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2027"
    ]
   },
   {
