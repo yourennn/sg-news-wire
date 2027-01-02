@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:30:44+08:00",
+ "generated_at": "2027-01-02T08:40:41+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,50 @@
   },
   "8world": {
    "ok": true,
-   "count": 19
+   "count": 17
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sat, 02 Jan 2027 08:39:35 +0800",
+   "sort_time": "2027-01-02T08:39:35+08:00",
+   "title": "伊朗展开反击并警告美以将面临严重后果",
+   "url": "https://www.8world.com/world/iran-war-threatened-heavy-consequences-3387546",
+   "id": "https://www.8world.com/world/iran-war-threatened-heavy-consequences-3387546",
+   "paragraphs": [
+    "2027年1月2日，以色列希伯伦领空目击一枚导弹。（图：路透社）",
+    "美国和以色列军方再次联手对伊朗发动袭击后，伊朗武装部队已展开反击，并警告美以两国将面临严重后果。",
+    "伊朗武装部队联合参谋部发表声明说，伊朗军方已开始对美以的侵略行动作出坚决果断的回应，并警告侵略者将面临严重后果。",
+    "伊朗国家电视台较早前报道，在包括首都德黑兰在内的多座城市发生爆炸后，伊朗武装部队已开始向目标开火，但报道没有透露具体攻击目标及军事行动的详情。",
+    "伊朗首都德黑兰和第二大城市马什哈德接连传出多次爆炸声，中部城市伊斯法罕随后也发生爆炸。伊朗一些主要核设施就坐落在伊斯法罕省。",
+    "另外，伊朗民航组织今天（2日）凌晨发表声明说，为确保飞行安全，当局在同军方协调后，决定关闭全国领空，直到当地时间今天早上8点，也就是新加坡时间下午12点30分。",
+    "伊朗卫生部发言人克尔曼普尔也在社交网站X平台发文说，全国所有医院和医疗中心都已进入戒备状态。",
+    "更多相关报道，请浏览 《美以空袭伊朗》 专页。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2027"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sat, 02 Jan 2027 08:28:43 +0800",
+   "sort_time": "2027-01-02T08:28:43+08:00",
+   "title": "伊朗向以色列发射导弹 以拦截并宣布暂停全国民航",
+   "url": "https://www.8world.com/world/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541",
+   "id": "https://www.8world.com/world/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541",
+   "paragraphs": [
+    "本·古里安机场，以色列宣布暂停全国所有机场的民航运作。（图：Ynet Global）",
+    "美国和以色列联手对伊朗发动新一轮军事打击后，伊朗向以色列发射导弹。以色列军方展开拦截行动，当局也宣布暂停全国所有机场的民航运作。",
+    "《法新社》报道，以色列今天（2日）凌晨发出伊朗导弹来袭警报后，在耶路撒冷上空发射拦截导弹。记者在耶路撒冷听到至少六次爆炸声，以色列其他地区也传出爆炸声。",
+    "以色列军方较早前发表声明说，全国各地响起警报，当局也通过手机向民众发出预警，提醒民众做好应对可能发生的导弹袭击的准备。",
+    "以色列机场管理局也宣布，暂时停止全国所有机场的民航运作，并呼吁乘客不要前往机场。",
+    "更多相关报道，请浏览 《美以空袭伊朗》 专页。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2027"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
@@ -357,26 +397,6 @@
    ]
   },
   {
-   "source": "8world",
-   "section": "国际",
-   "time": "Sat, 02 Jan 2027 07:00:00 +0800",
-   "sort_time": "2027-01-02T07:00:00+08:00",
-   "title": "印度克什米尔村庄遭雪崩掩埋 死亡增至72人至少10失踪",
-   "url": "https://www.8world.com/world/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-3387491",
-   "id": "https://www.8world.com/world/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-3387491",
-   "paragraphs": [
-    "印度克什米尔古雷兹山谷（Gurez Valley），印度陆军人员正在转移灾民。（图：路透社）",
-    "印度克什米尔山区多个村庄遭雪崩掩埋，死亡人数增加到72人，另外至少10人失踪。",
-    "《法新社》报道，克什米尔地区自上个星期以来遭遇半个多世纪以来最严重的冬季风暴之一，部分地区的积雪厚度接近四米，山体滑坡和雪崩导致多个偏远村庄和外界失去联系。",
-    "印度警方昨天（1日）发表文告说，目前已寻获72具遗体。搜救行动仍在进行，救援人员已在克什米尔古雷兹（Gurez）和图莱尔（Tulail）地区的五个地点寻获遇难者遗体。",
-    "印度国防部已出动军队和直升机，全天候展开搜救和清理积雪的工作。由于天气恶劣，加上道路无法通行，部分救援人员必须连夜徒步前往灾区。",
-    "在最这一轮雪崩发生前，这场冬季风暴已造成至少30人死亡。",
-    "当地气象部门表示，克什米尔地区的雨雪量创下56年来的新高，预计下个星期还会出现雨雪天气。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2027"
-   ]
-  },
-  {
    "source": "zaobao",
    "section": "国际",
    "time": "06:52",
@@ -395,27 +415,6 @@
     "此前，美国已于12月中旬向关塔那摩及该岛附近海域派遣数百名海军陆战队员和特种作战部队。当时美方官员称，此举为例行军事演习。",
     "在特朗普下令后，美军12月28日对古巴发动打击",
     "知情人士说，打击发生后，美国国务卿鲁比奥与古巴前领导人卡斯特罗的孙子进行过交谈，但谈话非常简短，且并未涉及实质内容。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Sat, 02 Jan 2027 06:47:07 +0800",
-   "sort_time": "2027-01-02T06:47:07+08:00",
-   "title": "美国纽约元旦发生卡车爆炸酿八伤 其中两人伤势严重",
-   "url": "https://www.8world.com/world/us-small-truck-explosion-3387486",
-   "id": "https://www.8world.com/world/us-small-truck-explosion-3387486",
-   "paragraphs": [
-    "纽约曼哈顿发生卡车爆炸事件，现场碎片一地，附近建筑窗户也被震碎。（图：法新社/ 纽约市消防局）",
-    "美国纽约市曼哈顿在元旦发生卡车爆炸事故，造成八人受伤，其中两人伤势严重。",
-    "综合《美联社》和《法新社》报道，当地消防部门昨天（1日）上午11点半过后不久接获通报。八名伤者中，有五人被送往附近医院接受治疗，其中两人伤势严重，两人伤势中等。",
-    "纽约市警方表示，初步调查显示，爆炸是由丙烷气罐引发，相信是一起意外事故。警方已扣留操作炉具的人员。",
-    "当地媒体引述警方消息人士的话报道，事发时，一名住在卡车内的男子正在使用便携式炉具。",
-    "消防部门表示，爆炸发生在卡车后部的货厢，炸毁货厢的侧壁和顶部，导致碎片散落街头，并震碎附近五栋建筑物的窗户，包括住宅楼。",
-    "当局正在检查附近建筑物，以确保建筑结构安全。",
-    "纽约市消防人员到场处理。（图：法新社/ 纽约市消防局）",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2027"
    ]
   },
   {
@@ -571,37 +570,6 @@
     "介绍所的电邮强调，客户的银行账户资料没有外泄，陪月嫂和保姆预约也没受影响。介绍所已经报警，并通报个人资料保护委员会，也已加固受影响的系统。",
     "一名不愿具名的新手妈妈告诉《联合早报》，她在11月生产前曾经向介绍所询问聘用陪月嫂的事项，但因为时间配合方面的问题而没使用服务。由于她当时只是询问，因此没留下身份证号码和住址。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "新加坡",
-   "time": "Fri, 01 Jan 2027 22:14:03 +0800",
-   "sort_time": "2027-01-01T22:14:03+08:00",
-   "title": "新加坡博彩公司：将陆续通知受网安事件影响人士",
-   "url": "https://www.8world.com/singapore/incident-involving-singapore-pools-customer-onboarding-module-3387361",
-   "id": "https://www.8world.com/singapore/incident-involving-singapore-pools-customer-onboarding-module-3387361",
-   "paragraphs": [
-    "新加坡博彩公司投注站。（图：iStock）",
-    "新加坡博彩公司（Singapore Pools）早前发生网络安全事故 ，用于核实客户身份的系统（Customer Onboarding Module）受影响，公司已开始陆续通过电邮通知受影响人士，并提醒公众提高警惕，慎防诈骗。 公司星期四（31日）在网站发布声明表示，针对去年12月发生的网络安全事件，目前已开始通过电邮向受影响人士说明情况，并提供协助。对于没有向公司登记电邮地址的受影响人士，公司将通过手机简讯发出通知。 新加坡博彩公司在声明中强调，在通知过程中，公司不会要求受影响人士提供个人资料、密码、一次性密码（OTP）或银行账户登陆资料，所发送的手机简讯也不会包含任何可点击的链接。 公众如果对所收到通知是否属实存有疑问，可直接拨打新加坡博彩公司客服热线67866688，或发送电邮至 customerservice@singaporepools.com.sg 核实。 《8视界新闻网》早前报道，这起网安事故涉及曾在公司分行或通过线上视频核实身份的客户。 约49万4000人的个人资料遭未经授权访问，包括用户姓名、身份证号码、住址、出生日期和国籍，以及约500份客户在申请账户时提交的证明文件。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2027"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "娱乐",
-   "time": "Fri, 01 Jan 2027 22:13:00 +0800",
-   "sort_time": "2027-01-01T22:13:00+08:00",
-   "title": "本地娱乐圈2027年喜事再+1　芳榕巴厘岛被求婚成功",
-   "url": "https://www.8world.com/e-news/local-celeb-fang-rong-is-engaged-3387356",
-   "id": "https://www.8world.com/e-news/local-celeb-fang-rong-is-engaged-3387356",
-   "paragraphs": [
-    "本地艺人芳榕今天（2027年1月1日）在IG晒出在巴厘岛被求婚成功的图集和视频，正式宣布订婚！她在文案中写着“to 2027 — 🤍 filled with love and intention sharing a piece of 2026 that was of great joy ☺️”，把2026年的一份大喜事，带到2027年跟大家分享。",
-    "从图集可以看到，求婚场景设在巴厘岛，有蓝天、海景和精心布置的浪漫氛围，芳榕在镜头前又惊又喜，手上戴着戒指，脸上藏不住笑意。贴文一出，圈中好友和粉丝纷纷留言恭喜，祝福她和未婚夫接下来一起展开更多人生冒险。",
-    "芳榕是本地观众熟悉的艺人，7岁就入行演戏，一演就是22年。她在 2025年9月5日发文表示决定 暂别演艺圈 ，结合心理学背景转向心理健康、正念与社会关怀方向。这次在巴厘岛被求婚成功，也让2027年一开始就喜事连连。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2027"
    ]
   },
   {
