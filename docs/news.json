@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:10:36+08:00",
+ "generated_at": "2027-01-02T15:20:43+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,46 @@
   }
  },
  "articles": [
+  {
+   "source": "zaobao",
+   "section": "国际",
+   "time": "15:12",
+   "sort_time": "2027-01-02T15:12:14+08:00",
+   "title": "伊朗最高国家安全委员会副秘书遭袭身亡",
+   "url": "https://www.zaobao.com.sg/news/world/story20270102-10237306",
+   "id": "https://www.zaobao.com.sg/news/world/story20270102-10237306",
+   "paragraphs": [
+    "伊朗媒体说，最高国家安全委员会副秘书巴盖里在美以袭击中身亡。",
+    "美国和以色列星期六（1月2日）凌晨对伊朗发动新一轮军事打击。伊朗塔斯尼姆（Tasnim）通讯社几小时后引述消息人士报道，巴盖里（Ali Bagheri-Kani）在美以袭击中死亡。",
+    "巴盖里生于1967年，是伊朗政界资深人物，被视为已故前最高领袖哈梅内伊的核心圈子成员。",
+    "他2024年5月20日短暂担任伊朗代理外交部长。在那之前，他曾在2021年9月至2024年5月担任伊朗外交部政治副部长。",
+    "另据伊朗国家广播机构“新闻电视台”（Press TV）早些时候报道，伊朗最高领袖高级顾问、前核谈判代表贾利利（Saeed Jalili）和家人，在美以袭击中死亡。",
+    "贾利利是伊朗极端保守派代表人物，曾在2007年至2013年间，担任伊朗最高国家安全委员会秘书兼首席核谈判代表。",
+    "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
+    "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
+    "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
+   ]
+  },
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sat, 02 Jan 2027 15:08:52 +0800",
+   "sort_time": "2027-01-02T15:08:52+08:00",
+   "title": "以军称伊朗反击连射导弹 108人避难时受轻伤",
+   "url": "https://www.8world.com/world/israel-108-lightly-hurt-while-rushing-to-shelter-3387711",
+   "id": "https://www.8world.com/world/israel-108-lightly-hurt-while-rushing-to-shelter-3387711",
+   "paragraphs": [
+    "特拉维夫民众到地下停车场避难；以色列军方表示，108人在避难时受轻伤。 （图：法新社/Ilia YEFIMOVICH）",
+    "以色列军方表示，美国和以色列联手对伊朗发动新一轮军事打击后，伊朗接连向以色列发射导弹，108人在奔往避难场所时受轻伤。",
+    "《法新社》报道，以色列多地传出巨大爆炸声，全国各地以及约旦河西岸以色列人定居点响起防空警报。",
+    "以色列紧急救援机构红大卫盾会表示，截至当地时间上午8点，也就是新加坡时间下午2点，有108人在避难时受伤，其中67人需送院治疗。",
+    "以色列军方证实，伊朗接连发动多轮导弹袭击，以军正采取行动拦截导弹。",
+    "截至报道发出时，以军尚未接获导弹或碎片击中地面的报告。",
+    "更多相关报道，请浏览 《美以空袭伊朗》 专页。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2027"
+   ]
+  },
   {
    "source": "8world",
    "section": "中港台",
@@ -189,8 +229,8 @@
   {
    "source": "8world",
    "section": "新加坡",
-   "time": "Sat, 02 Jan 2027 14:15:50 +0800",
-   "sort_time": "2027-01-02T14:15:50+08:00",
+   "time": "Sat, 02 Jan 2027 14:15:00 +0800",
+   "sort_time": "2027-01-02T14:15:00+08:00",
    "title": "宏茂桥静山小贩中心传火警 约50人被疏散",
    "url": "https://www.8world.com/singapore/amk-cheng-san-market-food-centre-fire-3387701",
    "id": "https://www.8world.com/singapore/amk-cheng-san-market-food-centre-fire-3387701",
@@ -638,12 +678,12 @@
   },
   {
    "source": "8world",
-   "section": "新加坡",
+   "section": "东南亚",
    "time": "Sat, 02 Jan 2027 11:30:00 +0800",
    "sort_time": "2027-01-02T11:30:00+08:00",
    "title": "狮城老板越南设厂产燃油添加剂 开拓国际市场销往多国",
-   "url": "https://www.8world.com/singapore/singaporean-businessman-open-fuel-enhancer-factory-in-vietnam-3384326",
-   "id": "https://www.8world.com/singapore/singaporean-businessman-open-fuel-enhancer-factory-in-vietnam-3384326",
+   "url": "https://www.8world.com/southeast-asia/singaporean-businessman-open-fuel-enhancer-factory-in-vietnam-3384326",
+   "id": "https://www.8world.com/southeast-asia/singaporean-businessman-open-fuel-enhancer-factory-in-vietnam-3384326",
    "paragraphs": [
     "赵贤生除了经营汽油增强剂公司，也经营一家市场营销及会展业务公司。（图：关佑昇）",
     "经营市场营销及会展业务超过20年，本地商人赵贤生将事业版图，进一步拓展至汽车相关产业，从日本引进燃油添加剂技术，再到越南投资设厂，逐步打开国际市场。",
@@ -676,25 +716,6 @@
     "作为预防措施，警方和民防部队从受影响场所疏散了约50人。这起事故没有造成人员伤亡，失火原因仍在调查中。",
     "民防部队也促请公众，尤其是摊主，注意预防排油烟管可能导致的火患，要保持炉灶、其周围区域以及排气管开口处无油脂和油渍，并且每年至少清洗一次排油烟管。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "国际",
-   "time": "Sat, 02 Jan 2027 11:27:12 +0800",
-   "sort_time": "2027-01-02T11:27:12+08:00",
-   "title": "以军袭击据报意图暗杀伊朗最高领袖穆杰塔巴",
-   "url": "https://www.8world.com/world/israel-supreme-leader-mojtaba-khamenei-assssination-attack-3387621",
-   "id": "https://www.8world.com/world/israel-supreme-leader-mojtaba-khamenei-assssination-attack-3387621",
-   "paragraphs": [
-    "美国媒体报道，以色列对伊朗东北部城市马什哈德发动袭击，意图暗杀伊朗最高领袖穆杰塔巴。以方相信穆杰塔巴已在袭击中身亡，但尚未证实。",
-    "美国新闻网站Axios引述三名知情人士的话报道，以色列将穆杰塔巴列为袭击目标。",
-    "一名以色列高级官员透露，以方在袭击后通知美国，有强烈迹象显示，穆杰塔巴当时身处遭轰炸的建筑群内。",
-    "一名美国高级官员也说，以方相信穆杰塔巴已在袭击中丧命，但尚未能证实。这名官员说，有关建筑物已被夷为平地，如果穆杰塔巴当时身处建筑物内，相信已无法生还。",
-    "这是不到一年内，伊朗最高领袖第二次成为暗杀目标。穆杰塔巴的父亲哈梅内伊在去年战事爆发初期遭袭身亡。",
-    "更多相关报道，请浏览 《美以空袭伊朗》 专页。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2027"
    ]
   },
   {
@@ -757,27 +778,6 @@
     "当地居民的手机曾收到一条关于“导弹威胁”的警报，但在几分钟后解除。",
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。"
-   ]
-  },
-  {
-   "source": "zaobao",
-   "section": "国际",
-   "time": "10:22",
-   "sort_time": "2027-01-02T10:22:18+08:00",
-   "title": "美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭",
-   "url": "https://www.zaobao.com.sg/news/world/story20270102-10236258",
-   "id": "https://www.zaobao.com.sg/news/world/story20270102-10236258",
-   "paragraphs": [
-    "美国军方官员告诉美媒，在针对伊朗的首轮打击中，美国空军投下“炸弹之母”（mother of all bombs），即GBU-43大型空爆炸弹。这是10年来美军首次使用这款炸弹。",
-    "美国新闻网站Axios记者拉维德（Barak Ravid）星期六（1月2日）在社媒平台X上发文，报道上述消息。",
-    "美军上一次使用“炸弹之母”是在2017年阿富汗行动期间，当时的目标是伊斯兰国呼罗珊省的一处地下设施。",
-    "美军官员告诉Axios，此次打击伊朗期间，一架美军C-130运输机投下一枚“炸弹之母”，目标是伊朗伊斯兰革命卫队的一个基地。",
-    "🚨During the opening strike in Iran the U.S. air force used the GBU-43 Massive Ordnance Air Blast bomb (MOAB), also known as the \"Mother of All Bombs”, a U.S. military official said 🚨It was the first time the U.S. military used the bomb in a decade. The last time was in… https://t.co/NdOr1lXi9l",
-    "美以联合袭击范围包括伊朗圣城马什哈德，那里是已故伊朗前最高领袖哈梅内伊的老家和安葬地。当地星期六凌晨传出多起爆炸声，据悉与以色列对伊朗高层领导的暗杀行动有关。",
-    "《纽约时报》引述两名伊朗高官报道，马什哈德遭袭区域，据信正是伊朗现任最高领袖穆杰塔巴和另几名高级领导人共同的藏身之处。",
-    "这两名伊朗高官和一名革命卫队成员说，穆杰塔巴的地堡（bunker）遭到袭击。当时，革命卫队总司令瓦希迪（Ahmad Vahidi）也跟穆杰塔巴在一起。",
-    "另据新华社引述伊朗媒体星期六凌晨报道，伊朗多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。",
-    "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com"
    ]
   },
   {
