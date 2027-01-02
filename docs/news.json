@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:20:37+08:00",
+ "generated_at": "2027-01-02T10:30:50+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -11,6 +11,27 @@
   }
  },
  "articles": [
+  {
+   "source": "zaobao",
+   "section": "国际",
+   "time": "10:22",
+   "sort_time": "2027-01-02T10:22:18+08:00",
+   "title": "美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭",
+   "url": "https://www.zaobao.com.sg/news/world/story20270102-10236258",
+   "id": "https://www.zaobao.com.sg/news/world/story20270102-10236258",
+   "paragraphs": [
+    "美国军方官员告诉美媒，在针对伊朗的首轮打击中，美国空军投下“炸弹之母”（mother of all bombs），即GBU-43大型空爆炸弹。这是10年来美军首次使用这款炸弹。",
+    "美国新闻网站Axios记者拉维德（Barak Ravid）星期六（1月2日）在社媒平台X上发文，报道上述消息。",
+    "美军上一次使用“炸弹之母”是在2017年阿富汗行动期间，当时的目标是伊斯兰国呼罗珊省的一处地下设施。",
+    "美军官员告诉Axios，此次打击伊朗期间，一架美军C-130运输机投下一枚“炸弹之母”，目标是伊朗伊斯兰革命卫队的一个基地。",
+    "🚨During the opening strike in Iran the U.S. air force used the GBU-43 Massive Ordnance Air Blast bomb (MOAB), also known as the \"Mother of All Bombs”, a U.S. military official said 🚨It was the first time the U.S. military used the bomb in a decade. The last time was in… https://t.co/NdOr1lXi9l",
+    "美以联合袭击范围包括伊朗圣城马什哈德，那里是已故伊朗前最高领袖哈梅内伊的老家和安葬地。当地星期六凌晨传出多起爆炸声，据悉与以色列对伊朗高层领导的暗杀行动有关。",
+    "《纽约时报》引述两名伊朗高官报道，马什哈德遭袭区域，据信正是伊朗现任最高领袖穆杰塔巴和另几名高级领导人共同的藏身之处。",
+    "这两名伊朗高官和一名革命卫队成员说，穆杰塔巴的地堡（bunker）遭到袭击。当时，革命卫队总司令瓦希迪（Ahmad Vahidi）也跟穆杰塔巴在一起。",
+    "另据新华社引述伊朗媒体星期六凌晨报道，伊朗多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。",
+    "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com"
+   ]
+  },
   {
    "source": "8world",
    "section": "jk-zone",
@@ -478,24 +499,6 @@
     "更多相关报道，请浏览 《美以空袭伊朗》 专页。",
     "Download our app and get the latest news updates on-the-go",
     "Mediacorp News Group © 2027"
-   ]
-  },
-  {
-   "source": "zaobao",
-   "section": "国际",
-   "time": "07:35",
-   "sort_time": "2027-01-02T07:35:30+08:00",
-   "title": "以色列全国多地拉响防空警报",
-   "url": "https://www.zaobao.com.sg/news/world/story20270102-10235927",
-   "id": "https://www.zaobao.com.sg/news/world/story20270102-10235927",
-   "paragraphs": [
-    "以色列各地拉响防空警报，军方说这是预警举措，以便提醒公众提防可能射向以色列的导弹。",
-    "综合新华社和路透社报道，以色列多座城市星期六（1月2日）凌晨拉响防空警报。以色列本土守备司令部发布预警信息，要求民众立即确认最近防空避难设施位置，避免一切非必要出行。",
-    "以色列军方说，此举为预防警报，旨在让公众为可能向以色列发射的导弹做好准备。",
-    "以色列和美国早前重启对伊朗的军事打击，袭击伊朗境内多个目标。",
-    "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
-    "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
-    "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
    ]
   },
   {
