@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:00:56+08:00",
+ "generated_at": "2027-01-02T11:06:02+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,31 @@
   },
   "8world": {
    "ok": true,
-   "count": 17
+   "count": 18
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "东南亚",
+   "time": "Sat, 02 Jan 2027 10:55:03 +0800",
+   "sort_time": "2027-01-02T10:55:03+08:00",
+   "title": "曾在街头卖甜甜圈赚学费 泰国贫困少年获助圆梦当军官",
+   "url": "https://www.8world.com/southeast-asia/thai-doughnut-seller-red-light-thai-army-officer-3387601",
+   "id": "https://www.8world.com/southeast-asia/thai-doughnut-seller-red-light-thai-army-officer-3387601",
+   "paragraphs": [
+    "曾帮助他的前警官阿披七携家人一同出席阿农（左二）的军官任命仪式（左）；阿农去年获授代理少尉军衔（右）。（图：Facebook/Baan Sang Fun）",
+    "泰国一名出身贫困的少年，昔日穿着鞋底破洞的鞋子，在交通灯路口售卖甜甜圈，以负担求学开销。八年前，一名前警官向他伸出援手，不仅免费为他补习，还每天提供津贴，让他能够专心求学。如今，他终于实现梦想，成为陆军军官。",
+    "泰国媒体The Thaiger报道，阿农（Arnon Pankhan，小名Po）于去年12月26日在泰国朱拉宗告皇家军事学院的军官任命仪式上，获授代理少尉军衔。",
+    "曾帮助他的慈善机构Baan Sang Fun也在社交媒体Facebook分享他获授军衔的画面，赞扬他多年来不向命运低头，坚持追逐梦想。",
+    "阿农在泰国武里南府长大，母亲没有自己的房子，一家人只能寄住在亲戚家。",
+    "为了负担求学开销，他在休息日到呵叻府的交通灯路口售卖甜甜圈，每天赚取约350泰铢 （约13新元）。",
+    "阿农一直梦想进入军事院校，却因经济拮据，只负担得起一个军种的入学考试费用。",
+    "后来，他的姨母向前警官阿披七（Apichit Pantaprateep）提起他的处境。阿披七主动提出免费为他补习，并每天提供300泰铢津贴及额外的交通费，让他能够专心学习。",
+    "阿农起初难以置信，因为他从未想过读书不但不用花钱，还能获得津贴。",
+    "阿农年轻时的照片。（图：Facebook/Baan Sang Fun）"
+   ]
+  },
   {
    "source": "zaobao",
    "section": "国际",
