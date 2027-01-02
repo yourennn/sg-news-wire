@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:01:01+08:00",
+ "generated_at": "2027-01-02T10:10:57+08:00",
  "sources": {
   "zaobao": {
    "ok": true,
@@ -7,10 +7,28 @@
   },
   "8world": {
    "ok": true,
-   "count": 15
+   "count": 14
   }
  },
  "articles": [
+  {
+   "source": "8world",
+   "section": "国际",
+   "time": "Sat, 02 Jan 2027 09:59:21 +0800",
+   "sort_time": "2027-01-02T09:59:21+08:00",
+   "title": "英促美考虑军事行动以外的解决方案",
+   "url": "https://www.8world.com/world/burnham-urged-alternative-to-iran-strikes-in-trump-call-3387561",
+   "id": "https://www.8world.com/world/burnham-urged-alternative-to-iran-strikes-in-trump-call-3387561",
+   "paragraphs": [
+    "英国首相伯纳姆。（图：英国广播公司BBC）",
+    "美国和以色列对伊朗发动新一轮军事打击，英国敦促美国考虑军事行动以外的解决方案，沙特阿拉伯则呼吁停止局势进一步升级。",
+    "《法新社》报道，英国首相办公室表示，首相伯纳姆昨天（1日）同美国总统特朗普通话时，敦促特朗普考虑在中东地区采取军事行动以外的所有替代方案，并重申伊朗有必要展开实质性的外交对话。",
+    "另一方面，沙特外交部今天（2日）在社交网站X平台发表声明，对美国和伊朗之间不断升级的紧张局势深表担忧，并呼吁停止局势升级。",
+    "更多相关报道，请浏览 《美以空袭伊朗》 专页。",
+    "Download our app and get the latest news updates on-the-go",
+    "Mediacorp News Group © 2027"
+   ]
+  },
   {
    "source": "8world",
    "section": "娱乐",
@@ -440,26 +458,6 @@
   },
   {
    "source": "8world",
-   "section": "国际",
-   "time": "Sat, 02 Jan 2027 07:33:00 +0800",
-   "sort_time": "2027-01-02T07:33:00+08:00",
-   "title": "伊朗局势升温 英国已撤离驻伊外交人员",
-   "url": "https://www.8world.com/world/uk-withdraws-diplomatic-staff-from-iran-over-security-concerns-3387511",
-   "id": "https://www.8world.com/world/uk-withdraws-diplomatic-staff-from-iran-over-security-concerns-3387511",
-   "paragraphs": [
-    "位于伦敦的英国外交、联邦及发展部。（图：路透社/Toby Melville）",
-    "鉴于对伊朗安全局势的担忧，作为预防措施，英国已撤离驻伊朗外交人员。",
-    "《纽约时报》、美国新闻网站Axios和《华尔街日报》等多家美国媒体早前报道，美国总统特朗普正在考虑再次对伊朗发动军事打击的可能性。",
-    "英国外交部发言人说，鉴于目前的安全局势，当局已采取预防措施，暂时撤离驻伊朗的英国工作人员。",
-    "发言人也表示，英国驻伊朗大使馆将继续以远程方式运作。",
-    "英国之前也曾两度采取类似措施，分别是在美国和以色列在去年2月对伊朗发动袭击前，以及7月战事重启时。",
-    "更多相关报道，请浏览 《美以空袭伊朗》 专页。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2027"
-   ]
-  },
-  {
-   "source": "8world",
    "section": "新加坡",
    "time": "Sat, 02 Jan 2027 07:19:23 +0800",
    "sort_time": "2027-01-02T07:19:23+08:00",
@@ -497,23 +495,6 @@
     "MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com",
     "提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。",
     "第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。"
-   ]
-  },
-  {
-   "source": "8world",
-   "section": "财经",
-   "time": "Fri, 01 Jan 2027 23:25:03 +0800",
-   "sort_time": "2027-01-01T23:25:03+08:00",
-   "title": "比亚迪2026年全球销量持平 海外出货量增长76.5%",
-   "url": "https://www.8world.com/finance/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-3387461",
-   "id": "https://www.8world.com/finance/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-3387461",
-   "paragraphs": [
-    "中国电动车制造商比亚迪（ BYD ） 2026 年全球汽车销量基本持平，海外市场出货量则显著增长。",
-    "路透社报道，比亚迪今天（ 1 日）公布的数据显示，公司 2026 年全年共售出 460 万辆汽车，与 2025 年大致持平。",
-    "其中，乘用车和皮卡车的海外出货量增长 76.5% ，达到 180 万辆。",
-    "不过，比亚迪的出口业务仍面对挑战，随着海外市场竞争加剧，以及贸易摩擦持续升温，公司的出口增长势头可能承受压力。",
-    "Download our app and get the latest news updates on-the-go",
-    "Mediacorp News Group © 2027"
    ]
   },
   {
